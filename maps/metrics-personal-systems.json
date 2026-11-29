@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T21:04Z",
+ "generated": "2026-11-29T00:04Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 25,
  "nodes": {
@@ -7,7 +7,7 @@
    "firstCommit": "2026-10-12",
    "lastCommit": "2026-11-26",
    "commits": 499,
-   "commits7": 49,
+   "commits7": 45,
    "commits30": 192,
    "commits90": 499,
    "contributors": 1,
@@ -17,13 +17,13 @@
     0,
     0,
     0,
-    99,
-    54,
+    102,
+    51,
     269,
     25,
     3,
-    0,
-    49
+    4,
+    45
    ],
    "branch": "main",
    "dirty": 113,
@@ -103,8 +103,8 @@
     0,
     0,
     83,
-    12,
-    23,
+    13,
+    22,
     7,
     0,
     1,
@@ -411,11 +411,11 @@
   },
   "duncan": {
    "firstCommit": "2026-10-26",
-   "lastCommit": "2026-11-17",
-   "commits": 101,
-   "commits7": 0,
-   "commits30": 22,
-   "commits90": 101,
+   "lastCommit": "2026-11-28",
+   "commits": 103,
+   "commits7": 2,
+   "commits30": 24,
+   "commits90": 103,
    "contributors": 1,
    "weeks": [
     0,
@@ -429,13 +429,13 @@
     11,
     1,
     1,
-    0
+    2
    ],
    "branch": "main",
    "dirty": 10,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-11-16",
+   "lastActivity": "2026-11-28",
    "repo": "duncan"
   },
   "duncan-pixel": {
