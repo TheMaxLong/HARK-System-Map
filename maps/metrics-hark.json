@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T12:24Z",
+ "generated": "2026-11-30T15:47Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 46,
  "nodes": {
@@ -12,8 +12,8 @@
    "commits90": 24,
    "contributors": 2,
    "weeks": [
-    4,
-    4,
+    6,
+    2,
     4,
     0,
     1,
@@ -354,10 +354,10 @@
   "dead-man": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-11-30",
-   "commits": 555,
+   "commits": 556,
    "commits7": 53,
    "commits30": 233,
-   "commits90": 293,
+   "commits90": 294,
    "contributors": 3,
    "weeks": [
     4,
@@ -367,7 +367,7 @@
     2,
     5,
     5,
-    49,
+    50,
     55,
     54,
     56,
@@ -643,11 +643,11 @@
   },
   "harvest-dossier": {
    "firstCommit": "2026-06-15",
-   "lastCommit": "2026-11-25",
-   "commits": 54,
+   "lastCommit": "2026-11-30",
+   "commits": 55,
    "commits7": 2,
-   "commits30": 9,
-   "commits90": 32,
+   "commits30": 10,
+   "commits90": 33,
    "contributors": 1,
    "weeks": [
     2,
@@ -657,17 +657,17 @@
     1,
     6,
     1,
-    4,
+    5,
     2,
-    1,
-    4,
+    0,
+    5,
     2
    ],
    "branch": "main",
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-11-25",
+   "lastActivity": "2026-11-30",
    "repo": "harvest-dossier"
   },
   "broken-pump": {
@@ -875,10 +875,10 @@
   "offsite-archive-backup": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-11-30",
-   "commits": 555,
+   "commits": 556,
    "commits7": 53,
    "commits30": 233,
-   "commits90": 293,
+   "commits90": 294,
    "contributors": 3,
    "weeks": [
     4,
@@ -888,7 +888,7 @@
     2,
     5,
     5,
-    49,
+    50,
     55,
     54,
     56,
@@ -1077,10 +1077,10 @@
   "failover-watcher": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-11-30",
-   "commits": 555,
+   "commits": 556,
    "commits7": 53,
    "commits30": 233,
-   "commits90": 293,
+   "commits90": 294,
    "contributors": 3,
    "weeks": [
     4,
@@ -1090,7 +1090,7 @@
     2,
     5,
     5,
-    49,
+    50,
     55,
     54,
     56,
@@ -1312,8 +1312,8 @@
    "weeks": [
     0,
     0,
-    32,
-    51,
+    35,
+    48,
     30,
     5,
     7,
