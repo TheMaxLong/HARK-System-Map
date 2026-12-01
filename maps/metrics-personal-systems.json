@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T08:08Z",
+ "generated": "2026-12-01T11:08Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 25,
  "nodes": {
@@ -41,8 +41,8 @@
    "commits90": 47,
    "contributors": 44,
    "weeks": [
-    0,
-    19,
+    10,
+    9,
     7,
     18,
     1,
@@ -73,10 +73,10 @@
     0,
     0,
     0,
-    117,
-    43,
-    19,
-    52,
+    137,
+    23,
+    26,
+    45,
     10,
     0,
     0,
@@ -179,11 +179,11 @@
   },
   "whatarewewatching": {
    "firstCommit": "2026-07-25",
-   "lastCommit": "2026-09-27",
-   "commits": 27,
-   "commits7": 0,
-   "commits30": 0,
-   "commits90": 15,
+   "lastCommit": "2026-12-01",
+   "commits": 34,
+   "commits7": 7,
+   "commits30": 7,
+   "commits90": 22,
    "contributors": 1,
    "weeks": [
     0,
@@ -197,13 +197,13 @@
     0,
     0,
     0,
-    0
+    7
    ],
    "branch": "other",
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-09-27",
+   "lastActivity": "2026-12-01",
    "repo": "WhatAreWeWatchingv503"
   },
   "desko": {
@@ -424,8 +424,8 @@
     0,
     0,
     0,
-    59,
-    32,
+    60,
+    31,
     9,
     1,
     0,
@@ -685,8 +685,8 @@
     0,
     0,
     0,
-    59,
-    32,
+    60,
+    31,
     87,
     8,
     71,
@@ -702,10 +702,10 @@
   "voxmax": {
    "firstCommit": "2026-07-01",
    "lastCommit": "2026-12-01",
-   "commits": 111,
-   "commits7": 10,
-   "commits30": 90,
-   "commits90": 91,
+   "commits": 115,
+   "commits7": 14,
+   "commits30": 94,
+   "commits90": 95,
    "contributors": 1,
    "weeks": [
     0,
@@ -719,13 +719,13 @@
     0,
     0,
     80,
-    10
+    14
    ],
    "branch": "other",
    "dirty": 0,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-11-30",
+   "lastActivity": "2026-12-01",
    "repo": "voxmax"
   }
  }
