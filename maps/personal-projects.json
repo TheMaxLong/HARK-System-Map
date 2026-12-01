@@ -248,7 +248,7 @@
       "y": 0.6826347305389222,
       "type": "Hardware · 3 Buildings",
       "status": "live",
-      "desc": "AB (10.10.9.254), EF (10.10.13.50), GH (10.10.13.251). WebSocket stream. pH/EC/flow/gal per zone. Source of truth for irrigation.",
+      "desc": "One controller per building (AB, EF, GH). WebSocket stream. pH/EC/flow/gal per zone. Source of truth for irrigation.",
       "tech": "HE Anderson · WebSocket ws:// · HTTP login · 24 flower rooms",
       "notes": ""
     },
