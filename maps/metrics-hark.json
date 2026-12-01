@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T14:09Z",
+ "generated": "2026-12-01T15:11Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 46,
  "nodes": {
@@ -354,14 +354,14 @@
   "dead-man": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-01",
-   "commits": 565,
-   "commits7": 55,
-   "commits30": 234,
-   "commits90": 303,
+   "commits": 566,
+   "commits7": 56,
+   "commits30": 235,
+   "commits90": 304,
    "contributors": 3,
    "weeks": [
-    4,
     6,
+    4,
     2,
     0,
     2,
@@ -369,9 +369,9 @@
     5,
     57,
     55,
-    54,
-    56,
-    55
+    55,
+    55,
+    56
    ],
    "branch": "main",
    "dirty": 1,
@@ -875,14 +875,14 @@
   "offsite-archive-backup": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-01",
-   "commits": 565,
-   "commits7": 55,
-   "commits30": 234,
-   "commits90": 303,
+   "commits": 566,
+   "commits7": 56,
+   "commits30": 235,
+   "commits90": 304,
    "contributors": 3,
    "weeks": [
-    4,
     6,
+    4,
     2,
     0,
     2,
@@ -890,9 +890,9 @@
     5,
     57,
     55,
-    54,
-    56,
-    55
+    55,
+    55,
+    56
    ],
    "branch": "main",
    "dirty": 1,
@@ -910,7 +910,7 @@
    "commits90": 81,
    "contributors": 2,
    "weeks": [
-    21,
+    20,
     13,
     0,
     0,
@@ -939,7 +939,7 @@
    "commits90": 81,
    "contributors": 2,
    "weeks": [
-    21,
+    20,
     13,
     0,
     0,
@@ -968,7 +968,7 @@
    "commits90": 81,
    "contributors": 2,
    "weeks": [
-    21,
+    20,
     13,
     0,
     0,
@@ -1077,14 +1077,14 @@
   "failover-watcher": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-01",
-   "commits": 565,
-   "commits7": 55,
-   "commits30": 234,
-   "commits90": 303,
+   "commits": 566,
+   "commits7": 56,
+   "commits30": 235,
+   "commits90": 304,
    "contributors": 3,
    "weeks": [
-    4,
     6,
+    4,
     2,
     0,
     2,
@@ -1092,9 +1092,9 @@
     5,
     57,
     55,
-    54,
-    56,
-    55
+    55,
+    55,
+    56
    ],
    "branch": "main",
    "dirty": 1,
@@ -1318,8 +1318,8 @@
     5,
     7,
     1,
-    0,
     1,
+    0,
     1,
     5
    ],
