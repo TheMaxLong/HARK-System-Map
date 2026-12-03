@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T08:13Z",
+ "generated": "2026-12-03T14:47Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 27,
  "nodes": {
@@ -7,7 +7,7 @@
    "firstCommit": "2026-10-12",
    "lastCommit": "2026-12-02",
    "commits": 537,
-   "commits7": 41,
+   "commits7": 38,
    "commits30": 111,
    "commits90": 537,
    "contributors": 1,
@@ -18,12 +18,12 @@
     0,
     56,
     65,
-    136,
-    183,
-    10,
+    152,
+    168,
+    9,
     0,
-    46,
-    41
+    49,
+    38
    ],
    "branch": "main",
    "dirty": 114,
@@ -64,10 +64,10 @@
   "trip-world": {
    "firstCommit": "2026-10-04",
    "lastCommit": "2026-12-03",
-   "commits": 250,
-   "commits7": 7,
-   "commits30": 9,
-   "commits90": 250,
+   "commits": 326,
+   "commits7": 83,
+   "commits30": 85,
+   "commits90": 326,
    "contributors": 1,
    "weeks": [
     0,
@@ -76,18 +76,18 @@
     154,
     6,
     29,
-    43,
-    9,
+    46,
+    6,
     0,
     0,
     2,
-    7
+    83
    ],
    "branch": "main",
    "dirty": 6,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-12-02",
+   "lastActivity": "2026-12-03",
    "repo": "the-world"
   },
   "the-gallery": {
@@ -104,8 +104,8 @@
     83,
     0,
     35,
-    5,
-    2,
+    6,
+    1,
     1,
     1,
     1,
@@ -362,8 +362,8 @@
    "weeks": [
     0,
     0,
-    38,
-    1,
+    39,
+    0,
     0,
     0,
     0,
@@ -412,10 +412,10 @@
   "duncan": {
    "firstCommit": "2026-10-26",
    "lastCommit": "2026-12-03",
-   "commits": 105,
-   "commits7": 4,
-   "commits30": 14,
-   "commits90": 105,
+   "commits": 108,
+   "commits7": 7,
+   "commits30": 17,
+   "commits90": 108,
    "contributors": 1,
    "weeks": [
     0,
@@ -424,12 +424,12 @@
     0,
     0,
     0,
-    75,
-    18,
+    77,
+    16,
     7,
     1,
     0,
-    4
+    7
    ],
    "branch": "main",
    "dirty": 10,
@@ -453,8 +453,8 @@
     0,
     0,
     0,
-    4,
-    4,
+    6,
+    2,
     0,
     0,
     0,
@@ -476,7 +476,7 @@
    "commits90": 27,
    "contributors": 1,
    "weeks": [
-    9,
+    3,
     0,
     1,
     8,
@@ -563,8 +563,8 @@
    "commits90": 16,
    "contributors": 9,
    "weeks": [
-    4,
-    7,
+    5,
+    6,
     0,
     0,
     0,
@@ -644,10 +644,10 @@
   "twins": {
    "firstCommit": "2026-10-26",
    "lastCommit": "2026-12-03",
-   "commits": 272,
-   "commits7": 6,
-   "commits30": 181,
-   "commits90": 272,
+   "commits": 280,
+   "commits7": 14,
+   "commits30": 189,
+   "commits90": 280,
    "contributors": 1,
    "weeks": [
     0,
@@ -656,18 +656,18 @@
     0,
     0,
     0,
-    75,
-    18,
-    86,
+    77,
+    16,
+    87,
     7,
-    80,
-    6
+    79,
+    14
    ],
    "branch": "main",
    "dirty": 5,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-12-02",
+   "lastActivity": "2026-12-03",
    "repo": "twins"
   },
   "voxmax": {
@@ -688,8 +688,8 @@
     0,
     0,
     0,
-    0,
-    82,
+    3,
+    79,
     24
    ],
    "branch": "other",
@@ -702,10 +702,10 @@
   "murmur": {
    "firstCommit": "2026-12-02",
    "lastCommit": "2026-12-03",
-   "commits": 15,
-   "commits7": 15,
-   "commits30": 15,
-   "commits90": 15,
+   "commits": 24,
+   "commits7": 24,
+   "commits30": 24,
+   "commits90": 24,
    "contributors": 1,
    "weeks": [
     0,
@@ -719,19 +719,19 @@
     0,
     0,
     0,
-    15
+    24
    ],
    "branch": "main",
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-02"
+   "lastActivity": "2026-12-03"
   },
   "food-court-deeds": {
    "firstCommit": "2026-11-26",
    "lastCommit": "2026-12-02",
    "commits": 37,
-   "commits7": 37,
+   "commits7": 27,
    "commits30": 37,
    "commits90": 37,
    "contributors": 2,
@@ -746,11 +746,11 @@
     0,
     0,
     0,
-    0,
-    37
+    10,
+    27
    ],
    "branch": "main",
-   "dirty": 46,
+   "dirty": 50,
    "ahead": null,
    "behind": null,
    "lastActivity": "2026-12-02"
