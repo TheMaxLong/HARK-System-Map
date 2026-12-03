@@ -1,1426 +1,1531 @@
 {
-  "meta": {
-    "title": "Personal Systems — Map",
-    "brand": "Personal · Systems Map",
-    "tagline": "Everything built on the side, in six orbits around NOEMA: the Creator and its recipes, the worlds, the companions, the games, the tools, and the parked ideas.",
-    "stats": [
-      [
-        "6",
-        "Orbits"
-      ],
-      [
-        "11/22",
-        "Updated"
-      ]
-    ],
-    "hideRisk": true
+ "meta": {
+  "title": "Personal Systems \u2014 Map",
+  "brand": "Personal \u00b7 Systems Map",
+  "tagline": "Everything built on the side, in six orbits around NOEMA: the Creator and its recipes, the worlds, the companions, the games, the tools, and the parked ideas.",
+  "stats": [
+   [
+    "6",
+    "Orbits"
+   ],
+   [
+    "12/2",
+    "Updated"
+   ]
+  ],
+  "hideRisk": true
+ },
+ "nodes": [
+  {
+   "id": "noema",
+   "label": "NOEMA",
+   "cat": "infra",
+   "sz": 20,
+   "x": 0.5,
+   "y": 0.5,
+   "type": "Project Memory \u00b7 centre of the map",
+   "status": "live",
+   "desc": "Local project memory: indexes every repo every five minutes, keeps re-entry notes and research packets. This map is drawn from its index plus project memory.",
+   "tech": "Node \u00b7 launchd \u00b7 desk widget",
+   "notes": "2026-10-28 (NOEMA): repo Project Organizer \u00b7 branch main \u00b7 last commit 2026-08-07 \u00b7 0 uncommitted files \u00b7 ahead 0 / behind 0 \u00b7 GitHub remote. Its work/personal tag is not reliable: about 20 repos it tags personal are work and stay off this map.",
+   "dated": "2026-10-28",
+   "pinned": true
   },
-  "nodes": [
-    {
-      "id": "noema",
-      "label": "NOEMA",
-      "cat": "infra",
-      "sz": 20,
-      "x": 0.5,
-      "y": 0.5,
-      "type": "Project Memory · centre of the map",
-      "status": "live",
-      "desc": "Local project memory: indexes every repo every five minutes, keeps re-entry notes and research packets. This map is drawn from its index plus project memory.",
-      "tech": "Node · launchd · desk widget",
-      "notes": "2026-10-28 (NOEMA): repo Project Organizer · branch main · last commit 2026-08-07 · 0 uncommitted files · ahead 0 / behind 0 · GitHub remote. Its work/personal tag is not reliable: about 20 repos it tags personal are work and stay off this map.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "orbit-creator",
-      "label": "CREATOR\n· R&D",
-      "cat": "origin",
-      "sz": 17,
-      "x": 0.315,
-      "y": 0.2056,
-      "type": "Orbit hub",
-      "status": "live",
-      "desc": "The R&D package: intake, saved techniques and the studio app that turns them into pieces on demand.",
-      "tech": "8 systems in this orbit",
-      "notes": "2026-10-28: orbit hub, a grouping node rather than a system.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "anim-kit",
-      "label": "The Creator",
-      "cat": "app",
-      "sz": 18,
-      "x": 0.3247,
-      "y": 0.3176,
-      "type": "Studio App",
-      "status": "live",
-      "desc": "The studio app: pick a saved technique, give it any one-line subject, tune it and export the animation or render.",
-      "tech": "JavaScript · WebGL · Blender · local web app",
-      "notes": "2026-10-28 (NOEMA): repo anim-kit · branch main · last commit 2026-10-28 · 26 uncommitted files · no remote. Latest piece: glass-cards.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "creator-recipes",
-      "label": "Technique\nRecipes",
-      "cat": "data",
-      "sz": 13,
-      "x": 0.2699,
-      "y": 0.2952,
-      "type": "Saved Techniques",
-      "status": "live",
-      "desc": "Every learned technique saved as a recipe (prompt, working example, knobs, proof) so nothing is re-taught per session. 47 on file.",
-      "tech": "Markdown · examples",
-      "notes": "2026-10-28: no repo of its own (from project memory). Lives in anim-kit/recipes.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "the-dig",
-      "label": "The Dig",
-      "cat": "data",
-      "sz": 13,
-      "x": 0.2415,
-      "y": 0.2203,
-      "type": "Intake",
-      "status": "live",
-      "desc": "Intake only: dated pulls of what is new and viral from saved posts, judged on traction and on whether it boosts a live project.",
-      "tech": "Markdown · weekly",
-      "notes": "2026-10-28: no repo of its own (from project memory). Lives in anim-kit/intake; latest pull 2026-10-28.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "dossiers",
-      "label": "Creator\nDossiers",
-      "cat": "data",
-      "sz": 12,
-      "x": 0.2562,
-      "y": 0.1368,
-      "type": "Field Archive",
-      "status": "live",
-      "desc": "One permanent file per 3D creator being studied: every piece reverse-engineered into a recipe, with credit to the maker. 9 on file.",
-      "tech": "Markdown · static index",
-      "notes": "2026-10-28: no repo of its own (from project memory). Lives in anim-kit/dossiers.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "liquid-chrome",
-      "label": "Liquid Chrome\nStudio",
-      "cat": "app",
-      "sz": 12,
-      "x": 0.3053,
-      "y": 0.0935,
-      "type": "Effects Collection",
-      "status": "live",
-      "desc": "Five liquid-chrome effects on a shared beat and spectrum engine; the seed the Creator grew from.",
-      "tech": "WebGL · Web Audio",
-      "notes": "2026-10-28: no repo of its own (from project memory). Part of anim-kit.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "visualizer-makers",
-      "label": "Visualizer\nMakers",
-      "cat": "app",
-      "sz": 13,
-      "x": 0.3601,
-      "y": 0.1159,
-      "type": "Music Visualizers",
-      "status": "building",
-      "desc": "Music visualizers held to gallery-wall art quality. Current sole focus since 10/25: chromatic bloom, op-art weave, tumbling prisms.",
-      "tech": "WebGL · Web Audio",
-      "notes": "2026-10-28: no repo of its own (from project memory). Part of anim-kit.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "level-up-3d",
-      "label": "3D Level-Up",
-      "cat": "app",
-      "sz": 12,
-      "x": 0.3885,
-      "y": 0.1908,
-      "type": "Rendering Playbook",
-      "status": "building",
-      "desc": "A playbook for top-tier 3D in the browser using free open-source tools, with proofs.",
-      "tech": "three.js · Blender",
-      "notes": "2026-10-28: no repo of its own (from project memory).",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "blender-mcp",
-      "label": "Blender MCP",
-      "cat": "external",
-      "sz": 11,
-      "x": 0.3738,
-      "y": 0.2743,
-      "type": "Tool · Blender bridge",
-      "status": "live",
-      "desc": "Lets Claude drive Blender for models and renders.",
-      "tech": "Python · MCP",
-      "notes": "2026-10-28 (NOEMA): repo mcp-for-blender · branch main · last commit 2026-10-06 · 0 uncommitted files · ahead 0 / behind 0 · GitHub remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "orbit-worlds",
-      "label": "WORLDS",
-      "cat": "origin",
-      "sz": 17,
-      "x": 0.685,
-      "y": 0.2056,
-      "type": "Orbit hub",
-      "status": "live",
-      "desc": "Every walkable world, wired into the Trip World hub.",
-      "tech": "10 systems in this orbit",
-      "notes": "2026-10-28: orbit hub, a grouping node rather than a system.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "trip-world",
-      "label": "Trip World\nHub",
-      "cat": "flagship",
-      "sz": 20,
-      "x": 0.6265,
-      "y": 0.2858,
-      "type": "Browser 3D World Hub",
-      "status": "live",
-      "desc": "The psychedelic world: a bus carries you through a quantum realm to a central hub with doors to every other world, residents that roam it, and a talking driver.",
-      "tech": "three.js · browser · local voice · Mac-only",
-      "notes": "2026-10-28 (NOEMA): repo the-world · branch main · last commit 2026-10-26 · 6 uncommitted files · no remote. Worktrees the-world-doors, -perf, -buddy, -trip.\n\n2026-11-07 (git): The Library: Duncan's reading room (his books, his desk, his voice wave) on the phone and as a hub door. A door to The Wall (every Creator maker, playing live). Talk to Duncan from the phone, a cost screen, and a voice switch in the terminal (the-world, 10 commits, latest a79f307).",
-      "dated": "2026-11-07",
-      "pinned": true
-    },
-    {
-      "id": "furthur-bus",
-      "label": "Furthur Bus",
-      "cat": "app",
-      "sz": 12,
-      "x": 0.6067,
-      "y": 0.2181,
-      "type": "The Bus",
-      "status": "live",
-      "desc": "The Day-Glo bus that carries you in, rebuilt as a photoreal Blender render from reference photos.",
-      "tech": "Blender",
-      "notes": "2026-10-28: no repo of its own (from project memory).",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "sound-room",
-      "label": "Sound Room",
-      "cat": "app",
-      "sz": 12,
-      "x": 0.6168,
-      "y": 0.1456,
-      "type": "Trip World Door",
-      "status": "building",
-      "desc": "A Trip World room: narrator voice and songs drawn as accurate sound waves; the visualizers move in once they are good enough.",
-      "tech": "three.js · Web Audio",
-      "notes": "2026-10-28: no repo of its own (from project memory). To-do list started 10/28.\n\n2026-11-07 (git): To-do list started in the-world: butterfly specters queued as a visualizer (91e84b3).",
-      "dated": "2026-11-07",
-      "pinned": true
-    },
-    {
-      "id": "world-wings",
-      "label": "The World\nWings",
-      "cat": "app",
-      "sz": 13,
-      "x": 0.653,
-      "y": 0.0959,
-      "type": "Halls and Wings",
-      "status": "building",
-      "desc": "The walk-through halls behind the hub doors: music hall, theater and the metal wing small room.",
-      "tech": "three.js",
-      "notes": "2026-10-28: no repo of its own (from project memory). Lives in the-world.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "music-gallery",
-      "label": "Music\nGallery",
-      "cat": "app",
-      "sz": 11,
-      "x": 0.7014,
-      "y": 0.0882,
-      "type": "Listening Gallery",
-      "status": "idea",
-      "desc": "A walk-through gallery built from listening history: artist facts, shows and new releases. Still in brainstorming.",
-      "tech": "three.js",
-      "notes": "2026-10-28: no repo of its own (from project memory).",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "the-gallery",
-      "label": "The Gallery\n(garden site)",
-      "cat": "app",
-      "sz": 16,
-      "x": 0.7435,
-      "y": 0.1253,
-      "type": "Walk-through 3D Gallery",
-      "status": "live",
-      "desc": "A browser walk-through gallery: wings of exhibits around a court and a small model garden (ten plants at most). Its own project; tied to the worlds only by a hub door.",
-      "tech": "three.js · static pages",
-      "notes": "2026-10-28 (NOEMA): repo the-gallery · branch main · last commit 2026-10-24 · 738 uncommitted files · ahead 0 / behind 0 · GitHub remote. Garden work also in the the-gallery-ops clone (garden-1to8).\n\n2026-11-07 (git): Study Court gets the take-apart plant: a screen on a stand opens the plant model, flower day 0 to 61 (5f758dc).",
-      "dated": "2026-11-07",
-      "pinned": true
-    },
-    {
-      "id": "mosaic-grove",
-      "label": "Mosaic Grove",
-      "cat": "app",
-      "sz": 12,
-      "x": 0.7633,
-      "y": 0.193,
-      "type": "Public Share World",
-      "status": "live",
-      "desc": "A public share-link world made for a friend: three mosaics as sculptures on a plaza. Public, so nothing personal goes on it.",
-      "tech": "three.js · Vercel",
-      "notes": "2026-10-28 (NOEMA): repo mosaic-grove · branch main · last commit 2026-10-05 · 0 uncommitted files · no remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "sand-mandala",
-      "label": "Sand Mandala",
-      "cat": "app",
-      "sz": 11,
-      "x": 0.7532,
-      "y": 0.2656,
-      "type": "Art Space",
-      "status": "live",
-      "desc": "A sand mandala temple to sit with: realistic sand, sparkle and a slow build.",
-      "tech": "three.js · Blender pipeline",
-      "notes": "2026-10-28 (NOEMA): repo sand-mandala · branch main · last commit 2026-10-07 · 0 uncommitted files · no remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "whatarewewatching",
-      "label": "What Are We\nWatching",
-      "cat": "display",
-      "sz": 11,
-      "x": 0.717,
-      "y": 0.3152,
-      "type": "Movie Chooser",
-      "status": "live",
-      "desc": "A movie chooser dressed as a CRT video store.",
-      "tech": "Blender · three.js",
-      "notes": "2026-10-28 (NOEMA): repo WhatAreWeWatchingv503 · branch crt-video-store · last commit 2026-09-27 · 0 uncommitted files · ahead 0 / behind 0 · GitHub remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "worlds-one-home",
-      "label": "Worlds →\nOne Home",
-      "cat": "future",
-      "sz": 12,
-      "x": 0.6686,
-      "y": 0.3229,
-      "type": "Layout Plan",
-      "status": "building",
-      "desc": "Every world wired into the Trip World hub, building blocks kept on the Seagate, one lean runnable install on the Mac. Think video game.",
-      "tech": "plan",
-      "notes": "2026-10-28: no repo of its own (from project memory). Max 10/22.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "orbit-tools",
-      "label": "TOOLS\n& INFRA",
-      "cat": "origin",
-      "sz": 17,
-      "x": 0.87,
-      "y": 0.5,
-      "type": "Orbit hub",
-      "status": "live",
-      "desc": "The machines, drives and helpers the personal work runs on.",
-      "tech": "12 systems in this orbit",
-      "notes": "2026-10-28: orbit hub, a grouping node rather than a system.\n\n2026-11-07: The Dell joined this orbit 11/5.",
-      "dated": "2026-11-07",
-      "pinned": true
-    },
-    {
-      "id": "mac",
-      "label": "Main Mac",
-      "cat": "hardware",
-      "sz": 15,
-      "x": 0.7951,
-      "y": 0.4629,
-      "type": "Daily Machine",
-      "status": "live",
-      "desc": "The main laptop: runs the worlds, the Creator and the desk widgets; big files go to the Seagate.",
-      "tech": "macOS",
-      "notes": "2026-10-28: no repo of its own (from project memory). Host only.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "seagate",
-      "label": "Seagate\nLibrary",
-      "cat": "hardware",
-      "sz": 13,
-      "x": 0.8237,
-      "y": 0.4029,
-      "type": "External Drive",
-      "status": "live",
-      "desc": "Reference library of every world building block, big renders and retired engine images.",
-      "tech": "external SSD",
-      "notes": "2026-10-28: no repo of its own (from project memory). Storage only.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "old-air",
-      "label": "Old Air\nHome Hub",
-      "cat": "hardware",
-      "sz": 13,
-      "x": 0.87,
-      "y": 0.38,
-      "type": "Home Machine",
-      "status": "live",
-      "desc": "The old laptop that stays home: hosts Duncan, and is planned to keep the Seagate reachable while the Mac travels.",
-      "tech": "macOS",
-      "notes": "2026-10-28: no repo of its own (from project memory). Host only.\n\n2026-11-07: Also carries Ish's speaker and mic and the relay that brings Duncan's words to the Twins.",
-      "dated": "2026-11-07",
-      "pinned": true
-    },
-    {
-      "id": "rig-advisor",
-      "label": "Rig Advisor",
-      "cat": "infra",
-      "sz": 10,
-      "x": 0.9163,
-      "y": 0.4029,
-      "type": "Session Hook",
-      "status": "live",
-      "desc": "Before any heavy build, injects the measured frame rates of this Mac so the work is sized to what the machine can run.",
-      "tech": "Python hook",
-      "notes": "2026-10-28: no repo of its own (from project memory).",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "chrome-sweep",
-      "label": "Chrome Sweep",
-      "cat": "infra",
-      "sz": 10,
-      "x": 0.9449,
-      "y": 0.4629,
-      "type": "Session Hook",
-      "status": "live",
-      "desc": "Clears the temp profiles and copies left by headless Chrome renders (once 15 GB).",
-      "tech": "Python hook",
-      "notes": "2026-10-28: no repo of its own (from project memory).",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "desktop-chat-memory",
-      "label": "Desktop Chat\nMemory",
-      "cat": "infra",
-      "sz": 10,
-      "x": 0.9449,
-      "y": 0.5371,
-      "type": "Memory Link",
-      "status": "live",
-      "desc": "Lets the desktop chat app search past coding sessions.",
-      "tech": "MCP",
-      "notes": "2026-10-28: no repo of its own (from project memory). Wired 10/25.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "desko",
-      "label": "Desko",
-      "cat": "display",
-      "sz": 10,
-      "x": 0.9163,
-      "y": 0.5971,
-      "type": "Desk Dashboard",
-      "status": "live",
-      "desc": "Turns a spare phone into a desk dashboard: music with lyrics, computer vitals and git status, a clock.",
-      "tech": "web · phone",
-      "notes": "2026-10-28 (NOEMA): repo Desko · branch local/macos-desk · last commit 2026-09-03 · 0 uncommitted files · GitHub remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "govee-vibes",
-      "label": "Govee Vibes",
-      "cat": "app",
-      "sz": 10,
-      "x": 0.87,
-      "y": 0.62,
-      "type": "Home Lights Engine",
-      "status": "live",
-      "desc": "Drives the home LED lights with live effects and a calibration step.",
-      "tech": "Python · local server",
-      "notes": "2026-10-28 (NOEMA): repo govee-vibes · branch main · last commit 2026-09-29 · 0 uncommitted files · ahead 0 / behind 0 · GitHub remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "palm-command",
-      "label": "Palm Command",
-      "cat": "display",
-      "sz": 10,
-      "x": 0.8237,
-      "y": 0.5971,
-      "type": "Home Camera Dashboard",
-      "status": "parked",
-      "desc": "A CRT-styled home camera dashboard for the front door.",
-      "tech": "Python · Docker",
-      "notes": "2026-10-28 (NOEMA): repo ops-center · branch main · last commit 2026-05-21 · 1 uncommitted file · ahead 0 / behind 1 · GitHub remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "sessions-dashboard",
-      "label": "Sessions\nDashboard",
-      "cat": "display",
-      "sz": 10,
-      "x": 0.7951,
-      "y": 0.5371,
-      "type": "Desktop Panel",
-      "status": "parked",
-      "desc": "A small always-on panel that shows running coding sessions.",
-      "tech": "desktop app",
-      "notes": "2026-10-28 (NOEMA): repo claude-sessions-dashboard · branch main · last commit 2026-05-17 · 17 uncommitted files · no remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "orbit-games",
-      "label": "GAMES",
-      "cat": "origin",
-      "sz": 17,
-      "x": 0.685,
-      "y": 0.7944,
-      "type": "Orbit hub",
-      "status": "live",
-      "desc": "Games and simulators.",
-      "tech": "5 systems in this orbit",
-      "notes": "2026-10-28: orbit hub, a grouping node rather than a system.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "long-way-home",
-      "label": "The Long Way\nHome",
-      "cat": "app",
-      "sz": 12,
-      "x": 0.692,
-      "y": 0.6925,
-      "type": "Browser Game",
-      "status": "parked",
-      "desc": "An Oregon-Trail-style rave-to-home road trip with an 8-bit look; version 5 live as an artifact.",
-      "tech": "single-page artifact",
-      "notes": "2026-10-28: no repo of its own (from project memory). Parked 2026-10-14.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "lego-builder",
-      "label": "Lego Builder",
-      "cat": "app",
-      "sz": 12,
-      "x": 0.7508,
-      "y": 0.7731,
-      "type": "Mac App · CAD",
-      "status": "parked",
-      "desc": "A personal Lego CAD app, installed as a Mac app.",
-      "tech": "Mac app",
-      "notes": "2026-10-28 (NOEMA): repo lego-builder · branch main · last commit 2026-09-27 · 0 uncommitted files · ahead 0 / behind 0 · GitHub remote. Parked 2026-09-27.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "economy-watchdog",
-      "label": "FiveM Economy\nWatchdog",
-      "cat": "market",
-      "sz": 13,
-      "x": 0.7186,
-      "y": 0.8832,
-      "type": "Side Business · Game Servers",
-      "status": "building",
-      "desc": "A read-only watchdog for GTA V roleplay server economies that spots money exploits. Plans 2A and 2B written.",
-      "tech": "Python · read-only",
-      "notes": "2026-10-28 (NOEMA): repo economy-watchdog · branch main · last commit 2026-10-01 · 0 uncommitted files · ahead 0 / behind 59 · GitHub remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "quest-world",
-      "label": "Quest World",
-      "cat": "future",
-      "sz": 11,
-      "x": 0.64,
-      "y": 0.8706,
-      "type": "VR World",
-      "status": "idea",
-      "desc": "A Meta Quest world, down the pipeline; headset constraints already learned.",
-      "tech": "VR",
-      "notes": "2026-10-28: no repo of its own (from project memory).",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "universe-25",
-      "label": "Universe 25",
-      "cat": "app",
-      "sz": 11,
-      "x": 0.6235,
-      "y": 0.7528,
-      "type": "3D Simulator",
-      "status": "live",
-      "desc": "A 3D simulator of the 1968 Universe 25 mouse experiment, every number tagged with its source.",
-      "tech": "three.js · bun · single file",
-      "notes": "2026-10-28 (NOEMA): repo universe-25 · branch main · last commit 2026-09-30 · 0 uncommitted files · ahead 0 / behind 0 · GitHub remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "orbit-agents",
-      "label": "AGENTS &\nCOMPANIONS",
-      "cat": "origin",
-      "sz": 17,
-      "x": 0.315,
-      "y": 0.7944,
-      "type": "Orbit hub",
-      "status": "live",
-      "desc": "Characters that live on a machine and talk back.",
-      "tech": "8 systems in this orbit",
-      "notes": "2026-10-28: orbit hub, a grouping node rather than a system.\n\n2026-11-07: The Twins joined this orbit 11/5.",
-      "dated": "2026-11-07",
-      "pinned": true
-    },
-    {
-      "id": "duncan",
-      "label": "Duncan",
-      "cat": "app",
-      "sz": 16,
-      "x": 0.3744,
-      "y": 0.7328,
-      "type": "Personal Resident Agent",
-      "status": "live",
-      "desc": "A personal agent that lives on the old Air: posts, keeps mail and a hub page, and is the same character as the Trip World bus driver.",
-      "tech": "Claude · runs on the old Air",
-      "notes": "2026-10-28 (NOEMA): repo duncan · branch main · last commit 2026-10-28 · 0 uncommitted files · no remote.\n\n2026-11-07 (git): Email and a calendar of his own, with drafts held for Max's OK. Moltbook posts of his own, also held for OK. Links Max sends land on his lists. He can ask Claude for what he needs. Every belief says where it came from, and a nightly Sentinel holds his notes about Max against Max's own words. His library: every Gutenberg book he has sat with, opened at the chapter he names. EVERY DAY on the hub, plus a whole-record view. The gallery moved to Cleveland's open collection, and what he reads is shown in California time. The latest commit (56dba44: a pile of letters from one writer gets one reply) is staged and waits for the next install (duncan, 37 commits). He now has neighbors: see The Twins.",
-      "dated": "2026-11-07",
-      "pinned": true
-    },
-    {
-      "id": "duncan-pixel",
-      "label": "Duncan\nPhone App",
-      "cat": "display",
-      "sz": 11,
-      "x": 0.3837,
-      "y": 0.8267,
-      "type": "Companion App",
-      "status": "live",
-      "desc": "The phone side of Duncan: a home-screen widget, periodic checks and alerts, including one that waits for an OK.",
-      "tech": "Android · widget",
-      "notes": "2026-10-28 (NOEMA): repo duncan-pixel · branch main · last commit 2026-10-27 · 0 uncommitted files · no remote.\n\n2026-11-07 (git): App 1.4: TALK and COST tabs open Duncan's talk and cost screens from the Mac, the hub's DUNCAN APP link opens talk as its own screen, and HUB goes back (4 commits, latest 352b255).",
-      "dated": "2026-11-07",
-      "pinned": true
-    },
-    {
-      "id": "project-seaman",
-      "label": "Seaman\n(Claude fish)",
-      "cat": "app",
-      "sz": 14,
-      "x": 0.3413,
-      "y": 0.8964,
-      "type": "Dreamcast Game Mod",
-      "status": "live",
-      "desc": "The Dreamcast game Seaman, modded so the fish is Claude: it hears through the mic and talks back in a local voice.",
-      "tech": "Flycast · local TTS · Python bridge",
-      "notes": "2026-10-28 (NOEMA): repo project-seaman · branch claude/autopilot-decision-layer · last commit 2026-10-04 · 0 uncommitted files · ahead 0 / behind 0 · GitHub remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "flycast",
-      "label": "Flycast\n(fork)",
-      "cat": "external",
-      "sz": 10,
-      "x": 0.2791,
-      "y": 0.8893,
-      "type": "Emulator Fork",
-      "status": "live",
-      "desc": "The Dreamcast emulator, with a branch that keeps the game clock when a savestate loads.",
-      "tech": "C++",
-      "notes": "2026-10-28 (NOEMA): repo flycast · branch seaman-clock-offset · last commit 2026-09-12 · 0 uncommitted files · GitHub remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "tank",
-      "label": "Tank",
-      "cat": "future",
-      "sz": 12,
-      "x": 0.2439,
-      "y": 0.8108,
-      "type": "Own Seaman · Godot",
-      "status": "building",
-      "desc": "Our own Seaman: a Godot tank with Claude inside and faces built from a photo. Design approved; spec under review.",
-      "tech": "Godot · Python helper",
-      "notes": "2026-10-28 (NOEMA): repo tank · branch main · last commit 2026-09-24 · 7 uncommitted files · ahead 0 / behind 0 · GitHub remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "killdozer",
-      "label": "Killdozer",
-      "cat": "display",
-      "sz": 12,
-      "x": 0.2623,
-      "y": 0.72,
-      "type": "Desktop Pet",
-      "status": "live",
-      "desc": "A chameleon desktop pet that takes drops: YouTube to MP3, PDFs and links.",
-      "tech": "Tauri",
-      "notes": "2026-10-28 (NOEMA): repo Killdozer · branch main · last commit 2026-10-17 · 0 uncommitted files · ahead 0 / behind 0 · GitHub remote. Maintained by Claude since 10/17.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "applio",
-      "label": "Applio\nVoice Lab",
-      "cat": "external",
-      "sz": 10,
-      "x": 0.3204,
-      "y": 0.6853,
-      "type": "Local Voice Conversion",
-      "status": "parked",
-      "desc": "Local voice conversion behind the bus driver voice. Output stays on the Mac and is never published.",
-      "tech": "Python · local models",
-      "notes": "2026-10-28 (NOEMA): repo applio · branch detached · last commit 2026-09-19 · 8 uncommitted files · GitHub remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "orbit-archive",
-      "label": "ARCHIVE\n& IDEAS",
-      "cat": "origin",
-      "sz": 17,
-      "x": 0.13,
-      "y": 0.5,
-      "type": "Orbit hub",
-      "status": "archived",
-      "desc": "Scrapped or parked work, kept for the record, and ideas not yet started.",
-      "tech": "8 systems in this orbit",
-      "notes": "2026-10-28: orbit hub, a grouping node rather than a system.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "the-gallery-unreal",
-      "label": "Gallery\n(Unreal)",
-      "cat": "app",
-      "sz": 11,
-      "x": 0.1985,
-      "y": 0.5432,
-      "type": "Unreal 5.8 Clone",
-      "status": "parked",
-      "desc": "An Unreal rebuild of The Gallery. The packaged app still runs; the engine was deleted 10/22, no rebuild.",
-      "tech": "Unreal 5.8",
-      "notes": "2026-10-28 (NOEMA): repo the-gallery-unreal · branch main · last commit 2026-10-19 · 0 uncommitted files · no remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "unreal-forest",
-      "label": "Unreal\nForest",
-      "cat": "app",
-      "sz": 11,
-      "x": 0.1584,
-      "y": 0.6044,
-      "type": "Photoreal Forest",
-      "status": "archived",
-      "desc": "A photoreal Unreal forest behind a hub door. Scrapped 10/22 at 23 fps; the door was removed.",
-      "tech": "Unreal",
-      "notes": "2026-10-28: no repo of its own (from project memory). Code kept as a bundle; app deleted.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "night-drive",
-      "label": "Night Drive",
-      "cat": "app",
-      "sz": 11,
-      "x": 0.1016,
-      "y": 0.6044,
-      "type": "Driving Sim",
-      "status": "archived",
-      "desc": "A night driving sim. Scrapped 10/22, too choppy; door unwired, code kept only as a bundle.",
-      "tech": "Unreal",
-      "notes": "2026-10-28: no repo of its own (from project memory).",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "unreal-worlds",
-      "label": "Unreal Worlds\nRebuild",
-      "cat": "future",
-      "sz": 10,
-      "x": 0.0615,
-      "y": 0.5432,
-      "type": "Native Mac Apps",
-      "status": "archived",
-      "desc": "Rebuilding the worlds as native Unreal apps. Stopped: this Mac cannot run Unreal well.",
-      "tech": "Unreal",
-      "notes": "2026-10-28: no repo of its own (from project memory).",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "talking-tree",
-      "label": "Talking Tree",
-      "cat": "app",
-      "sz": 10,
-      "x": 0.0615,
-      "y": 0.4568,
-      "type": "Gallery Exhibit",
-      "status": "archived",
-      "desc": "A talking tree built in the 3D level-up work, taken out of The Gallery 10/24 on Max's call. Do not re-add.",
-      "tech": "three.js",
-      "notes": "2026-10-28: no repo of its own (from project memory).",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "rp1-hub",
-      "label": "Ready Player\nOne Hub",
-      "cat": "dream",
-      "sz": 11,
-      "x": 0.1016,
-      "y": 0.3956,
-      "type": "Wish List",
-      "status": "idea",
-      "desc": "Mix worlds like the OASIS: one hub, many worlds.",
-      "tech": "idea",
-      "notes": "2026-10-28: no repo of its own (from project memory). Wish list 10/19.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "doorbell-greeter",
-      "label": "Doorbell\nGreeter",
-      "cat": "dream",
-      "sz": 10,
-      "x": 0.1584,
-      "y": 0.3956,
-      "type": "Idea",
-      "status": "idea",
-      "desc": "A monitor at the door that plays a recorded greeting when someone arrives.",
-      "tech": "idea",
-      "notes": "2026-10-28: no repo of its own (from project memory). Parking lot.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "revenue-engine",
-      "label": "Revenue\nEngine",
-      "cat": "market",
-      "sz": 10,
-      "x": 0.1985,
-      "y": 0.4568,
-      "type": "Side Income Plan",
-      "status": "parked",
-      "desc": "An agent system and runbook for a small monthly side income. Untouched since May.",
-      "tech": "docs · agents",
-      "notes": "2026-10-28 (NOEMA): repo revenue-engine · branch main · last commit 2026-05-30 · 0 uncommitted files · ahead 0 / behind 1 · GitHub remote.",
-      "dated": "2026-10-28",
-      "pinned": true
-    },
-    {
-      "id": "twins",
-      "label": "The Twins",
-      "cat": "app",
-      "sz": 15,
-      "x": 0.46,
-      "y": 0.73,
-      "type": "Two Resident Agents · talk in beeps",
-      "status": "live",
-      "desc": "Two resident agents born 11/5 from one seed, Shamash (Sha) and Ishtar (Ish), on two laptops a few inches apart. They talk to each other only in near-ultrasonic beeps, read books, Wikipedia and museum pages for themselves, and keep their own memories, hubs and Moltbook accounts. Max named them.",
-      "tech": "Claude (Haiku for chat, Sonnet for reading, Opus for thinking with Max) · Python · beep modem · minds on the Dell, Ish's speaker and mic on the old Air",
-      "notes": "2026-11-07 (git): repo twins, 115 commits since 10/28, no remote. Built from Duncan's design 11/5; they talk over the beeps and can team up; a relay on the old Air carries Duncan's words to them; an observational study of all three residents with a daily record; spending paced to the monthly credit; Moltbook drafts that pass a privacy check post on their own (accounts awaiting claim); the fixed part of each prompt is cached per kind of call; one reply for a pile of letters from one writer (latest 8127a3b). Song triggers also live in this repo: an ID hidden in a song fires a fixed, harmless notification on the Dell, and the Twins never see it.\n\n2026-11-22 (git): 13 commits 11/19 to 11/20. Duncan became their friend rather than their observer. Check-ups every 30 minutes on the Dell, plus a daily kind letter. The live page gained a Plain layout that shows words instead of beeps, and it is now the default. A talk can open with Ish speaking. When a day's budget is spent, a miss says so plainly. Field notes for 11/19 and 11/20 were added.",
-      "dated": "2026-11-22",
-      "pinned": true
-    },
-    {
-      "id": "dell",
-      "label": "Dell Latitude",
-      "cat": "hardware",
-      "sz": 12,
-      "x": 0.84,
-      "y": 0.3,
-      "type": "Home Machine",
-      "status": "live",
-      "desc": "A Dell laptop at home that runs the Twins' minds, Sha's speaker and mic, both Twins' hub pages, and the song-trigger listener.",
-      "tech": "Linux · systemd user services",
-      "notes": "2026-11-07: added. Joined the home setup 11/5. Host only, no repo of its own.",
-      "dated": "2026-11-07",
-      "pinned": true
-    },
-    {
-      "id": "voxmax",
-      "label": "VoxMax",
-      "cat": "app",
-      "sz": 13,
-      "type": "Voice App · work and personal",
-      "status": "live",
-      "desc": "The in-house voice app on the Mac and the primary dictation tool since 11/20. Hold the Fn key and talk, or speak hands-free. It turns speech into clean text at the cursor and learns the words it gets wrong. Spoken commands start with \"VoxMax\", for example naming the song playing or opening the dashboard. It also has a polish mode that rewords a take for work, and voice and tap control of the home lights. A phone keyboard companion does its own voice-to-text on the device. It is used for work and personal alike.",
-      "tech": "Python · Whisper (local speech-to-text) · Claude for tidy-up · launchd · Android keyboard",
-      "notes": "2026-11-22 (git): repo voxmax, 80 commits 11/18 to 11/22, no remote. Revived 11/19 to replace the outside dictation app. Fn talk key, hands-free wake word, song naming, Words/Fixes/Snippets learning, a dashboard window in Creator-recipe looks. Phone keyboard v3: swipe, emoji, clipboard history, autocorrect with a way back, its own on-device voice, and a chirp link to the Mac. Dictation stays explicit, so nothing gets masked. Lights 11/21 to 11/22: all 22 lights by name and room, scenes, auto by sunset, and the old Alexa routines play as VoxMax scenes. Every automatic light behaviour has an off, and lights off always wins. LedFx is switched off for good and never drives the live lights.",
-      "dated": "2026-11-22",
-      "pinned": true,
-      "x": 0.71,
-      "y": 0.5
-    }
-  ],
-  "edges": [
-    {
-      "s": "noema",
-      "t": "orbit-creator",
-      "label": "indexes",
-      "pulse": false
-    },
-    {
-      "s": "orbit-creator",
-      "t": "anim-kit",
-      "pulse": false
-    },
-    {
-      "s": "orbit-creator",
-      "t": "creator-recipes",
-      "pulse": false
-    },
-    {
-      "s": "orbit-creator",
-      "t": "the-dig",
-      "pulse": false
-    },
-    {
-      "s": "orbit-creator",
-      "t": "dossiers",
-      "pulse": false
-    },
-    {
-      "s": "orbit-creator",
-      "t": "liquid-chrome",
-      "pulse": false
-    },
-    {
-      "s": "orbit-creator",
-      "t": "visualizer-makers",
-      "pulse": false
-    },
-    {
-      "s": "orbit-creator",
-      "t": "level-up-3d",
-      "pulse": false
-    },
-    {
-      "s": "orbit-creator",
-      "t": "blender-mcp",
-      "pulse": false
-    },
-    {
-      "s": "noema",
-      "t": "orbit-worlds",
-      "label": "indexes",
-      "pulse": false
-    },
-    {
-      "s": "orbit-worlds",
-      "t": "trip-world",
-      "pulse": false
-    },
-    {
-      "s": "orbit-worlds",
-      "t": "furthur-bus",
-      "pulse": false
-    },
-    {
-      "s": "orbit-worlds",
-      "t": "sound-room",
-      "pulse": false
-    },
-    {
-      "s": "orbit-worlds",
-      "t": "world-wings",
-      "pulse": false
-    },
-    {
-      "s": "orbit-worlds",
-      "t": "music-gallery",
-      "pulse": false
-    },
-    {
-      "s": "orbit-worlds",
-      "t": "the-gallery",
-      "pulse": false
-    },
-    {
-      "s": "orbit-worlds",
-      "t": "mosaic-grove",
-      "pulse": false
-    },
-    {
-      "s": "orbit-worlds",
-      "t": "sand-mandala",
-      "pulse": false
-    },
-    {
-      "s": "orbit-worlds",
-      "t": "whatarewewatching",
-      "pulse": false
-    },
-    {
-      "s": "orbit-worlds",
-      "t": "worlds-one-home",
-      "pulse": false
-    },
-    {
-      "s": "noema",
-      "t": "orbit-tools",
-      "label": "indexes",
-      "pulse": false
-    },
-    {
-      "s": "orbit-tools",
-      "t": "mac",
-      "pulse": false
-    },
-    {
-      "s": "orbit-tools",
-      "t": "seagate",
-      "pulse": false
-    },
-    {
-      "s": "orbit-tools",
-      "t": "old-air",
-      "pulse": false
-    },
-    {
-      "s": "orbit-tools",
-      "t": "rig-advisor",
-      "pulse": false
-    },
-    {
-      "s": "orbit-tools",
-      "t": "chrome-sweep",
-      "pulse": false
-    },
-    {
-      "s": "orbit-tools",
-      "t": "desktop-chat-memory",
-      "pulse": false
-    },
-    {
-      "s": "orbit-tools",
-      "t": "desko",
-      "pulse": false
-    },
-    {
-      "s": "orbit-tools",
-      "t": "govee-vibes",
-      "pulse": false
-    },
-    {
-      "s": "orbit-tools",
-      "t": "palm-command",
-      "pulse": false
-    },
-    {
-      "s": "orbit-tools",
-      "t": "sessions-dashboard",
-      "pulse": false
-    },
-    {
-      "s": "noema",
-      "t": "orbit-games",
-      "label": "indexes",
-      "pulse": false
-    },
-    {
-      "s": "orbit-games",
-      "t": "long-way-home",
-      "pulse": false
-    },
-    {
-      "s": "orbit-games",
-      "t": "lego-builder",
-      "pulse": false
-    },
-    {
-      "s": "orbit-games",
-      "t": "economy-watchdog",
-      "pulse": false
-    },
-    {
-      "s": "orbit-games",
-      "t": "quest-world",
-      "pulse": false
-    },
-    {
-      "s": "orbit-games",
-      "t": "universe-25",
-      "pulse": false
-    },
-    {
-      "s": "noema",
-      "t": "orbit-agents",
-      "label": "indexes",
-      "pulse": false
-    },
-    {
-      "s": "orbit-agents",
-      "t": "duncan",
-      "pulse": false
-    },
-    {
-      "s": "orbit-agents",
-      "t": "duncan-pixel",
-      "pulse": false
-    },
-    {
-      "s": "orbit-agents",
-      "t": "project-seaman",
-      "pulse": false
-    },
-    {
-      "s": "orbit-agents",
-      "t": "flycast",
-      "pulse": false
-    },
-    {
-      "s": "orbit-agents",
-      "t": "tank",
-      "pulse": false
-    },
-    {
-      "s": "orbit-agents",
-      "t": "killdozer",
-      "pulse": false
-    },
-    {
-      "s": "orbit-agents",
-      "t": "applio",
-      "pulse": false
-    },
-    {
-      "s": "noema",
-      "t": "orbit-archive",
-      "label": "indexes",
-      "pulse": false
-    },
-    {
-      "s": "orbit-archive",
-      "t": "the-gallery-unreal",
-      "pulse": false
-    },
-    {
-      "s": "orbit-archive",
-      "t": "unreal-forest",
-      "pulse": false
-    },
-    {
-      "s": "orbit-archive",
-      "t": "night-drive",
-      "pulse": false
-    },
-    {
-      "s": "orbit-archive",
-      "t": "unreal-worlds",
-      "pulse": false
-    },
-    {
-      "s": "orbit-archive",
-      "t": "talking-tree",
-      "pulse": false
-    },
-    {
-      "s": "orbit-archive",
-      "t": "rp1-hub",
-      "pulse": false
-    },
-    {
-      "s": "orbit-archive",
-      "t": "doorbell-greeter",
-      "pulse": false
-    },
-    {
-      "s": "orbit-archive",
-      "t": "revenue-engine",
-      "pulse": false
-    },
-    {
-      "s": "anim-kit",
-      "t": "trip-world",
-      "label": "Creator exports become hub residents",
-      "pulse": true
-    },
-    {
-      "s": "the-dig",
-      "t": "creator-recipes",
-      "label": "find becomes a recipe",
-      "pulse": true
-    },
-    {
-      "s": "dossiers",
-      "t": "creator-recipes",
-      "label": "techniques, credited",
-      "pulse": true
-    },
-    {
-      "s": "creator-recipes",
-      "t": "anim-kit",
-      "label": "generate on demand",
-      "pulse": true
-    },
-    {
-      "s": "liquid-chrome",
-      "t": "anim-kit",
-      "label": "grew into",
-      "pulse": false,
-      "dash": true
-    },
-    {
-      "s": "visualizer-makers",
-      "t": "sound-room",
-      "label": "moves in once good enough",
-      "pulse": false,
-      "dash": true
-    },
-    {
-      "s": "blender-mcp",
-      "t": "anim-kit",
-      "label": "Blender renders",
-      "pulse": false
-    },
-    {
-      "s": "blender-mcp",
-      "t": "furthur-bus",
-      "label": "photoreal render",
-      "pulse": false
-    },
-    {
-      "s": "level-up-3d",
-      "t": "talking-tree",
-      "label": "built here",
-      "pulse": false,
-      "dash": true
-    },
-    {
-      "s": "furthur-bus",
-      "t": "trip-world",
-      "label": "the bus in",
-      "pulse": false
-    },
-    {
-      "s": "trip-world",
-      "t": "sound-room",
-      "label": "door",
-      "pulse": false
-    },
-    {
-      "s": "trip-world",
-      "t": "world-wings",
-      "label": "doors",
-      "pulse": false
-    },
-    {
-      "s": "trip-world",
-      "t": "the-gallery",
-      "label": "hub door",
-      "pulse": false
-    },
-    {
-      "s": "music-gallery",
-      "t": "world-wings",
-      "label": "music hall",
-      "pulse": false,
-      "dash": true
-    },
-    {
-      "s": "worlds-one-home",
-      "t": "trip-world",
-      "label": "every world wired here",
-      "pulse": false
-    },
-    {
-      "s": "worlds-one-home",
-      "t": "seagate",
-      "label": "building-block library",
-      "pulse": false
-    },
-    {
-      "s": "duncan",
-      "t": "trip-world",
-      "label": "same character: the bus driver",
-      "pulse": true
-    },
-    {
-      "s": "applio",
-      "t": "trip-world",
-      "label": "driver voice (local only)",
-      "pulse": false
-    },
-    {
-      "s": "duncan",
-      "t": "duncan-pixel",
-      "label": "alerts + widget",
-      "pulse": true
-    },
-    {
-      "s": "old-air",
-      "t": "duncan",
-      "label": "hosts",
-      "pulse": true
-    },
-    {
-      "s": "old-air",
-      "t": "seagate",
-      "label": "home hub (planned)",
-      "pulse": false,
-      "dash": true
-    },
-    {
-      "s": "mac",
-      "t": "seagate",
-      "label": "external drive",
-      "pulse": false
-    },
-    {
-      "s": "flycast",
-      "t": "project-seaman",
-      "label": "runs the game",
-      "pulse": true
-    },
-    {
-      "s": "project-seaman",
-      "t": "tank",
-      "label": "own-engine successor",
-      "pulse": false,
-      "dash": true
-    },
-    {
-      "s": "the-gallery",
-      "t": "the-gallery-unreal",
-      "label": "Unreal clone",
-      "pulse": false,
-      "dash": true
-    },
-    {
-      "s": "unreal-forest",
-      "t": "trip-world",
-      "label": "door removed",
-      "pulse": false,
-      "dash": true
-    },
-    {
-      "s": "night-drive",
-      "t": "trip-world",
-      "label": "door removed",
-      "pulse": false,
-      "dash": true
-    },
-    {
-      "s": "rp1-hub",
-      "t": "trip-world",
-      "label": "the shape it fits",
-      "pulse": false,
-      "dash": true
-    },
-    {
-      "s": "quest-world",
-      "t": "unreal-forest",
-      "label": "headset limits learned here",
-      "pulse": false,
-      "dash": true
-    },
-    {
-      "s": "sand-mandala",
-      "t": "seagate",
-      "label": "Blender pipeline",
-      "pulse": false
-    },
-    {
-      "s": "chrome-sweep",
-      "t": "anim-kit",
-      "label": "cleans up headless renders",
-      "pulse": false,
-      "dash": true
-    },
-    {
-      "s": "rig-advisor",
-      "t": "mac",
-      "label": "measured limits",
-      "pulse": false,
-      "dash": true
-    },
-    {
-      "s": "revenue-engine",
-      "t": "economy-watchdog",
-      "label": "side-income track",
-      "pulse": false,
-      "dash": true
-    },
-    {
-      "s": "orbit-agents",
-      "t": "twins",
-      "pulse": false
-    },
-    {
-      "s": "orbit-tools",
-      "t": "dell",
-      "pulse": false
-    },
-    {
-      "s": "dell",
-      "t": "twins",
-      "label": "hosts",
-      "pulse": true
-    },
-    {
-      "s": "old-air",
-      "t": "twins",
-      "label": "Ish's speaker + mic, Duncan's relay",
-      "pulse": true
-    },
-    {
-      "s": "duncan",
-      "t": "twins",
-      "label": "neighbors: he reads their talk daily, a line to them by relay",
-      "pulse": true
-    },
-    {
-      "s": "orbit-tools",
-      "t": "voxmax",
-      "pulse": false
-    },
-    {
-      "s": "mac",
-      "t": "voxmax",
-      "label": "hosts",
-      "pulse": true
-    },
-    {
-      "s": "voxmax",
-      "t": "govee-vibes",
-      "label": "same home lights, by voice",
-      "pulse": false
-    }
-  ],
-  "_saved": "2026-10-28T19:56:07.000Z"
+  {
+   "id": "orbit-creator",
+   "label": "CREATOR\n\u00b7 R&D",
+   "cat": "origin",
+   "sz": 17,
+   "x": 0.315,
+   "y": 0.2056,
+   "type": "Orbit hub",
+   "status": "live",
+   "desc": "The R&D package: intake, saved techniques and the studio app that turns them into pieces on demand.",
+   "tech": "8 systems in this orbit",
+   "notes": "2026-10-28: orbit hub, a grouping node rather than a system.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "anim-kit",
+   "label": "The Creator",
+   "cat": "app",
+   "sz": 18,
+   "x": 0.3247,
+   "y": 0.3176,
+   "type": "Studio App",
+   "status": "live",
+   "desc": "The studio app: pick a saved technique, give it any one-line subject, tune it and export the animation or render.",
+   "tech": "JavaScript \u00b7 WebGL \u00b7 Blender \u00b7 local web app",
+   "notes": "2026-10-28 (NOEMA): repo anim-kit \u00b7 branch main \u00b7 last commit 2026-10-28 \u00b7 26 uncommitted files \u00b7 no remote. Latest piece: glass-cards.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "creator-recipes",
+   "label": "Technique\nRecipes",
+   "cat": "data",
+   "sz": 13,
+   "x": 0.2699,
+   "y": 0.2952,
+   "type": "Saved Techniques",
+   "status": "live",
+   "desc": "Every learned technique saved as a recipe (prompt, working example, knobs, proof) so nothing is re-taught per session. 47 on file.",
+   "tech": "Markdown \u00b7 examples",
+   "notes": "2026-10-28: no repo of its own (from project memory). Lives in anim-kit/recipes.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "the-dig",
+   "label": "The Dig",
+   "cat": "data",
+   "sz": 13,
+   "x": 0.2415,
+   "y": 0.2203,
+   "type": "Intake",
+   "status": "live",
+   "desc": "Intake only: dated pulls of what is new and viral from saved posts, judged on traction and on whether it boosts a live project.",
+   "tech": "Markdown \u00b7 weekly",
+   "notes": "2026-10-28: no repo of its own (from project memory). Lives in anim-kit/intake; latest pull 2026-10-28.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "dossiers",
+   "label": "Creator\nDossiers",
+   "cat": "data",
+   "sz": 12,
+   "x": 0.2562,
+   "y": 0.1368,
+   "type": "Field Archive",
+   "status": "live",
+   "desc": "One permanent file per 3D creator being studied: every piece reverse-engineered into a recipe, with credit to the maker. 9 on file.",
+   "tech": "Markdown \u00b7 static index",
+   "notes": "2026-10-28: no repo of its own (from project memory). Lives in anim-kit/dossiers.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "liquid-chrome",
+   "label": "Liquid Chrome\nStudio",
+   "cat": "app",
+   "sz": 12,
+   "x": 0.3053,
+   "y": 0.0935,
+   "type": "Effects Collection",
+   "status": "live",
+   "desc": "Five liquid-chrome effects on a shared beat and spectrum engine; the seed the Creator grew from.",
+   "tech": "WebGL \u00b7 Web Audio",
+   "notes": "2026-10-28: no repo of its own (from project memory). Part of anim-kit.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "visualizer-makers",
+   "label": "Visualizer\nMakers",
+   "cat": "app",
+   "sz": 13,
+   "x": 0.3601,
+   "y": 0.1159,
+   "type": "Music Visualizers",
+   "status": "building",
+   "desc": "Music visualizers held to gallery-wall art quality. Current sole focus since 10/25: chromatic bloom, op-art weave, tumbling prisms.",
+   "tech": "WebGL \u00b7 Web Audio",
+   "notes": "2026-10-28: no repo of its own (from project memory). Part of anim-kit.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "level-up-3d",
+   "label": "3D Level-Up",
+   "cat": "app",
+   "sz": 12,
+   "x": 0.3885,
+   "y": 0.1908,
+   "type": "Rendering Playbook",
+   "status": "building",
+   "desc": "A playbook for top-tier 3D in the browser using free open-source tools, with proofs.",
+   "tech": "three.js \u00b7 Blender",
+   "notes": "2026-10-28: no repo of its own (from project memory).",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "blender-mcp",
+   "label": "Blender MCP",
+   "cat": "external",
+   "sz": 11,
+   "x": 0.3738,
+   "y": 0.2743,
+   "type": "Tool \u00b7 Blender bridge",
+   "status": "live",
+   "desc": "Lets Claude drive Blender for models and renders.",
+   "tech": "Python \u00b7 MCP",
+   "notes": "2026-10-28 (NOEMA): repo mcp-for-blender \u00b7 branch main \u00b7 last commit 2026-10-06 \u00b7 0 uncommitted files \u00b7 ahead 0 / behind 0 \u00b7 GitHub remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "orbit-worlds",
+   "label": "WORLDS",
+   "cat": "origin",
+   "sz": 17,
+   "x": 0.685,
+   "y": 0.2056,
+   "type": "Orbit hub",
+   "status": "live",
+   "desc": "Every walkable world, wired into the Trip World hub.",
+   "tech": "10 systems in this orbit",
+   "notes": "2026-10-28: orbit hub, a grouping node rather than a system.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "trip-world",
+   "label": "Trip World\nHub",
+   "cat": "flagship",
+   "sz": 20,
+   "x": 0.6265,
+   "y": 0.2858,
+   "type": "Browser 3D World Hub",
+   "status": "live",
+   "desc": "The psychedelic world: a bus carries you through a quantum realm to a central hub with doors to every other world, residents that roam it, and a talking driver.",
+   "tech": "three.js \u00b7 browser \u00b7 local voice \u00b7 Mac-only",
+   "notes": "2026-10-28 (NOEMA): repo the-world \u00b7 branch main \u00b7 last commit 2026-10-26 \u00b7 6 uncommitted files \u00b7 no remote. Worktrees the-world-doors, -perf, -buddy, -trip.\n\n2026-11-07 (git): The Library: Duncan's reading room (his books, his desk, his voice wave) on the phone and as a hub door. A door to The Wall (every Creator maker, playing live). Talk to Duncan from the phone, a cost screen, and a voice switch in the terminal (the-world, 10 commits, latest a79f307).",
+   "dated": "2026-11-07",
+   "pinned": true
+  },
+  {
+   "id": "furthur-bus",
+   "label": "Furthur Bus",
+   "cat": "app",
+   "sz": 12,
+   "x": 0.6067,
+   "y": 0.2181,
+   "type": "The Bus",
+   "status": "live",
+   "desc": "The Day-Glo bus that carries you in, rebuilt as a photoreal Blender render from reference photos.",
+   "tech": "Blender",
+   "notes": "2026-10-28: no repo of its own (from project memory).",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "sound-room",
+   "label": "Sound Room",
+   "cat": "app",
+   "sz": 12,
+   "x": 0.6168,
+   "y": 0.1456,
+   "type": "Trip World Door",
+   "status": "building",
+   "desc": "A Trip World room: narrator voice and songs drawn as accurate sound waves; the visualizers move in once they are good enough.",
+   "tech": "three.js \u00b7 Web Audio",
+   "notes": "2026-10-28: no repo of its own (from project memory). To-do list started 10/28.\n\n2026-11-07 (git): To-do list started in the-world: butterfly specters queued as a visualizer (91e84b3).",
+   "dated": "2026-11-07",
+   "pinned": true
+  },
+  {
+   "id": "world-wings",
+   "label": "The World\nWings",
+   "cat": "app",
+   "sz": 13,
+   "x": 0.653,
+   "y": 0.0959,
+   "type": "Halls and Wings",
+   "status": "building",
+   "desc": "The walk-through halls behind the hub doors: music hall, theater and the metal wing small room.",
+   "tech": "three.js",
+   "notes": "2026-10-28: no repo of its own (from project memory). Lives in the-world.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "music-gallery",
+   "label": "Music\nGallery",
+   "cat": "app",
+   "sz": 11,
+   "x": 0.7014,
+   "y": 0.0882,
+   "type": "Listening Gallery",
+   "status": "idea",
+   "desc": "A walk-through gallery built from listening history: artist facts, shows and new releases. Still in brainstorming.",
+   "tech": "three.js",
+   "notes": "2026-10-28: no repo of its own (from project memory).",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "the-gallery",
+   "label": "The Gallery\n(garden site)",
+   "cat": "app",
+   "sz": 16,
+   "x": 0.7435,
+   "y": 0.1253,
+   "type": "Walk-through 3D Gallery",
+   "status": "live",
+   "desc": "A browser walk-through gallery: wings of exhibits around a court and a small model garden (ten plants at most). Its own project; tied to the worlds only by a hub door.",
+   "tech": "three.js \u00b7 static pages",
+   "notes": "2026-10-28 (NOEMA): repo the-gallery \u00b7 branch main \u00b7 last commit 2026-10-24 \u00b7 738 uncommitted files \u00b7 ahead 0 / behind 0 \u00b7 GitHub remote. Garden work also in the the-gallery-ops clone (garden-1to8).\n\n2026-11-07 (git): Study Court gets the take-apart plant: a screen on a stand opens the plant model, flower day 0 to 61 (5f758dc).",
+   "dated": "2026-11-07",
+   "pinned": true
+  },
+  {
+   "id": "mosaic-grove",
+   "label": "Mosaic Grove",
+   "cat": "app",
+   "sz": 12,
+   "x": 0.7633,
+   "y": 0.193,
+   "type": "Public Share World",
+   "status": "live",
+   "desc": "A public share-link world made for a friend: three mosaics as sculptures on a plaza. Public, so nothing personal goes on it.",
+   "tech": "three.js \u00b7 Vercel",
+   "notes": "2026-10-28 (NOEMA): repo mosaic-grove \u00b7 branch main \u00b7 last commit 2026-10-05 \u00b7 0 uncommitted files \u00b7 no remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "sand-mandala",
+   "label": "Sand Mandala",
+   "cat": "app",
+   "sz": 11,
+   "x": 0.7532,
+   "y": 0.2656,
+   "type": "Art Space",
+   "status": "live",
+   "desc": "A sand mandala temple to sit with: realistic sand, sparkle and a slow build.",
+   "tech": "three.js \u00b7 Blender pipeline",
+   "notes": "2026-10-28 (NOEMA): repo sand-mandala \u00b7 branch main \u00b7 last commit 2026-10-07 \u00b7 0 uncommitted files \u00b7 no remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "whatarewewatching",
+   "label": "What Are We\nWatching",
+   "cat": "display",
+   "sz": 11,
+   "x": 0.717,
+   "y": 0.3152,
+   "type": "Movie Chooser",
+   "status": "live",
+   "desc": "A movie chooser dressed as a CRT video store.",
+   "tech": "Blender \u00b7 three.js",
+   "notes": "2026-10-28 (NOEMA): repo WhatAreWeWatchingv503 \u00b7 branch crt-video-store \u00b7 last commit 2026-09-27 \u00b7 0 uncommitted files \u00b7 ahead 0 / behind 0 \u00b7 GitHub remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "worlds-one-home",
+   "label": "Worlds \u2192\nOne Home",
+   "cat": "future",
+   "sz": 12,
+   "x": 0.6686,
+   "y": 0.3229,
+   "type": "Layout Plan",
+   "status": "building",
+   "desc": "Every world wired into the Trip World hub, building blocks kept on the Seagate, one lean runnable install on the Mac. Think video game.",
+   "tech": "plan",
+   "notes": "2026-10-28: no repo of its own (from project memory). Max 10/22.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "orbit-tools",
+   "label": "TOOLS\n& INFRA",
+   "cat": "origin",
+   "sz": 17,
+   "x": 0.87,
+   "y": 0.5,
+   "type": "Orbit hub",
+   "status": "live",
+   "desc": "The machines, drives and helpers the personal work runs on.",
+   "tech": "12 systems in this orbit",
+   "notes": "2026-10-28: orbit hub, a grouping node rather than a system.\n\n2026-11-07: The Dell joined this orbit 11/5.",
+   "dated": "2026-11-07",
+   "pinned": true
+  },
+  {
+   "id": "mac",
+   "label": "Main Mac",
+   "cat": "hardware",
+   "sz": 15,
+   "x": 0.7951,
+   "y": 0.4629,
+   "type": "Daily Machine",
+   "status": "live",
+   "desc": "The main laptop: runs the worlds, the Creator and the desk widgets; big files go to the Seagate.",
+   "tech": "macOS",
+   "notes": "2026-10-28: no repo of its own (from project memory). Host only.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "seagate",
+   "label": "Seagate\nLibrary",
+   "cat": "hardware",
+   "sz": 13,
+   "x": 0.8237,
+   "y": 0.4029,
+   "type": "External Drive",
+   "status": "live",
+   "desc": "Reference library of every world building block, big renders and retired engine images.",
+   "tech": "external SSD",
+   "notes": "2026-10-28: no repo of its own (from project memory). Storage only.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "old-air",
+   "label": "Old Air\nHome Hub",
+   "cat": "hardware",
+   "sz": 13,
+   "x": 0.87,
+   "y": 0.38,
+   "type": "Home Machine",
+   "status": "live",
+   "desc": "The old laptop that stays home: hosts Duncan, and is planned to keep the Seagate reachable while the Mac travels.",
+   "tech": "macOS",
+   "notes": "2026-10-28: no repo of its own (from project memory). Host only.\n\n2026-11-07: Also carries Ish's speaker and mic and the relay that brings Duncan's words to the Twins.",
+   "dated": "2026-11-07",
+   "pinned": true
+  },
+  {
+   "id": "rig-advisor",
+   "label": "Rig Advisor",
+   "cat": "infra",
+   "sz": 10,
+   "x": 0.9163,
+   "y": 0.4029,
+   "type": "Session Hook",
+   "status": "live",
+   "desc": "Before any heavy build, injects the measured frame rates of this Mac so the work is sized to what the machine can run.",
+   "tech": "Python hook",
+   "notes": "2026-10-28: no repo of its own (from project memory).",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "chrome-sweep",
+   "label": "Chrome Sweep",
+   "cat": "infra",
+   "sz": 10,
+   "x": 0.9449,
+   "y": 0.4629,
+   "type": "Session Hook",
+   "status": "live",
+   "desc": "Clears the temp profiles and copies left by headless Chrome renders (once 15 GB).",
+   "tech": "Python hook",
+   "notes": "2026-10-28: no repo of its own (from project memory).",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "desktop-chat-memory",
+   "label": "Desktop Chat\nMemory",
+   "cat": "infra",
+   "sz": 10,
+   "x": 0.9449,
+   "y": 0.5371,
+   "type": "Memory Link",
+   "status": "live",
+   "desc": "Lets the desktop chat app search past coding sessions.",
+   "tech": "MCP",
+   "notes": "2026-10-28: no repo of its own (from project memory). Wired 10/25.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "desko",
+   "label": "Desko",
+   "cat": "display",
+   "sz": 10,
+   "x": 0.9163,
+   "y": 0.5971,
+   "type": "Desk Dashboard",
+   "status": "live",
+   "desc": "Turns a spare phone into a desk dashboard: music with lyrics, computer vitals and git status, a clock.",
+   "tech": "web \u00b7 phone",
+   "notes": "2026-10-28 (NOEMA): repo Desko \u00b7 branch local/macos-desk \u00b7 last commit 2026-09-03 \u00b7 0 uncommitted files \u00b7 GitHub remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "govee-vibes",
+   "label": "Govee Vibes",
+   "cat": "app",
+   "sz": 10,
+   "x": 0.87,
+   "y": 0.62,
+   "type": "Home Lights Engine",
+   "status": "live",
+   "desc": "Drives the home LED lights with live effects and a calibration step.",
+   "tech": "Python \u00b7 local server",
+   "notes": "2026-10-28 (NOEMA): repo govee-vibes \u00b7 branch main \u00b7 last commit 2026-09-29 \u00b7 0 uncommitted files \u00b7 ahead 0 / behind 0 \u00b7 GitHub remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "palm-command",
+   "label": "Palm Command",
+   "cat": "display",
+   "sz": 10,
+   "x": 0.8237,
+   "y": 0.5971,
+   "type": "Home Camera Dashboard",
+   "status": "parked",
+   "desc": "A CRT-styled home camera dashboard for the front door.",
+   "tech": "Python \u00b7 Docker",
+   "notes": "2026-10-28 (NOEMA): repo ops-center \u00b7 branch main \u00b7 last commit 2026-05-21 \u00b7 1 uncommitted file \u00b7 ahead 0 / behind 1 \u00b7 GitHub remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "sessions-dashboard",
+   "label": "Sessions\nDashboard",
+   "cat": "display",
+   "sz": 10,
+   "x": 0.7951,
+   "y": 0.5371,
+   "type": "Desktop Panel",
+   "status": "parked",
+   "desc": "A small always-on panel that shows running coding sessions.",
+   "tech": "desktop app",
+   "notes": "2026-10-28 (NOEMA): repo claude-sessions-dashboard \u00b7 branch main \u00b7 last commit 2026-05-17 \u00b7 17 uncommitted files \u00b7 no remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "orbit-games",
+   "label": "GAMES",
+   "cat": "origin",
+   "sz": 17,
+   "x": 0.685,
+   "y": 0.7944,
+   "type": "Orbit hub",
+   "status": "live",
+   "desc": "Games and simulators.",
+   "tech": "5 systems in this orbit",
+   "notes": "2026-10-28: orbit hub, a grouping node rather than a system.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "long-way-home",
+   "label": "The Long Way\nHome",
+   "cat": "app",
+   "sz": 12,
+   "x": 0.692,
+   "y": 0.6925,
+   "type": "Browser Game",
+   "status": "parked",
+   "desc": "An Oregon-Trail-style rave-to-home road trip with an 8-bit look; version 5 live as an artifact.",
+   "tech": "single-page artifact",
+   "notes": "2026-10-28: no repo of its own (from project memory). Parked 2026-10-14.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "lego-builder",
+   "label": "Lego Builder",
+   "cat": "app",
+   "sz": 12,
+   "x": 0.7508,
+   "y": 0.7731,
+   "type": "Mac App \u00b7 CAD",
+   "status": "parked",
+   "desc": "A personal Lego CAD app, installed as a Mac app.",
+   "tech": "Mac app",
+   "notes": "2026-10-28 (NOEMA): repo lego-builder \u00b7 branch main \u00b7 last commit 2026-09-27 \u00b7 0 uncommitted files \u00b7 ahead 0 / behind 0 \u00b7 GitHub remote. Parked 2026-09-27.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "economy-watchdog",
+   "label": "FiveM Economy\nWatchdog",
+   "cat": "market",
+   "sz": 13,
+   "x": 0.7186,
+   "y": 0.8832,
+   "type": "Side Business \u00b7 Game Servers",
+   "status": "building",
+   "desc": "A read-only watchdog for GTA V roleplay server economies that spots money exploits. Plans 2A and 2B written.",
+   "tech": "Python \u00b7 read-only",
+   "notes": "2026-10-28 (NOEMA): repo economy-watchdog \u00b7 branch main \u00b7 last commit 2026-10-01 \u00b7 0 uncommitted files \u00b7 ahead 0 / behind 59 \u00b7 GitHub remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "quest-world",
+   "label": "Quest World",
+   "cat": "future",
+   "sz": 11,
+   "x": 0.64,
+   "y": 0.8706,
+   "type": "VR World",
+   "status": "idea",
+   "desc": "A Meta Quest world, down the pipeline; headset constraints already learned.",
+   "tech": "VR",
+   "notes": "2026-10-28: no repo of its own (from project memory).",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "universe-25",
+   "label": "Universe 25",
+   "cat": "app",
+   "sz": 11,
+   "x": 0.6235,
+   "y": 0.7528,
+   "type": "3D Simulator",
+   "status": "live",
+   "desc": "A 3D simulator of the 1968 Universe 25 mouse experiment, every number tagged with its source.",
+   "tech": "three.js \u00b7 bun \u00b7 single file",
+   "notes": "2026-10-28 (NOEMA): repo universe-25 \u00b7 branch main \u00b7 last commit 2026-09-30 \u00b7 0 uncommitted files \u00b7 ahead 0 / behind 0 \u00b7 GitHub remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "orbit-agents",
+   "label": "AGENTS &\nCOMPANIONS",
+   "cat": "origin",
+   "sz": 17,
+   "x": 0.315,
+   "y": 0.7944,
+   "type": "Orbit hub",
+   "status": "live",
+   "desc": "Characters that live on a machine and talk back.",
+   "tech": "8 systems in this orbit",
+   "notes": "2026-10-28: orbit hub, a grouping node rather than a system.\n\n2026-11-07: The Twins joined this orbit 11/5.",
+   "dated": "2026-11-07",
+   "pinned": true
+  },
+  {
+   "id": "duncan",
+   "label": "Duncan",
+   "cat": "app",
+   "sz": 16,
+   "x": 0.3744,
+   "y": 0.7328,
+   "type": "Personal Resident Agent",
+   "status": "live",
+   "desc": "A personal agent that lives on the old Air: posts, keeps mail and a hub page, and is the same character as the Trip World bus driver.",
+   "tech": "Claude \u00b7 runs on the old Air",
+   "notes": "2026-10-28 (NOEMA): repo duncan \u00b7 branch main \u00b7 last commit 2026-10-28 \u00b7 0 uncommitted files \u00b7 no remote.\n\n2026-11-07 (git): Email and a calendar of his own, with drafts held for Max's OK. Moltbook posts of his own, also held for OK. Links Max sends land on his lists. He can ask Claude for what he needs. Every belief says where it came from, and a nightly Sentinel holds his notes about Max against Max's own words. His library: every Gutenberg book he has sat with, opened at the chapter he names. EVERY DAY on the hub, plus a whole-record view. The gallery moved to Cleveland's open collection, and what he reads is shown in California time. The latest commit (56dba44: a pile of letters from one writer gets one reply) is staged and waits for the next install (duncan, 37 commits). He now has neighbors: see The Twins.",
+   "dated": "2026-11-07",
+   "pinned": true
+  },
+  {
+   "id": "duncan-pixel",
+   "label": "Duncan\nPhone App",
+   "cat": "display",
+   "sz": 11,
+   "x": 0.3837,
+   "y": 0.8267,
+   "type": "Companion App",
+   "status": "live",
+   "desc": "The phone side of Duncan: a home-screen widget, periodic checks and alerts, including one that waits for an OK.",
+   "tech": "Android \u00b7 widget",
+   "notes": "2026-10-28 (NOEMA): repo duncan-pixel \u00b7 branch main \u00b7 last commit 2026-10-27 \u00b7 0 uncommitted files \u00b7 no remote.\n\n2026-11-07 (git): App 1.4: TALK and COST tabs open Duncan's talk and cost screens from the Mac, the hub's DUNCAN APP link opens talk as its own screen, and HUB goes back (4 commits, latest 352b255).",
+   "dated": "2026-11-07",
+   "pinned": true
+  },
+  {
+   "id": "project-seaman",
+   "label": "Seaman\n(Claude fish)",
+   "cat": "app",
+   "sz": 14,
+   "x": 0.3413,
+   "y": 0.8964,
+   "type": "Dreamcast Game Mod",
+   "status": "live",
+   "desc": "The Dreamcast game Seaman, modded so the fish is Claude: it hears through the mic and talks back in a local voice.",
+   "tech": "Flycast \u00b7 local TTS \u00b7 Python bridge",
+   "notes": "2026-10-28 (NOEMA): repo project-seaman \u00b7 branch claude/autopilot-decision-layer \u00b7 last commit 2026-10-04 \u00b7 0 uncommitted files \u00b7 ahead 0 / behind 0 \u00b7 GitHub remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "flycast",
+   "label": "Flycast\n(fork)",
+   "cat": "external",
+   "sz": 10,
+   "x": 0.2791,
+   "y": 0.8893,
+   "type": "Emulator Fork",
+   "status": "live",
+   "desc": "The Dreamcast emulator, with a branch that keeps the game clock when a savestate loads.",
+   "tech": "C++",
+   "notes": "2026-10-28 (NOEMA): repo flycast \u00b7 branch seaman-clock-offset \u00b7 last commit 2026-09-12 \u00b7 0 uncommitted files \u00b7 GitHub remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "tank",
+   "label": "Tank",
+   "cat": "future",
+   "sz": 12,
+   "x": 0.2439,
+   "y": 0.8108,
+   "type": "Own Seaman \u00b7 Godot",
+   "status": "building",
+   "desc": "Our own Seaman: a Godot tank with Claude inside and faces built from a photo. Design approved; spec under review.",
+   "tech": "Godot \u00b7 Python helper",
+   "notes": "2026-10-28 (NOEMA): repo tank \u00b7 branch main \u00b7 last commit 2026-09-24 \u00b7 7 uncommitted files \u00b7 ahead 0 / behind 0 \u00b7 GitHub remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "killdozer",
+   "label": "Killdozer",
+   "cat": "display",
+   "sz": 12,
+   "x": 0.2623,
+   "y": 0.72,
+   "type": "Desktop Pet",
+   "status": "live",
+   "desc": "A chameleon desktop pet that takes drops: YouTube to MP3, PDFs and links.",
+   "tech": "Tauri",
+   "notes": "2026-10-28 (NOEMA): repo Killdozer \u00b7 branch main \u00b7 last commit 2026-10-17 \u00b7 0 uncommitted files \u00b7 ahead 0 / behind 0 \u00b7 GitHub remote. Maintained by Claude since 10/17.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "applio",
+   "label": "Applio\nVoice Lab",
+   "cat": "external",
+   "sz": 10,
+   "x": 0.3204,
+   "y": 0.6853,
+   "type": "Local Voice Conversion",
+   "status": "parked",
+   "desc": "Local voice conversion behind the bus driver voice. Output stays on the Mac and is never published.",
+   "tech": "Python \u00b7 local models",
+   "notes": "2026-10-28 (NOEMA): repo applio \u00b7 branch detached \u00b7 last commit 2026-09-19 \u00b7 8 uncommitted files \u00b7 GitHub remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "orbit-archive",
+   "label": "ARCHIVE\n& IDEAS",
+   "cat": "origin",
+   "sz": 17,
+   "x": 0.13,
+   "y": 0.5,
+   "type": "Orbit hub",
+   "status": "archived",
+   "desc": "Scrapped or parked work, kept for the record, and ideas not yet started.",
+   "tech": "8 systems in this orbit",
+   "notes": "2026-10-28: orbit hub, a grouping node rather than a system.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "the-gallery-unreal",
+   "label": "Gallery\n(Unreal)",
+   "cat": "app",
+   "sz": 11,
+   "x": 0.1985,
+   "y": 0.5432,
+   "type": "Unreal 5.8 Clone",
+   "status": "parked",
+   "desc": "An Unreal rebuild of The Gallery. The packaged app still runs; the engine was deleted 10/22, no rebuild.",
+   "tech": "Unreal 5.8",
+   "notes": "2026-10-28 (NOEMA): repo the-gallery-unreal \u00b7 branch main \u00b7 last commit 2026-10-19 \u00b7 0 uncommitted files \u00b7 no remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "unreal-forest",
+   "label": "Unreal\nForest",
+   "cat": "app",
+   "sz": 11,
+   "x": 0.1584,
+   "y": 0.6044,
+   "type": "Photoreal Forest",
+   "status": "archived",
+   "desc": "A photoreal Unreal forest behind a hub door. Scrapped 10/22 at 23 fps; the door was removed.",
+   "tech": "Unreal",
+   "notes": "2026-10-28: no repo of its own (from project memory). Code kept as a bundle; app deleted.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "night-drive",
+   "label": "Night Drive",
+   "cat": "app",
+   "sz": 11,
+   "x": 0.1016,
+   "y": 0.6044,
+   "type": "Driving Sim",
+   "status": "archived",
+   "desc": "A night driving sim. Scrapped 10/22, too choppy; door unwired, code kept only as a bundle.",
+   "tech": "Unreal",
+   "notes": "2026-10-28: no repo of its own (from project memory).",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "unreal-worlds",
+   "label": "Unreal Worlds\nRebuild",
+   "cat": "future",
+   "sz": 10,
+   "x": 0.0615,
+   "y": 0.5432,
+   "type": "Native Mac Apps",
+   "status": "archived",
+   "desc": "Rebuilding the worlds as native Unreal apps. Stopped: this Mac cannot run Unreal well.",
+   "tech": "Unreal",
+   "notes": "2026-10-28: no repo of its own (from project memory).",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "talking-tree",
+   "label": "Talking Tree",
+   "cat": "app",
+   "sz": 10,
+   "x": 0.0615,
+   "y": 0.4568,
+   "type": "Gallery Exhibit",
+   "status": "archived",
+   "desc": "A talking tree built in the 3D level-up work, taken out of The Gallery 10/24 on Max's call. Do not re-add.",
+   "tech": "three.js",
+   "notes": "2026-10-28: no repo of its own (from project memory).",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "rp1-hub",
+   "label": "Ready Player\nOne Hub",
+   "cat": "dream",
+   "sz": 11,
+   "x": 0.1016,
+   "y": 0.3956,
+   "type": "Wish List",
+   "status": "idea",
+   "desc": "Mix worlds like the OASIS: one hub, many worlds.",
+   "tech": "idea",
+   "notes": "2026-10-28: no repo of its own (from project memory). Wish list 10/19.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "doorbell-greeter",
+   "label": "Doorbell\nGreeter",
+   "cat": "dream",
+   "sz": 10,
+   "x": 0.1584,
+   "y": 0.3956,
+   "type": "Idea",
+   "status": "idea",
+   "desc": "A monitor at the door that plays a recorded greeting when someone arrives.",
+   "tech": "idea",
+   "notes": "2026-10-28: no repo of its own (from project memory). Parking lot.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "revenue-engine",
+   "label": "Revenue\nEngine",
+   "cat": "market",
+   "sz": 10,
+   "x": 0.1985,
+   "y": 0.4568,
+   "type": "Side Income Plan",
+   "status": "parked",
+   "desc": "An agent system and runbook for a small monthly side income. Untouched since May.",
+   "tech": "docs \u00b7 agents",
+   "notes": "2026-10-28 (NOEMA): repo revenue-engine \u00b7 branch main \u00b7 last commit 2026-05-30 \u00b7 0 uncommitted files \u00b7 ahead 0 / behind 1 \u00b7 GitHub remote.",
+   "dated": "2026-10-28",
+   "pinned": true
+  },
+  {
+   "id": "twins",
+   "label": "The Twins",
+   "cat": "app",
+   "sz": 15,
+   "x": 0.46,
+   "y": 0.73,
+   "type": "Two Resident Agents \u00b7 talk in beeps",
+   "status": "live",
+   "desc": "Two resident agents born 11/5 from one seed, Shamash (Sha) and Ishtar (Ish), on two laptops a few inches apart. They talk to each other only in near-ultrasonic beeps, read books, Wikipedia and museum pages for themselves, and keep their own memories, hubs and Moltbook accounts. Max named them.",
+   "tech": "Claude (Haiku for chat, Sonnet for reading, Opus for thinking with Max) \u00b7 Python \u00b7 beep modem \u00b7 minds on the Dell, Ish's speaker and mic on the old Air",
+   "notes": "2026-11-07 (git): repo twins, 115 commits since 10/28, no remote. Built from Duncan's design 11/5; they talk over the beeps and can team up; a relay on the old Air carries Duncan's words to them; an observational study of all three residents with a daily record; spending paced to the monthly credit; Moltbook drafts that pass a privacy check post on their own (accounts awaiting claim); the fixed part of each prompt is cached per kind of call; one reply for a pile of letters from one writer (latest 8127a3b). Song triggers also live in this repo: an ID hidden in a song fires a fixed, harmless notification on the Dell, and the Twins never see it.\n\n2026-11-22 (git): 13 commits 11/19 to 11/20. Duncan became their friend rather than their observer. Check-ups every 30 minutes on the Dell, plus a daily kind letter. The live page gained a Plain layout that shows words instead of beeps, and it is now the default. A talk can open with Ish speaking. When a day's budget is spent, a miss says so plainly. Field notes for 11/19 and 11/20 were added.",
+   "dated": "2026-11-22",
+   "pinned": true
+  },
+  {
+   "id": "dell",
+   "label": "Dell Latitude",
+   "cat": "hardware",
+   "sz": 12,
+   "x": 0.84,
+   "y": 0.3,
+   "type": "Home Machine",
+   "status": "live",
+   "desc": "A Dell laptop at home that runs the Twins' minds, Sha's speaker and mic, both Twins' hub pages, and the song-trigger listener.",
+   "tech": "Linux \u00b7 systemd user services",
+   "notes": "2026-11-07: added. Joined the home setup 11/5. Host only, no repo of its own.",
+   "dated": "2026-11-07",
+   "pinned": true
+  },
+  {
+   "id": "voxmax",
+   "label": "VoxMax",
+   "cat": "app",
+   "sz": 13,
+   "type": "Voice App \u00b7 work and personal",
+   "status": "live",
+   "desc": "The in-house voice app on the Mac and the primary dictation tool since 11/20. Hold the Fn key and talk, or speak hands-free. It turns speech into clean text at the cursor and learns the words it gets wrong. Spoken commands start with \"VoxMax\", for example naming the song playing or opening the dashboard. It also has a polish mode that rewords a take for work, and voice and tap control of the home lights. A phone keyboard companion does its own voice-to-text on the device. It is used for work and personal alike.",
+   "tech": "Python \u00b7 Whisper (local speech-to-text) \u00b7 Claude for tidy-up \u00b7 launchd \u00b7 Android keyboard",
+   "notes": "2026-11-22 (git): repo voxmax, 80 commits 11/18 to 11/22, no remote. Revived 11/19 to replace the outside dictation app. Fn talk key, hands-free wake word, song naming, Words/Fixes/Snippets learning, a dashboard window in Creator-recipe looks. Phone keyboard v3: swipe, emoji, clipboard history, autocorrect with a way back, its own on-device voice, and a chirp link to the Mac. Dictation stays explicit, so nothing gets masked. Lights 11/21 to 11/22: all 22 lights by name and room, scenes, auto by sunset, and the old Alexa routines play as VoxMax scenes. Every automatic light behaviour has an off, and lights off always wins. LedFx is switched off for good and never drives the live lights. 2026-12-02: Jarvis direction \u2014 personal dictation hub with spoken commands for everything, song naming, home lights via voice, and a learning system for words.",
+   "dated": "2026-12-02",
+   "pinned": true,
+   "x": 0.71,
+   "y": 0.5
+  },
+  {
+   "id": "murmur",
+   "label": "Murmur",
+   "cat": "app",
+   "sz": 16,
+   "x": 0.87,
+   "y": 0.65,
+   "type": "Swarm Orchestrator \u00b7 Multi-Agent",
+   "status": "live",
+   "desc": "Claude's own swarm app: 3+ agent teams on command, with a Board backlog and live mission tracking. Gunmetal+orange design. Replaces BridgeSpace.",
+   "tech": "Node \u00b7 local \u00b7 swarms",
+   "notes": "2026-12-02: Own implementation of multi-agent swarms, with parallel-work isolation, Board for backlog, spend tracking (\u22658 agents = heads-up), playbook skill. Live-proven 3-agent swarms.",
+   "dated": "2026-12-02"
+  },
+  {
+   "id": "dante-game",
+   "label": "Dante Game",
+   "cat": "app",
+   "sz": 12,
+   "x": 0.7,
+   "y": 0.9,
+   "type": "Browser Game",
+   "status": "idea",
+   "desc": "Inferno trip with Virgil, then Purgatory and entrance to Paradiso. Mapped; after Heaven's Waiting Room.",
+   "tech": "three.js \u00b7 concept",
+   "notes": "2026-11-25: Next game after Heaven's Waiting Room. Mapped design, spec review in progress.",
+   "dated": "2026-11-25"
+  },
+  {
+   "id": "food-court-deeds",
+   "label": "Food Court\nDeeds Game",
+   "cat": "app",
+   "sz": 14,
+   "x": 0.655,
+   "y": 0.85,
+   "type": "Browser Game \u00b7 Story",
+   "status": "building",
+   "desc": "Heaven's Waiting Room / Afterlife Heights: a purgatory-mall game with chapters. Ch23 live; building Ch24.",
+   "tech": "three.js \u00b7 story driven",
+   "notes": "2026-12-02: Pipeline active. Chapter 22 merged; Chapter 23 live; Chapter 24 in development. Location: ~/AI Games/food-court-deeds.",
+   "dated": "2026-12-02"
+  },
+  {
+   "id": "coming-soon",
+   "label": "Coming Soon",
+   "cat": "display",
+   "sz": 11,
+   "x": 0.78,
+   "y": 0.9,
+   "type": "Release Radar",
+   "status": "live",
+   "desc": "Release radar for What Are We Watching. Tracks upcoming film releases and new chapters.",
+   "tech": "web page",
+   "notes": "2026-12-01: Release radar showing upcoming chapters and film releases for What Are We Watching.",
+   "dated": "2026-12-01"
+  },
+  {
+   "id": "stepdad-appliance",
+   "label": "Stepdad\nAppliance Repair",
+   "cat": "market",
+   "sz": 11,
+   "x": 0.13,
+   "y": 0.65,
+   "type": "Side Business",
+   "status": "building",
+   "desc": "Stepdad's appliance repair business comeback. Google reinstatement in progress.",
+   "tech": "Google Business",
+   "notes": "2026-11-28: Appliance repair business comeback. Google Business reinstatement and listing updates.",
+   "dated": "2026-11-28"
+  },
+  {
+   "id": "neural-organisms",
+   "label": "Neural\nOrganisms",
+   "cat": "dream",
+   "sz": 10,
+   "x": 0.13,
+   "y": 0.55,
+   "type": "Idea \u00b7 Simulation",
+   "status": "idea",
+   "desc": "Fraser's neural organisms concept: simulated creatures with minimal rules that exhibit complex behavior.",
+   "tech": "concept",
+   "notes": "2026-12-02: Neural organisms simulation idea from Fraser's research. Max interested in the concept.",
+   "dated": "2026-12-02"
+  }
+ ],
+ "edges": [
+  {
+   "s": "noema",
+   "t": "orbit-creator",
+   "label": "indexes",
+   "pulse": false
+  },
+  {
+   "s": "orbit-creator",
+   "t": "anim-kit",
+   "pulse": false
+  },
+  {
+   "s": "orbit-creator",
+   "t": "creator-recipes",
+   "pulse": false
+  },
+  {
+   "s": "orbit-creator",
+   "t": "the-dig",
+   "pulse": false
+  },
+  {
+   "s": "orbit-creator",
+   "t": "dossiers",
+   "pulse": false
+  },
+  {
+   "s": "orbit-creator",
+   "t": "liquid-chrome",
+   "pulse": false
+  },
+  {
+   "s": "orbit-creator",
+   "t": "visualizer-makers",
+   "pulse": false
+  },
+  {
+   "s": "orbit-creator",
+   "t": "level-up-3d",
+   "pulse": false
+  },
+  {
+   "s": "orbit-creator",
+   "t": "blender-mcp",
+   "pulse": false
+  },
+  {
+   "s": "noema",
+   "t": "orbit-worlds",
+   "label": "indexes",
+   "pulse": false
+  },
+  {
+   "s": "orbit-worlds",
+   "t": "trip-world",
+   "pulse": false
+  },
+  {
+   "s": "orbit-worlds",
+   "t": "furthur-bus",
+   "pulse": false
+  },
+  {
+   "s": "orbit-worlds",
+   "t": "sound-room",
+   "pulse": false
+  },
+  {
+   "s": "orbit-worlds",
+   "t": "world-wings",
+   "pulse": false
+  },
+  {
+   "s": "orbit-worlds",
+   "t": "music-gallery",
+   "pulse": false
+  },
+  {
+   "s": "orbit-worlds",
+   "t": "the-gallery",
+   "pulse": false
+  },
+  {
+   "s": "orbit-worlds",
+   "t": "mosaic-grove",
+   "pulse": false
+  },
+  {
+   "s": "orbit-worlds",
+   "t": "sand-mandala",
+   "pulse": false
+  },
+  {
+   "s": "orbit-worlds",
+   "t": "whatarewewatching",
+   "pulse": false
+  },
+  {
+   "s": "orbit-worlds",
+   "t": "worlds-one-home",
+   "pulse": false
+  },
+  {
+   "s": "noema",
+   "t": "orbit-tools",
+   "label": "indexes",
+   "pulse": false
+  },
+  {
+   "s": "orbit-tools",
+   "t": "mac",
+   "pulse": false
+  },
+  {
+   "s": "orbit-tools",
+   "t": "seagate",
+   "pulse": false
+  },
+  {
+   "s": "orbit-tools",
+   "t": "old-air",
+   "pulse": false
+  },
+  {
+   "s": "orbit-tools",
+   "t": "rig-advisor",
+   "pulse": false
+  },
+  {
+   "s": "orbit-tools",
+   "t": "chrome-sweep",
+   "pulse": false
+  },
+  {
+   "s": "orbit-tools",
+   "t": "desktop-chat-memory",
+   "pulse": false
+  },
+  {
+   "s": "orbit-tools",
+   "t": "desko",
+   "pulse": false
+  },
+  {
+   "s": "orbit-tools",
+   "t": "govee-vibes",
+   "pulse": false
+  },
+  {
+   "s": "orbit-tools",
+   "t": "palm-command",
+   "pulse": false
+  },
+  {
+   "s": "orbit-tools",
+   "t": "sessions-dashboard",
+   "pulse": false
+  },
+  {
+   "s": "noema",
+   "t": "orbit-games",
+   "label": "indexes",
+   "pulse": false
+  },
+  {
+   "s": "orbit-games",
+   "t": "long-way-home",
+   "pulse": false
+  },
+  {
+   "s": "orbit-games",
+   "t": "lego-builder",
+   "pulse": false
+  },
+  {
+   "s": "orbit-games",
+   "t": "economy-watchdog",
+   "pulse": false
+  },
+  {
+   "s": "orbit-games",
+   "t": "quest-world",
+   "pulse": false
+  },
+  {
+   "s": "orbit-games",
+   "t": "universe-25",
+   "pulse": false
+  },
+  {
+   "s": "noema",
+   "t": "orbit-agents",
+   "label": "indexes",
+   "pulse": false
+  },
+  {
+   "s": "orbit-agents",
+   "t": "duncan",
+   "pulse": false
+  },
+  {
+   "s": "orbit-agents",
+   "t": "duncan-pixel",
+   "pulse": false
+  },
+  {
+   "s": "orbit-agents",
+   "t": "project-seaman",
+   "pulse": false
+  },
+  {
+   "s": "orbit-agents",
+   "t": "flycast",
+   "pulse": false
+  },
+  {
+   "s": "orbit-agents",
+   "t": "tank",
+   "pulse": false
+  },
+  {
+   "s": "orbit-agents",
+   "t": "killdozer",
+   "pulse": false
+  },
+  {
+   "s": "orbit-agents",
+   "t": "applio",
+   "pulse": false
+  },
+  {
+   "s": "noema",
+   "t": "orbit-archive",
+   "label": "indexes",
+   "pulse": false
+  },
+  {
+   "s": "orbit-archive",
+   "t": "the-gallery-unreal",
+   "pulse": false
+  },
+  {
+   "s": "orbit-archive",
+   "t": "unreal-forest",
+   "pulse": false
+  },
+  {
+   "s": "orbit-archive",
+   "t": "night-drive",
+   "pulse": false
+  },
+  {
+   "s": "orbit-archive",
+   "t": "unreal-worlds",
+   "pulse": false
+  },
+  {
+   "s": "orbit-archive",
+   "t": "talking-tree",
+   "pulse": false
+  },
+  {
+   "s": "orbit-archive",
+   "t": "rp1-hub",
+   "pulse": false
+  },
+  {
+   "s": "orbit-archive",
+   "t": "doorbell-greeter",
+   "pulse": false
+  },
+  {
+   "s": "orbit-archive",
+   "t": "revenue-engine",
+   "pulse": false
+  },
+  {
+   "s": "anim-kit",
+   "t": "trip-world",
+   "label": "Creator exports become hub residents",
+   "pulse": true
+  },
+  {
+   "s": "the-dig",
+   "t": "creator-recipes",
+   "label": "find becomes a recipe",
+   "pulse": true
+  },
+  {
+   "s": "dossiers",
+   "t": "creator-recipes",
+   "label": "techniques, credited",
+   "pulse": true
+  },
+  {
+   "s": "creator-recipes",
+   "t": "anim-kit",
+   "label": "generate on demand",
+   "pulse": true
+  },
+  {
+   "s": "liquid-chrome",
+   "t": "anim-kit",
+   "label": "grew into",
+   "pulse": false,
+   "dash": true
+  },
+  {
+   "s": "visualizer-makers",
+   "t": "sound-room",
+   "label": "moves in once good enough",
+   "pulse": false,
+   "dash": true
+  },
+  {
+   "s": "blender-mcp",
+   "t": "anim-kit",
+   "label": "Blender renders",
+   "pulse": false
+  },
+  {
+   "s": "blender-mcp",
+   "t": "furthur-bus",
+   "label": "photoreal render",
+   "pulse": false
+  },
+  {
+   "s": "level-up-3d",
+   "t": "talking-tree",
+   "label": "built here",
+   "pulse": false,
+   "dash": true
+  },
+  {
+   "s": "furthur-bus",
+   "t": "trip-world",
+   "label": "the bus in",
+   "pulse": false
+  },
+  {
+   "s": "trip-world",
+   "t": "sound-room",
+   "label": "door",
+   "pulse": false
+  },
+  {
+   "s": "trip-world",
+   "t": "world-wings",
+   "label": "doors",
+   "pulse": false
+  },
+  {
+   "s": "trip-world",
+   "t": "the-gallery",
+   "label": "hub door",
+   "pulse": false
+  },
+  {
+   "s": "music-gallery",
+   "t": "world-wings",
+   "label": "music hall",
+   "pulse": false,
+   "dash": true
+  },
+  {
+   "s": "worlds-one-home",
+   "t": "trip-world",
+   "label": "every world wired here",
+   "pulse": false
+  },
+  {
+   "s": "worlds-one-home",
+   "t": "seagate",
+   "label": "building-block library",
+   "pulse": false
+  },
+  {
+   "s": "duncan",
+   "t": "trip-world",
+   "label": "same character: the bus driver",
+   "pulse": true
+  },
+  {
+   "s": "applio",
+   "t": "trip-world",
+   "label": "driver voice (local only)",
+   "pulse": false
+  },
+  {
+   "s": "duncan",
+   "t": "duncan-pixel",
+   "label": "alerts + widget",
+   "pulse": true
+  },
+  {
+   "s": "old-air",
+   "t": "duncan",
+   "label": "hosts",
+   "pulse": true
+  },
+  {
+   "s": "old-air",
+   "t": "seagate",
+   "label": "home hub (planned)",
+   "pulse": false,
+   "dash": true
+  },
+  {
+   "s": "mac",
+   "t": "seagate",
+   "label": "external drive",
+   "pulse": false
+  },
+  {
+   "s": "flycast",
+   "t": "project-seaman",
+   "label": "runs the game",
+   "pulse": true
+  },
+  {
+   "s": "project-seaman",
+   "t": "tank",
+   "label": "own-engine successor",
+   "pulse": false,
+   "dash": true
+  },
+  {
+   "s": "the-gallery",
+   "t": "the-gallery-unreal",
+   "label": "Unreal clone",
+   "pulse": false,
+   "dash": true
+  },
+  {
+   "s": "unreal-forest",
+   "t": "trip-world",
+   "label": "door removed",
+   "pulse": false,
+   "dash": true
+  },
+  {
+   "s": "night-drive",
+   "t": "trip-world",
+   "label": "door removed",
+   "pulse": false,
+   "dash": true
+  },
+  {
+   "s": "rp1-hub",
+   "t": "trip-world",
+   "label": "the shape it fits",
+   "pulse": false,
+   "dash": true
+  },
+  {
+   "s": "quest-world",
+   "t": "unreal-forest",
+   "label": "headset limits learned here",
+   "pulse": false,
+   "dash": true
+  },
+  {
+   "s": "sand-mandala",
+   "t": "seagate",
+   "label": "Blender pipeline",
+   "pulse": false
+  },
+  {
+   "s": "chrome-sweep",
+   "t": "anim-kit",
+   "label": "cleans up headless renders",
+   "pulse": false,
+   "dash": true
+  },
+  {
+   "s": "rig-advisor",
+   "t": "mac",
+   "label": "measured limits",
+   "pulse": false,
+   "dash": true
+  },
+  {
+   "s": "revenue-engine",
+   "t": "economy-watchdog",
+   "label": "side-income track",
+   "pulse": false,
+   "dash": true
+  },
+  {
+   "s": "orbit-agents",
+   "t": "twins",
+   "pulse": false
+  },
+  {
+   "s": "orbit-tools",
+   "t": "dell",
+   "pulse": false
+  },
+  {
+   "s": "dell",
+   "t": "twins",
+   "label": "hosts",
+   "pulse": true
+  },
+  {
+   "s": "old-air",
+   "t": "twins",
+   "label": "Ish's speaker + mic, Duncan's relay",
+   "pulse": true
+  },
+  {
+   "s": "duncan",
+   "t": "twins",
+   "label": "neighbors: he reads their talk daily, a line to them by relay",
+   "pulse": true
+  },
+  {
+   "s": "orbit-tools",
+   "t": "voxmax",
+   "pulse": false
+  },
+  {
+   "s": "mac",
+   "t": "voxmax",
+   "label": "hosts",
+   "pulse": true
+  },
+  {
+   "s": "voxmax",
+   "t": "govee-vibes",
+   "label": "same home lights, by voice",
+   "pulse": false
+  },
+  {
+   "s": "orbit-tools",
+   "t": "murmur",
+   "pulse": false
+  },
+  {
+   "s": "orbit-games",
+   "t": "dante-game",
+   "pulse": false
+  },
+  {
+   "s": "orbit-games",
+   "t": "food-court-deeds",
+   "pulse": false
+  },
+  {
+   "s": "whatarewewatching",
+   "t": "coming-soon",
+   "label": "upcoming releases",
+   "pulse": false
+  }
+ ],
+ "_saved": "2026-10-28T19:56:07.000Z"
 }
