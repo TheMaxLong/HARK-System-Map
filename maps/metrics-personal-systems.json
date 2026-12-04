@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:54Z",
+ "generated": "2026-12-04T15:03Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 27,
  "nodes": {
@@ -563,7 +563,7 @@
    "commits90": 16,
    "contributors": 9,
    "weeks": [
-    7,
+    6,
     4,
     0,
     0,
@@ -657,8 +657,8 @@
     0,
     0,
     79,
-    50,
-    51,
+    52,
+    49,
     7,
     81,
     12
@@ -702,10 +702,10 @@
   "murmur": {
    "firstCommit": "2026-12-02",
    "lastCommit": "2026-12-04",
-   "commits": 26,
-   "commits7": 26,
-   "commits30": 26,
-   "commits90": 26,
+   "commits": 28,
+   "commits7": 28,
+   "commits30": 28,
+   "commits90": 28,
    "contributors": 1,
    "weeks": [
     0,
@@ -719,7 +719,7 @@
     0,
     0,
     0,
-    26
+    28
    ],
    "branch": "main",
    "dirty": 0,
@@ -731,7 +731,7 @@
    "firstCommit": "2026-11-26",
    "lastCommit": "2026-12-02",
    "commits": 37,
-   "commits7": 23,
+   "commits7": 22,
    "commits30": 37,
    "commits90": 37,
    "contributors": 2,
@@ -746,8 +746,8 @@
     0,
     0,
     0,
-    14,
-    23
+    15,
+    22
    ],
    "branch": "main",
    "dirty": 50,

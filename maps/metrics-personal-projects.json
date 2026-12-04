@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:53Z",
+ "generated": "2026-12-04T15:03Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 11,
  "nodes": {
@@ -112,7 +112,7 @@
    "branch": "other",
    "dirty": 0,
    "ahead": 0,
-   "behind": 46,
+   "behind": 45,
    "lastActivity": "2026-12-03"
   },
   "hark-site": {
