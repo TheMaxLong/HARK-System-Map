@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:53Z",
+ "generated": "2026-12-04T10:54Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 27,
  "nodes": {
@@ -42,8 +42,8 @@
    "contributors": 44,
    "weeks": [
     13,
-    9,
-    13,
+    11,
+    11,
     10,
     0,
     0,
@@ -702,10 +702,10 @@
   "murmur": {
    "firstCommit": "2026-12-02",
    "lastCommit": "2026-12-04",
-   "commits": 25,
-   "commits7": 25,
-   "commits30": 25,
-   "commits90": 25,
+   "commits": 26,
+   "commits7": 26,
+   "commits30": 26,
+   "commits90": 26,
    "contributors": 1,
    "weeks": [
     0,
@@ -719,13 +719,13 @@
     0,
     0,
     0,
-    25
+    26
    ],
    "branch": "main",
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-03"
+   "lastActivity": "2026-12-04"
   },
   "food-court-deeds": {
    "firstCommit": "2026-11-26",
