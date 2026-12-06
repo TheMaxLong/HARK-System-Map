@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-06T05:18Z",
+ "generated": "2026-12-06T08:18Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 27,
  "nodes": {
   "anim-kit": {
    "firstCommit": "2026-10-12",
-   "lastCommit": "2026-12-05",
-   "commits": 544,
-   "commits7": 45,
-   "commits30": 101,
-   "commits90": 544,
+   "lastCommit": "2026-12-06",
+   "commits": 546,
+   "commits7": 47,
+   "commits30": 103,
+   "commits90": 546,
    "contributors": 1,
    "weeks": [
     0,
@@ -23,13 +23,13 @@
     3,
     4,
     45,
-    45
+    47
    ],
    "branch": "main",
    "dirty": 114,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-04",
+   "lastActivity": "2026-12-05",
    "repo": "anim-kit"
   },
   "blender-mcp": {
@@ -102,8 +102,8 @@
     0,
     0,
     83,
-    21,
-    14,
+    28,
+    7,
     7,
     0,
     1,
@@ -411,11 +411,11 @@
   },
   "duncan": {
    "firstCommit": "2026-10-26",
-   "lastCommit": "2026-12-05",
-   "commits": 109,
-   "commits7": 6,
-   "commits30": 16,
-   "commits90": 109,
+   "lastCommit": "2026-12-06",
+   "commits": 116,
+   "commits7": 10,
+   "commits30": 22,
+   "commits90": 116,
    "contributors": 1,
    "weeks": [
     0,
@@ -428,8 +428,8 @@
     11,
     1,
     1,
-    2,
-    6
+    5,
+    10
    ],
    "branch": "main",
    "dirty": 11,
@@ -646,7 +646,7 @@
    "lastCommit": "2026-12-05",
    "commits": 284,
    "commits7": 16,
-   "commits30": 160,
+   "commits30": 155,
    "commits90": 284,
    "contributors": 1,
    "weeks": [
@@ -731,7 +731,7 @@
    "firstCommit": "2026-11-26",
    "lastCommit": "2026-12-02",
    "commits": 37,
-   "commits7": 13,
+   "commits7": 12,
    "commits30": 37,
    "commits90": 37,
    "contributors": 2,
@@ -746,8 +746,8 @@
     0,
     0,
     0,
-    24,
-    13
+    25,
+    12
    ],
    "branch": "main",
    "dirty": 50,

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:18Z",
+ "generated": "2026-12-06T08:18Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 46,
  "nodes": {
@@ -354,10 +354,10 @@
   "dead-man": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-06",
-   "commits": 604,
+   "commits": 605,
    "commits7": 57,
    "commits30": 239,
-   "commits90": 340,
+   "commits90": 341,
    "contributors": 3,
    "weeks": [
     6,
@@ -366,11 +366,11 @@
     2,
     4,
     6,
-    40,
+    41,
     54,
     54,
-    55,
-    56,
+    54,
+    57,
     57
    ],
    "branch": "main",
@@ -875,10 +875,10 @@
   "offsite-archive-backup": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-06",
-   "commits": 604,
+   "commits": 605,
    "commits7": 57,
    "commits30": 239,
-   "commits90": 340,
+   "commits90": 341,
    "contributors": 3,
    "weeks": [
     6,
@@ -887,11 +887,11 @@
     2,
     4,
     6,
-    40,
+    41,
     54,
     54,
-    55,
-    56,
+    54,
+    57,
     57
    ],
    "branch": "main",
@@ -907,7 +907,7 @@
    "commits": 495,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 51,
+   "commits90": 49,
    "contributors": 2,
    "weeks": [
     13,
@@ -936,7 +936,7 @@
    "commits": 495,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 51,
+   "commits90": 49,
    "contributors": 2,
    "weeks": [
     13,
@@ -965,7 +965,7 @@
    "commits": 495,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 51,
+   "commits90": 49,
    "contributors": 2,
    "weeks": [
     13,
@@ -1077,10 +1077,10 @@
   "failover-watcher": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-06",
-   "commits": 604,
+   "commits": 605,
    "commits7": 57,
    "commits30": 239,
-   "commits90": 340,
+   "commits90": 341,
    "contributors": 3,
    "weeks": [
     6,
@@ -1089,11 +1089,11 @@
     2,
     4,
     6,
-    40,
+    41,
     54,
     54,
-    55,
-    56,
+    54,
+    57,
     57
    ],
    "branch": "main",
@@ -1263,8 +1263,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0
    ],
    "branch": "other",
@@ -1313,8 +1313,8 @@
     0,
     0,
     83,
-    21,
-    14,
+    28,
+    7,
     7,
     0,
     1,
