@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T00:06Z",
+ "generated": "2026-12-06T03:06Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 46,
  "nodes": {
@@ -92,11 +92,11 @@
   },
   "trellis": {
    "firstCommit": "2026-05-16",
-   "lastCommit": "2026-12-05",
-   "commits": 159,
-   "commits7": 136,
-   "commits30": 136,
-   "commits90": 137,
+   "lastCommit": "2026-12-06",
+   "commits": 161,
+   "commits7": 138,
+   "commits30": 138,
+   "commits90": 139,
    "contributors": 2,
    "weeks": [
     0,
@@ -110,7 +110,7 @@
     0,
     0,
     0,
-    136
+    138
    ],
    "branch": "main",
    "dirty": 0,
@@ -353,11 +353,11 @@
   },
   "dead-man": {
    "firstCommit": "2026-05-19",
-   "lastCommit": "2026-12-05",
-   "commits": 602,
-   "commits7": 56,
+   "lastCommit": "2026-12-06",
+   "commits": 603,
+   "commits7": 57,
    "commits30": 238,
-   "commits90": 338,
+   "commits90": 339,
    "contributors": 3,
    "weeks": [
     6,
@@ -366,12 +366,12 @@
     2,
     4,
     6,
-    38,
+    39,
     54,
     54,
     56,
-    56,
-    56
+    55,
+    57
    ],
    "branch": "main",
    "dirty": 0,
@@ -874,11 +874,11 @@
   },
   "offsite-archive-backup": {
    "firstCommit": "2026-05-19",
-   "lastCommit": "2026-12-05",
-   "commits": 602,
-   "commits7": 56,
+   "lastCommit": "2026-12-06",
+   "commits": 603,
+   "commits7": 57,
    "commits30": 238,
-   "commits90": 338,
+   "commits90": 339,
    "contributors": 3,
    "weeks": [
     6,
@@ -887,12 +887,12 @@
     2,
     4,
     6,
-    38,
+    39,
     54,
     54,
     56,
-    56,
-    56
+    55,
+    57
    ],
    "branch": "main",
    "dirty": 0,
@@ -1076,11 +1076,11 @@
   },
   "failover-watcher": {
    "firstCommit": "2026-05-19",
-   "lastCommit": "2026-12-05",
-   "commits": 602,
-   "commits7": 56,
+   "lastCommit": "2026-12-06",
+   "commits": 603,
+   "commits7": 57,
    "commits30": 238,
-   "commits90": 338,
+   "commits90": 339,
    "contributors": 3,
    "weeks": [
     6,
@@ -1089,12 +1089,12 @@
     2,
     4,
     6,
-    38,
+    39,
     54,
     54,
     56,
-    56,
-    56
+    55,
+    57
    ],
    "branch": "main",
    "dirty": 0,
@@ -1313,8 +1313,8 @@
     0,
     0,
     83,
-    13,
-    22,
+    16,
+    19,
     7,
     0,
     1,
