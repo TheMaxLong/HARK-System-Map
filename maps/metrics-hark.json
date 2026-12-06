@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:18Z",
+ "generated": "2026-12-06T23:19Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 46,
  "nodes": {
@@ -79,8 +79,8 @@
     4,
     2,
     0,
-    3,
-    3,
+    4,
+    2,
     1
    ],
    "branch": "main",
@@ -354,10 +354,10 @@
   "dead-man": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-06",
-   "commits": 609,
+   "commits": 610,
    "commits7": 57,
    "commits30": 239,
-   "commits90": 345,
+   "commits90": 346,
    "contributors": 3,
    "weeks": [
     6,
@@ -366,7 +366,7 @@
     2,
     5,
     5,
-    45,
+    46,
     54,
     54,
     54,
@@ -688,8 +688,8 @@
     4,
     2,
     0,
-    3,
-    3,
+    4,
+    2,
     1
    ],
    "branch": "main",
@@ -717,8 +717,8 @@
     4,
     2,
     0,
-    3,
-    3,
+    4,
+    2,
     1
    ],
    "branch": "main",
@@ -775,8 +775,8 @@
     4,
     2,
     0,
-    3,
-    3,
+    4,
+    2,
     1
    ],
    "branch": "main",
@@ -875,10 +875,10 @@
   "offsite-archive-backup": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-06",
-   "commits": 609,
+   "commits": 610,
    "commits7": 57,
    "commits30": 239,
-   "commits90": 345,
+   "commits90": 346,
    "contributors": 3,
    "weeks": [
     6,
@@ -887,7 +887,7 @@
     2,
     5,
     5,
-    45,
+    46,
     54,
     54,
     54,
@@ -1077,10 +1077,10 @@
   "failover-watcher": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-06",
-   "commits": 609,
+   "commits": 610,
    "commits7": 57,
    "commits30": 239,
-   "commits90": 345,
+   "commits90": 346,
    "contributors": 3,
    "weeks": [
     6,
@@ -1089,7 +1089,7 @@
     2,
     5,
     5,
-    45,
+    46,
     54,
     54,
     54,
@@ -1311,8 +1311,8 @@
    "contributors": 1,
    "weeks": [
     0,
-    7,
-    76,
+    19,
+    64,
     30,
     5,
     7,
