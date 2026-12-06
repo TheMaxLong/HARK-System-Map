@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:18Z",
+ "generated": "2026-12-06T11:18Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 27,
  "nodes": {
@@ -63,11 +63,11 @@
   },
   "trip-world": {
    "firstCommit": "2026-10-04",
-   "lastCommit": "2026-12-05",
-   "commits": 426,
-   "commits7": 183,
-   "commits30": 185,
-   "commits90": 426,
+   "lastCommit": "2026-12-06",
+   "commits": 428,
+   "commits7": 185,
+   "commits30": 187,
+   "commits90": 428,
    "contributors": 1,
    "weeks": [
     0,
@@ -81,13 +81,13 @@
     0,
     0,
     2,
-    183
+    185
    ],
    "branch": "main",
    "dirty": 6,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-12-05",
+   "lastActivity": "2026-12-06",
    "repo": "the-world"
   },
   "the-gallery": {
@@ -102,8 +102,8 @@
     0,
     0,
     83,
-    28,
-    7,
+    30,
+    5,
     7,
     0,
     1,
@@ -478,8 +478,8 @@
    "weeks": [
     0,
     1,
-    4,
-    4,
+    6,
+    2,
     0,
     0,
     0,
@@ -701,11 +701,11 @@
   },
   "murmur": {
    "firstCommit": "2026-12-02",
-   "lastCommit": "2026-12-05",
-   "commits": 38,
-   "commits7": 38,
-   "commits30": 38,
-   "commits90": 38,
+   "lastCommit": "2026-12-06",
+   "commits": 40,
+   "commits7": 40,
+   "commits30": 40,
+   "commits90": 40,
    "contributors": 1,
    "weeks": [
     0,
@@ -719,13 +719,13 @@
     0,
     0,
     0,
-    38
+    40
    ],
    "branch": "main",
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-05"
+   "lastActivity": "2026-12-06"
   },
   "food-court-deeds": {
    "firstCommit": "2026-11-26",
