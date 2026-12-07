@@ -1013,7 +1013,7 @@
     },
     {
       "id": "dogponimo",
-      "label": "Dogponimo Bay",
+      "label": "Dog-Paw-mino Bay",
       "cat": "app",
       "sz": 12,
       "x": 0.4,
@@ -1022,7 +1022,7 @@
       "status": "building",
       "desc": "A signed chirp from a resident's speaker → ESP32 mic → a harmless output: a treat dispenser for Grandpa the terrier (2-of-3 commission vote), the robot vacuum (start/spiral/edge/stop/dock), camera eyes (TP-Link), and a Fire Stick art frame fed only by hung gallery art.",
       "tech": "ggwave signed DB1 messages · ESP32 + INMP441 · hard limits on the device · relay on HARK Box #1 · repo dogponimo-bay",
-      "notes": "Built by session max-26; residents' side by the residents' lead. 12/7: code on Box #1's personal side (/home/residents/dogponimo-bay; eyes 9 + commission 55 tests pass). One camera on the LAN (C206), waiting on a Tapo camera account; vacuum found on the LAN (Tuya, key pending). The residents' voting activity waits for live camera frames (no blind votes)."
+      "notes": "Built by session max-26; residents' side by the residents' lead. 12/7: code on Box #1's personal side (/home/residents/dogponimo-bay; eyes 9 + commission 55 tests pass). One camera on the LAN (C206), waiting on a Tapo camera account; vacuum found on the LAN (Tuya, key pending). The residents' voting activity waits for live camera frames (no blind votes). Name per Max 12/7: \"Dog-Paw-mino Bay\" (code ids stay dogponimo-bay). v1 hopper = a plastic cup with a hole and a servo door flap (no 3D printer)."
     },
     {
       "id": "bardo-gallery",
@@ -1059,7 +1059,7 @@
       "y": 0.33,
       "type": "Beelink · multi-use home host",
       "status": "live",
-      "desc": "HARK Box #1, the Beelink at Max's house: HARK's R&D wing (not tied to any facility), and the always-on home for Max's personal projects on their own side of the box. Personal side: account `residents` (the residents' studio relay + renders, Dogponimo Bay, the cameras) and account `wdlab` (the GTA/FiveM Economy Watchdog lab). No admin powers, low priority, so nothing personal can slow HARK.",
+      "desc": "HARK Box #1, the Beelink at Max's house: HARK's R&D wing (not tied to any facility), and the always-on home for Max's personal projects on their own side of the box. Personal side: account `residents` (the residents' studio relay + renders, Dog-Paw-mino Bay, the cameras) and account `wdlab` (the GTA/FiveM Economy Watchdog lab). No admin powers, low priority, so nothing personal can slow HARK.",
       "tech": "Debian 13 · node 22 · Chrome for Testing headless in ~/studio · cron */5 studio relay · never touches /opt/hark",
       "notes": "Max 12/7: personal = residents, studio, dog, cameras, GTA; HARK = facility activity or developing. Keep it separate and simple. Partitioned 12/7 ~05:00."
     }
