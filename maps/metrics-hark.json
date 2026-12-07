@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T17:09Z",
+ "generated": "2026-12-07T20:09Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 46,
  "nodes": {
@@ -12,7 +12,7 @@
    "commits90": 17,
    "contributors": 2,
    "weeks": [
-    2,
+    0,
     4,
     0,
     1,
@@ -34,14 +34,14 @@
   },
   "facility-tracker": {
    "firstCommit": "2026-03-20",
-   "lastCommit": "2026-11-07",
-   "commits": 284,
-   "commits7": 0,
-   "commits30": 0,
-   "commits90": 43,
+   "lastCommit": "2026-12-07",
+   "commits": 292,
+   "commits7": 8,
+   "commits30": 8,
+   "commits90": 51,
    "contributors": 5,
    "weeks": [
-    8,
+    4,
     1,
     1,
     13,
@@ -52,13 +52,13 @@
     0,
     0,
     0,
-    0
+    8
    ],
    "branch": "master",
    "dirty": 1,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-11-06",
+   "lastActivity": "2026-12-07",
    "repo": "Facility-Tracker"
   },
   "recipe-book": {
@@ -354,10 +354,10 @@
   "dead-man": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-07",
-   "commits": 619,
+   "commits": 620,
    "commits7": 62,
    "commits30": 241,
-   "commits90": 355,
+   "commits90": 354,
    "contributors": 3,
    "weeks": [
     6,
@@ -366,7 +366,7 @@
     2,
     5,
     5,
-    51,
+    52,
     55,
     54,
     55,
@@ -875,10 +875,10 @@
   "offsite-archive-backup": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-07",
-   "commits": 619,
+   "commits": 620,
    "commits7": 62,
    "commits30": 241,
-   "commits90": 355,
+   "commits90": 354,
    "contributors": 3,
    "weeks": [
     6,
@@ -887,7 +887,7 @@
     2,
     5,
     5,
-    51,
+    52,
     55,
     54,
     55,
@@ -907,7 +907,7 @@
    "commits": 495,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 33,
+   "commits90": 31,
    "contributors": 2,
    "weeks": [
     13,
@@ -936,7 +936,7 @@
    "commits": 495,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 33,
+   "commits90": 31,
    "contributors": 2,
    "weeks": [
     13,
@@ -965,7 +965,7 @@
    "commits": 495,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 33,
+   "commits90": 31,
    "contributors": 2,
    "weeks": [
     13,
@@ -1077,10 +1077,10 @@
   "failover-watcher": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-07",
-   "commits": 619,
+   "commits": 620,
    "commits7": 62,
    "commits30": 241,
-   "commits90": 355,
+   "commits90": 354,
    "contributors": 3,
    "weeks": [
     6,
@@ -1089,7 +1089,7 @@
     2,
     5,
     5,
-    51,
+    52,
     55,
     54,
     55,
@@ -1305,14 +1305,14 @@
    "firstCommit": "2026-09-27",
    "lastCommit": "2026-11-30",
    "commits": 133,
-   "commits7": 2,
+   "commits7": 0,
    "commits30": 7,
    "commits90": 133,
    "contributors": 1,
    "weeks": [
     0,
-    36,
-    47,
+    42,
+    41,
     30,
     5,
     7,
@@ -1320,8 +1320,8 @@
     0,
     1,
     1,
-    3,
-    2
+    5,
+    0
    ],
    "branch": "main",
    "dirty": 738,
