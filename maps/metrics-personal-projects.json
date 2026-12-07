@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T20:09Z",
+ "generated": "2026-12-07T23:09Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 11,
  "nodes": {
@@ -34,10 +34,10 @@
   "facility-tracker": {
    "firstCommit": "2026-03-20",
    "lastCommit": "2026-12-07",
-   "commits": 292,
-   "commits7": 8,
-   "commits30": 8,
-   "commits90": 51,
+   "commits": 297,
+   "commits7": 13,
+   "commits30": 13,
+   "commits90": 56,
    "contributors": 5,
    "weeks": [
     4,
@@ -51,7 +51,7 @@
     0,
     0,
     0,
-    8
+    13
    ],
    "branch": "master",
    "dirty": 1,
@@ -61,11 +61,11 @@
   },
   "recipe-book": {
    "firstCommit": "2026-05-04",
-   "lastCommit": "2026-12-01",
-   "commits": 220,
-   "commits7": 1,
-   "commits30": 7,
-   "commits90": 51,
+   "lastCommit": "2026-12-07",
+   "commits": 221,
+   "commits7": 2,
+   "commits30": 8,
+   "commits90": 52,
    "contributors": 2,
    "weeks": [
     15,
@@ -79,13 +79,13 @@
     0,
     4,
     2,
-    1
+    2
    ],
    "branch": "main",
    "dirty": 9,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-01"
+   "lastActivity": "2026-12-07"
   },
   "trellis": {
    "firstCommit": "2026-05-16",
