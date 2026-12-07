@@ -516,6 +516,8 @@ const DN = [
   {id:'env-trends',label:'Env\nTrends',cat:'data',sz:11,x:0.7923,y:0.6887,type:'Data pull',status:'live',desc:'Hourly pull of every flower room climate trend, baked per crop cycle with blackout periods marked, for the room pages and Room Compare.',tech:'Python · cron hourly + every 15 min',notes:'2026-11-18: added to the map.',dated:'2026-11-18'},
   {id:'security-program',label:'Security\nProgram',cat:'infra',sz:15,x:0.5,y:0.8,type:'Security Program',status:'live',desc:'Security for the whole ecosystem (facility, HARK box, apps, GitHub). Baseline audit 12/1 (read-only), then hardening: tripwires, a daily public-exposure sweep inside System Rounds, scrubs. A ranked roadmap of items that need Max\'s go, facility-LAN firewall first.',tech:'read-only audits · System Rounds sweep',notes:'2026-12-01: Max\'s standing approval to run it. Limits: never break working code, never reduce the access we have now, no deleting.',dated:'2026-12-01'},
   {id:'tripwires',label:'Tripwires',cat:'infra',sz:14,x:0.55,y:0.75,type:'Canary Tripwires',status:'live',desc:'Detection only, nothing strikes back. Decoy AWS keys sit in 15 private repos and in old-backup folders on the Mac and both hubs; any use of one emails an alert naming its location. No server or timer, so no metered cost.',tech:'canarytokens.org · email alerts',notes:'2026-12-01: 18 canaries planted, both alert types proven end to end. The keys are ours: never use, remove or report them as a leak.',dated:'2026-12-01'},
+  {id:'hark-box-1',label:'HARK Box #1\n(R&D wing)',cat:'commercial',sz:16,x:0.17,y:0.09,type:'Beelink · home · not tied to any facility',status:'live',desc:'HARK\'s research-and-development box: where bugs get worked out and catches get built before they ship. Not tied to any facility. Runs the full product stack (Cannamax, Fluxuum, Harvest Archive, setup) under the hark account. Because it sees light work use, it also hosts Max\'s personal projects on a separate, low-priority side that never touches HARK.',tech:'Beelink SER3 · Debian 13 · HARK side = accounts hark (product, /opt/hark) + kiosk (screen) · personal side kept separate (see the Personal Systems map)',notes:'Max 12/7: "It\'s not tied to any facility. It\'s pretty much just to help work out bugs, work on catches. Sort of the research and development wing." Partitioned 12/7: HARK = facility activity + product development; everything personal on its own accounts at low priority.',dated:null},
+  {id:'hark-box-2',label:'HARK Box #2\n(Queens)',cat:'commercial',sz:16,x:0.31,y:0.11,type:'Beelink · Queens · in facility use',status:'live',desc:'The HARK box in facility use at Queens (the second campus): the product as a grower would run it.',tech:'Beelink · Debian 13 · same stack as box #1, deployed by deploy-box.sh',notes:'12/6: same Cannamax/Fluxuum/Harvest/Recipe revisions as box #1 queued; deploy only when Max isn\'t mapping on it.',dated:null},
 ];
 
 const DE = [
@@ -800,6 +802,9 @@ const DE = [
   {s:'env-trends',t:'room-compare',label:'climate per cycle',pulse:false},
   {s:'security-program',t:'tripwires',label:'planted',pulse:false},
   {s:'security-program',t:'system-rounds',label:'daily exposure sweep',pulse:false},
+  {s:'hark-box',t:'hark-box-1',label:'unit #1 · R&D',pulse:false},
+  {s:'hark-box',t:'hark-box-2',label:'unit #2 · Queens',pulse:false},
+  {s:'queens',t:'hark-box-2',label:'runs at',pulse:false},
 ];
 
 // ── STATE ──

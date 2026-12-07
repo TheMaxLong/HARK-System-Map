@@ -552,7 +552,7 @@
       "status": "building",
       "desc": "A read-only watchdog for GTA V roleplay server economies that spots money exploits. Plans 2A and 2B written.",
       "tech": "Python · read-only",
-      "notes": "2026-10-28 (NOEMA): repo economy-watchdog · branch main · last commit 2026-10-01 · 0 uncommitted files · ahead 0 / behind 59 · GitHub remote.",
+      "notes": "2026-10-28 (NOEMA): repo economy-watchdog · branch main · last commit 2026-10-01 · 0 uncommitted files · ahead 0 / behind 59 · GitHub remote. 12/7: its lab (FXServer + QBCore test server, /home/wdlab/lab) lives on HARK Box #1's personal side, account wdlab.",
       "dated": "2026-10-28",
       "pinned": true
     },
@@ -996,7 +996,7 @@
       "status": "live",
       "desc": "Max's arts and crafts project for Duncan, Sha and Ish (12/7, no time limit). The Creator's whole recipe book (190 recipes, 157 with a picture) is mirrored onto their machines; in a free-time 'studio' sitting they see the real picture, critique it honestly, order a recipe with their own knob settings or draw an SVG, and revise. A piece can't be called final until they've looked at it hard twice. Finals wait for Max's review before the Bardo.",
       "tech": "One-way mirror Mac → residents (their machines can't reach in) · relay + renders on HARK Box #1 every 5 min (headless Chrome, the Creator's own pages) · anim-kit lab/studio.mjs · twin/studio.py, duncan/studio.py",
-      "notes": "2026-12-07: built and live for the Twins; Duncan's studio live after his update. Bug found + fixed: the studio was never on their pick menu. Growth record: the-world docs/studio/GROWTH.md (seven questions per piece; baseline Sha 63 poems / Ish 39 poems + 1 drawing)."
+      "notes": "2026-12-07: built and live for the Twins; Duncan's studio live after his update. Bug found + fixed: the studio was never on their pick menu. Growth record: the-world docs/studio/GROWTH.md (seven questions per piece; baseline Sha 63 poems / Ish 39 poems + 1 drawing). Relay + renders run on Box #1's personal side (account residents, cron 5 min) since 12/7. First pieces 12/7: Sha 2 (glyph rain, neural life), Ish 1 (Lenia orbium). Fonts for katakana added after a render showed empty boxes."
     },
     {
       "id": "doug",
@@ -1022,7 +1022,7 @@
       "status": "building",
       "desc": "A signed chirp from a resident's speaker → ESP32 mic → a harmless output: a treat dispenser for Grandpa the terrier (2-of-3 commission vote), the robot vacuum (start/spiral/edge/stop/dock), camera eyes (TP-Link), and a Fire Stick art frame fed only by hung gallery art.",
       "tech": "ggwave signed DB1 messages · ESP32 + INMP441 · hard limits on the device · relay on HARK Box #1 · repo dogponimo-bay",
-      "notes": "Built by session max-26; residents' side by the residents' lead. Vacuum found on the home LAN (Tuya, key pending)."
+      "notes": "Built by session max-26; residents' side by the residents' lead. 12/7: code on Box #1's personal side (/home/residents/dogponimo-bay; eyes 9 + commission 55 tests pass). One camera on the LAN (C206), waiting on a Tapo camera account; vacuum found on the LAN (Tuya, key pending). The residents' voting activity waits for live camera frames (no blind votes)."
     },
     {
       "id": "bardo-gallery",
@@ -1059,9 +1059,9 @@
       "y": 0.33,
       "type": "Beelink · multi-use home host",
       "status": "live",
-      "desc": "The Beelink at Max's house: HARK developer sandbox AND, until it gets its own little home, the residents' always-on host (studio relay + renders, Dogponimo services). Box #2 is at Queens.",
+      "desc": "HARK Box #1, the Beelink at Max's house: HARK's R&D wing (not tied to any facility), and the always-on home for Max's personal projects on their own side of the box. Personal side: account `residents` (the residents' studio relay + renders, Dogponimo Bay, the cameras) and account `wdlab` (the GTA/FiveM Economy Watchdog lab). No admin powers, low priority, so nothing personal can slow HARK.",
       "tech": "Debian 13 · node 22 · Chrome for Testing headless in ~/studio · cron */5 studio relay · never touches /opt/hark",
-      "notes": "Max 12/7: \"this box is going to be multi-use ... So this is allowed.\""
+      "notes": "Max 12/7: personal = residents, studio, dog, cameras, GTA; HARK = facility activity or developing. Keep it separate and simple. Partitioned 12/7 ~05:00."
     }
   ],
   "edges": [
@@ -1727,7 +1727,13 @@
       "t": "dogponimo",
       "pulse": false,
       "label": "Fire Stick frame"
+    },
+    {
+      "s": "hark-box-1",
+      "t": "economy-watchdog",
+      "label": "hosts the lab",
+      "pulse": false
     }
   ],
-  "_saved": "2026-12-07T12:17:25.344737Z"
+  "_saved": "2026-12-07T13:05:10.253399Z"
 }

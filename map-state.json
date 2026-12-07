@@ -1425,6 +1425,32 @@
    "tech": "canarytokens.org · email alerts",
    "notes": "2026-12-01: 18 canaries planted, both alert types proven end to end. The keys are ours: never use, remove or report them as a leak.",
    "dated": "2026-12-01"
+  },
+  {
+   "id": "hark-box-1",
+   "label": "HARK Box #1\n(R&D wing)",
+   "cat": "commercial",
+   "sz": 16,
+   "x": 0.17,
+   "y": 0.09,
+   "type": "Beelink · home · not tied to any facility",
+   "status": "live",
+   "desc": "HARK's research-and-development box: where bugs get worked out and catches get built before they ship. Not tied to any facility. Runs the full product stack (Cannamax, Fluxuum, Harvest Archive, setup) under the hark account. Because it sees light work use, it also hosts Max's personal projects on a separate, low-priority side that never touches HARK.",
+   "tech": "Beelink SER3 · Debian 13 · HARK side = accounts hark (product, /opt/hark) + kiosk (screen) · personal side kept separate (see the Personal Systems map)",
+   "notes": "Max 12/7: \"It's not tied to any facility. It's pretty much just to help work out bugs, work on catches. Sort of the research and development wing.\" Partitioned 12/7: HARK = facility activity + product development; everything personal on its own accounts at low priority."
+  },
+  {
+   "id": "hark-box-2",
+   "label": "HARK Box #2\n(Queens)",
+   "cat": "commercial",
+   "sz": 16,
+   "x": 0.31,
+   "y": 0.11,
+   "type": "Beelink · Queens · in facility use",
+   "status": "live",
+   "desc": "The HARK box in facility use at Queens (the second campus): the product as a grower would run it.",
+   "tech": "Beelink · Debian 13 · same stack as box #1, deployed by deploy-box.sh",
+   "notes": "12/6: same Cannamax/Fluxuum/Harvest/Recipe revisions as box #1 queued; deploy only when Max isn't mapping on it."
   }
  ],
  "edges": [
@@ -3096,7 +3122,25 @@
    "t": "system-rounds",
    "label": "daily exposure sweep",
    "pulse": false
+  },
+  {
+   "s": "hark-box",
+   "t": "hark-box-1",
+   "label": "unit #1 · R&D",
+   "pulse": false
+  },
+  {
+   "s": "hark-box",
+   "t": "hark-box-2",
+   "label": "unit #2 · Queens",
+   "pulse": false
+  },
+  {
+   "s": "queens",
+   "t": "hark-box-2",
+   "label": "runs at",
+   "pulse": false
   }
  ],
- "_saved": "2026-11-18T13:33:48.796855Z"
+ "_saved": "2026-12-07T13:05:10.253399Z"
 }
