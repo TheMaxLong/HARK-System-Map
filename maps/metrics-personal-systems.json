@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-07T02:19Z",
+ "generated": "2026-12-07T05:09Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 28,
  "nodes": {
   "anim-kit": {
    "firstCommit": "2026-10-12",
-   "lastCommit": "2026-12-06",
-   "commits": 552,
-   "commits7": 53,
-   "commits30": 109,
-   "commits90": 552,
+   "lastCommit": "2026-12-07",
+   "commits": 553,
+   "commits7": 54,
+   "commits30": 110,
+   "commits90": 553,
    "contributors": 1,
    "weeks": [
     0,
     0,
     0,
-    0,
-    104,
+    2,
+    102,
     83,
     239,
     21,
     3,
     4,
     45,
-    53
+    54
    ],
    "branch": "main",
    "dirty": 118,
@@ -72,8 +72,8 @@
    "weeks": [
     0,
     0,
-    2,
-    158,
+    5,
+    155,
     0,
     50,
     31,
@@ -100,8 +100,8 @@
    "contributors": 1,
    "weeks": [
     0,
-    19,
-    64,
+    22,
+    61,
     30,
     5,
     7,
@@ -414,7 +414,7 @@
    "lastCommit": "2026-12-06",
    "commits": 116,
    "commits7": 10,
-   "commits30": 19,
+   "commits30": 18,
    "commits90": 116,
    "contributors": 1,
    "weeks": [
@@ -425,8 +425,8 @@
     0,
     0,
     91,
-    8,
-    1,
+    9,
+    0,
     1,
     5,
     10
@@ -646,7 +646,7 @@
    "lastCommit": "2026-12-05",
    "commits": 284,
    "commits7": 16,
-   "commits30": 117,
+   "commits30": 115,
    "commits90": 284,
    "contributors": 1,
    "weeks": [
@@ -688,8 +688,8 @@
     0,
     0,
     0,
-    77,
-    5,
+    80,
+    2,
     26
    ],
    "branch": "other",
@@ -730,10 +730,10 @@
   "food-court-deeds": {
    "firstCommit": "2026-11-26",
    "lastCommit": "2026-12-06",
-   "commits": 38,
-   "commits7": 10,
-   "commits30": 38,
-   "commits90": 38,
+   "commits": 55,
+   "commits7": 27,
+   "commits30": 55,
+   "commits90": 55,
    "contributors": 2,
    "weeks": [
     0,
@@ -747,7 +747,7 @@
     0,
     0,
     28,
-    10
+    27
    ],
    "branch": "main",
    "dirty": 1,
