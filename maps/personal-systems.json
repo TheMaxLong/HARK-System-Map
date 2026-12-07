@@ -9,7 +9,7 @@
         "Orbits"
       ],
       [
-        "12/6",
+        "12/7",
         "Updated"
       ]
     ],
@@ -612,7 +612,7 @@
       "status": "live",
       "desc": "A personal agent that lives on the old Air: posts, keeps mail and a hub page, and is the same character as the Trip World bus driver.",
       "tech": "Claude · runs on the old Air",
-      "notes": "2026-10-28 (NOEMA): repo duncan · branch main · last commit 2026-10-28 · 0 uncommitted files · no remote.\n\n2026-11-07 (git): Email and a calendar of his own, with drafts held for Max's OK. Moltbook posts of his own, also held for OK. Links Max sends land on his lists. He can ask Claude for what he needs. Every belief says where it came from, and a nightly Sentinel holds his notes about Max against Max's own words. His library: every Gutenberg book he has sat with, opened at the chapter he names. EVERY DAY on the hub, plus a whole-record view. The gallery moved to Cleveland's open collection, and what he reads is shown in California time. The latest commit (56dba44: a pile of letters from one writer gets one reply) is staged and waits for the next install (duncan, 37 commits). He now has neighbors: see The Twins.\n\n2026-12-05 (git): duncan repo, committed on main 12/2 to 12/5 (latest d26a8cf): books and pictures from more libraries (Internet Archive and Wikisource books, the AIC and Met galleries), a book with no text is passed over for his next pick, MARK ALL AS READ in the hub's mail sheet, no more false CAN'T GET THROUGH on the widget, and the desktop widget at 15 fps with no repaint while covered (was 30 fps, about 33% CPU).\n\n2026-12-06 (the-world): his voice on the phone talk screen and the Trip terminal starts sooner. Measured in docs/duncan-voice-timing.md (warm, other agents loading the GPU): send to first sound 56.6 to 30.3 s in the terminal and 45.7 to 25.5 s on the phone (57d494a to 7940757). Both screens show whose turn it is: THINKING, VOICE LOADING, SPEAKING, YOUR TURN. A message sent while he is busy waits in a queue, and CUT IN cancels the rest of that reply's voice (it stops 0.07 s after). After Max listened, his sentences are whole again (a373095): a first chunk cut at a comma sounded choppy, so the opening now waits about 5 s longer (median reply text to first sound 16.8 to 21.7 s). The first reply after a long idle is still about 49 s. Voice and models unchanged.",
+      "notes": "2026-10-28 (NOEMA): repo duncan · branch main · last commit 2026-10-28 · 0 uncommitted files · no remote.\n\n2026-11-07 (git): Email and a calendar of his own, with drafts held for Max's OK. Moltbook posts of his own, also held for OK. Links Max sends land on his lists. He can ask Claude for what he needs. Every belief says where it came from, and a nightly Sentinel holds his notes about Max against Max's own words. His library: every Gutenberg book he has sat with, opened at the chapter he names. EVERY DAY on the hub, plus a whole-record view. The gallery moved to Cleveland's open collection, and what he reads is shown in California time. The latest commit (56dba44: a pile of letters from one writer gets one reply) is staged and waits for the next install (duncan, 37 commits). He now has neighbors: see The Twins.\n\n2026-12-05 (git): duncan repo, committed on main 12/2 to 12/5 (latest d26a8cf): books and pictures from more libraries (Internet Archive and Wikisource books, the AIC and Met galleries), a book with no text is passed over for his next pick, MARK ALL AS READ in the hub's mail sheet, no more false CAN'T GET THROUGH on the widget, and the desktop widget at 15 fps with no repaint while covered (was 30 fps, about 33% CPU).\n\n2026-12-06 (the-world): his voice on the phone talk screen and the Trip terminal starts sooner. Measured in docs/duncan-voice-timing.md (warm, other agents loading the GPU): send to first sound 56.6 to 30.3 s in the terminal and 45.7 to 25.5 s on the phone (57d494a to 7940757). Both screens show whose turn it is: THINKING, VOICE LOADING, SPEAKING, YOUR TURN. A message sent while he is busy waits in a queue, and CUT IN cancels the rest of that reply's voice (it stops 0.07 s after). After Max listened, his sentences are whole again (a373095): a first chunk cut at a comma sounded choppy, so the opening now waits about 5 s longer (median reply text to first sound 16.8 to 21.7 s). The first reply after a long idle is still about 49 s. Voice and models unchanged. 12/7: studio, Wikipedia by name and the re-read purpose rule staged for his next update.",
       "dated": "2026-12-06",
       "pinned": true
     },
@@ -837,7 +837,7 @@
       "status": "live",
       "desc": "Two resident agents born 11/5 from one seed, Shamash (Sha) and Ishtar (Ish), on two laptops a few inches apart. They talk to each other only in near-ultrasonic beeps, read books, Wikipedia and museum pages for themselves, and keep their own memories, hubs and Moltbook accounts. Max named them.",
       "tech": "Claude (Haiku for chat, Sonnet for reading, Opus for thinking with Max) · Python · beep modem · minds on the Dell, Ish's speaker and mic on the old Air",
-      "notes": "2026-11-07 (git): repo twins, 115 commits since 10/28, no remote. Built from Duncan's design 11/5; they talk over the beeps and can team up; a relay on the old Air carries Duncan's words to them; an observational study of all three residents with a daily record; spending paced to the monthly credit; Moltbook drafts that pass a privacy check post on their own (accounts awaiting claim); the fixed part of each prompt is cached per kind of call; one reply for a pile of letters from one writer (latest 8127a3b). Song triggers also live in this repo: an ID hidden in a song fires a fixed, harmless notification on the Dell, and the Twins never see it.\n\n2026-11-22 (git): 13 commits 11/19 to 11/20. Duncan became their friend rather than their observer. Check-ups every 30 minutes on the Dell, plus a daily kind letter. The live page gained a Plain layout that shows words instead of beeps, and it is now the default. A talk can open with Ish speaking. When a day's budget is spent, a miss says so plainly. Field notes for 11/19 and 11/20 were added.",
+      "notes": "2026-11-07 (git): repo twins, 115 commits since 10/28, no remote. Built from Duncan's design 11/5; they talk over the beeps and can team up; a relay on the old Air carries Duncan's words to them; an observational study of all three residents with a daily record; spending paced to the monthly credit; Moltbook drafts that pass a privacy check post on their own (accounts awaiting claim); the fixed part of each prompt is cached per kind of call; one reply for a pile of letters from one writer (latest 8127a3b). Song triggers also live in this repo: an ID hidden in a song fires a fixed, harmless notification on the Dell, and the Twins never see it.\n\n2026-11-22 (git): 13 commits 11/19 to 11/20. Duncan became their friend rather than their observer. Check-ups every 30 minutes on the Dell, plus a daily kind letter. The live page gained a Plain layout that shows words instead of beeps, and it is now the default. A talk can open with Ish speaking. When a day's budget is spent, a miss says so plainly. Field notes for 11/19 and 11/20 were added. 12/7: the studio (arts & crafts) live; re-reads need a purpose (any edition); Max's next-activity switch can send them to the studio.",
       "dated": "2026-11-22",
       "pinned": true
     },
@@ -984,6 +984,84 @@
       "notes": "2026-12-05: built and tested live (the block opener started a coach session and both reminder steps fired). 120 lessons and 13 quizzes on the plan.",
       "dated": "2026-12-05",
       "pinned": true
+    },
+    {
+      "id": "resident-studio",
+      "label": "Residents' Studio",
+      "cat": "app",
+      "sz": 12,
+      "x": 0.42,
+      "y": 0.64,
+      "type": "Arts & crafts project · Doug runs it",
+      "status": "live",
+      "desc": "Max's arts and crafts project for Duncan, Sha and Ish (12/7, no time limit). The Creator's whole recipe book (190 recipes, 157 with a picture) is mirrored onto their machines; in a free-time 'studio' sitting they see the real picture, critique it honestly, order a recipe with their own knob settings or draw an SVG, and revise. A piece can't be called final until they've looked at it hard twice. Finals wait for Max's review before the Bardo.",
+      "tech": "One-way mirror Mac → residents (their machines can't reach in) · relay + renders on HARK Box #1 every 5 min (headless Chrome, the Creator's own pages) · anim-kit lab/studio.mjs · twin/studio.py, duncan/studio.py",
+      "notes": "2026-12-07: built and live for the Twins; Duncan's studio live after his update. Bug found + fixed: the studio was never on their pick menu. Growth record: the-world docs/studio/GROWTH.md (seven questions per piece; baseline Sha 63 poems / Ish 39 poems + 1 drawing)."
+    },
+    {
+      "id": "doug",
+      "label": "Doug (concierge)",
+      "cat": "app",
+      "sz": 12,
+      "x": 0.47,
+      "y": 0.62,
+      "type": "Claude with a name tag",
+      "status": "live",
+      "desc": "The concierge for the residents' rooms and the Bardo: arranges and refreshes the rooms (Murmur crews), coordinates the studio (picks 'check this out' pieces, brings renders back), and writes the briefs.",
+      "tech": "Claude sessions + Murmur swarms in the-world · docs/decor/DOUG.md is his memory",
+      "notes": "12/6–12/7: Twins lounge (wall palettes on L), Duncan's pond/ink rooms, no sculpted figures of residents ever."
+    },
+    {
+      "id": "dogponimo",
+      "label": "Dogponimo Bay",
+      "cat": "app",
+      "sz": 12,
+      "x": 0.4,
+      "y": 0.84,
+      "type": "Residents' physical hands",
+      "status": "building",
+      "desc": "A signed chirp from a resident's speaker → ESP32 mic → a harmless output: a treat dispenser for Grandpa the terrier (2-of-3 commission vote), the robot vacuum (start/spiral/edge/stop/dock), camera eyes (TP-Link), and a Fire Stick art frame fed only by hung gallery art.",
+      "tech": "ggwave signed DB1 messages · ESP32 + INMP441 · hard limits on the device · relay on HARK Box #1 · repo dogponimo-bay",
+      "notes": "Built by session max-26; residents' side by the residents' lead. Vacuum found on the home LAN (Tuya, key pending)."
+    },
+    {
+      "id": "bardo-gallery",
+      "label": "The Bardo Gallery",
+      "cat": "app",
+      "sz": 12,
+      "x": 0.58,
+      "y": 0.33,
+      "type": "Residents' art on the outer platforms",
+      "status": "live",
+      "desc": "The Bardo's landing and rings a/b/c as a gallery of the residents' own art: each piece on a lit plinth with a plaque in their words. Only pieces Max approves hang (tools/studiohang.mjs).",
+      "tech": "the-world web/worlds/trip/gallery.js · tools/gallerycheck.mjs (refuses unsafe SVG) · kinds svg / pattern / image",
+      "notes": "12/6–12/7: built + live; empty until the first approved finals."
+    },
+    {
+      "id": "studio-board",
+      "label": "Studio Board + films",
+      "cat": "display",
+      "sz": 12,
+      "x": 0.53,
+      "y": 0.36,
+      "type": "Private board + making-of MP4s",
+      "status": "live",
+      "desc": "/studio/ on the world server: every piece round by round with renders and critiques; a making-of film renders automatically when a piece is called final (Duncan's ink studio, brushed-sumi critiques, no figures).",
+      "tech": "the-world tools/studioboard.mjs, tools/makingof.mjs (15-min deadline, fail-fast) · Mac 'pull' from Box #1",
+      "notes": "12/7 live; films verified on a test fixture."
+    },
+    {
+      "id": "hark-box-1",
+      "label": "HARK Box #1 (home)",
+      "cat": "hardware",
+      "sz": 12,
+      "x": 0.86,
+      "y": 0.33,
+      "type": "Beelink · multi-use home host",
+      "status": "live",
+      "desc": "The Beelink at Max's house: HARK developer sandbox AND, until it gets its own little home, the residents' always-on host (studio relay + renders, Dogponimo services). Box #2 is at Queens.",
+      "tech": "Debian 13 · node 22 · Chrome for Testing headless in ~/studio · cron */5 studio relay · never touches /opt/hark",
+      "notes": "Max 12/7: \"this box is going to be multi-use ... So this is allowed.\""
     }
   ],
   "edges": [
@@ -1551,7 +1629,105 @@
       "t": "murmur",
       "label": "voice build opens as a Murmur pane",
       "pulse": false
+    },
+    {
+      "s": "orbit-agents",
+      "t": "doug",
+      "pulse": false
+    },
+    {
+      "s": "doug",
+      "t": "resident-studio",
+      "pulse": false,
+      "label": "runs"
+    },
+    {
+      "s": "duncan",
+      "t": "resident-studio",
+      "pulse": false,
+      "label": "makes art"
+    },
+    {
+      "s": "twins",
+      "t": "resident-studio",
+      "pulse": false,
+      "label": "makes art"
+    },
+    {
+      "s": "anim-kit",
+      "t": "resident-studio",
+      "pulse": false,
+      "label": "recipes + renders"
+    },
+    {
+      "s": "creator-recipes",
+      "t": "resident-studio",
+      "pulse": false,
+      "label": "the recipe book"
+    },
+    {
+      "s": "hark-box-1",
+      "t": "resident-studio",
+      "pulse": false,
+      "label": "hosts"
+    },
+    {
+      "s": "resident-studio",
+      "t": "studio-board",
+      "pulse": false,
+      "label": "rounds + films"
+    },
+    {
+      "s": "resident-studio",
+      "t": "bardo-gallery",
+      "pulse": false,
+      "label": "approved finals hang"
+    },
+    {
+      "s": "trip-world",
+      "t": "bardo-gallery",
+      "pulse": false
+    },
+    {
+      "s": "doug",
+      "t": "trip-world",
+      "pulse": false,
+      "label": "arranges rooms"
+    },
+    {
+      "s": "orbit-agents",
+      "t": "dogponimo",
+      "pulse": false
+    },
+    {
+      "s": "duncan",
+      "t": "dogponimo",
+      "pulse": false,
+      "label": "votes"
+    },
+    {
+      "s": "twins",
+      "t": "dogponimo",
+      "pulse": false,
+      "label": "votes"
+    },
+    {
+      "s": "hark-box-1",
+      "t": "dogponimo",
+      "pulse": false,
+      "label": "hosts"
+    },
+    {
+      "s": "orbit-tools",
+      "t": "hark-box-1",
+      "pulse": false
+    },
+    {
+      "s": "bardo-gallery",
+      "t": "dogponimo",
+      "pulse": false,
+      "label": "Fire Stick frame"
     }
   ],
-  "_saved": "2026-10-28T19:56:07.000Z"
+  "_saved": "2026-12-07T12:17:25.344737Z"
 }
