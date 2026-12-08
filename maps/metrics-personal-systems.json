@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T08:14Z",
+ "generated": "2026-12-08T11:14Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 29,
  "nodes": {
@@ -41,7 +41,7 @@
    "commits90": 45,
    "contributors": 44,
    "weeks": [
-    19,
+    9,
     7,
     18,
     1,
@@ -72,10 +72,10 @@
    "weeks": [
     0,
     0,
-    117,
-    43,
-    19,
-    52,
+    137,
+    23,
+    26,
+    45,
     10,
     0,
     0,
@@ -181,7 +181,7 @@
    "firstCommit": "2026-07-25",
    "lastCommit": "2026-12-01",
    "commits": 37,
-   "commits7": 10,
+   "commits7": 2,
    "commits30": 10,
    "commits90": 23,
    "contributors": 1,
@@ -196,8 +196,8 @@
     0,
     0,
     0,
-    0,
-    10
+    8,
+    2
    ],
    "branch": "other",
    "dirty": 0,
@@ -423,8 +423,8 @@
     0,
     0,
     0,
-    59,
-    32,
+    60,
+    31,
     9,
     1,
     2,
@@ -655,8 +655,8 @@
     0,
     0,
     0,
-    59,
-    32,
+    60,
+    31,
     87,
     8,
     71,
@@ -673,10 +673,10 @@
   "voxmax": {
    "firstCommit": "2026-07-01",
    "lastCommit": "2026-12-08",
-   "commits": 135,
-   "commits7": 24,
-   "commits30": 114,
-   "commits90": 115,
+   "commits": 138,
+   "commits7": 23,
+   "commits30": 117,
+   "commits90": 118,
    "contributors": 1,
    "weeks": [
     0,
@@ -689,8 +689,8 @@
     0,
     0,
     80,
-    10,
-    24
+    14,
+    23
    ],
    "branch": "other",
    "dirty": 0,
@@ -759,7 +759,7 @@
    "firstCommit": "2026-12-01",
    "lastCommit": "2026-12-01",
    "commits": 6,
-   "commits7": 6,
+   "commits7": 0,
    "commits30": 6,
    "commits90": 6,
    "contributors": 1,
@@ -774,8 +774,8 @@
     0,
     0,
     0,
-    0,
-    6
+    6,
+    0
    ],
    "branch": "main",
    "dirty": 0,
