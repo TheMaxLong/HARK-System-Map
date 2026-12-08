@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:10Z",
+ "generated": "2026-12-08T22:10Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 31,
  "nodes": {
@@ -7,7 +7,7 @@
    "firstCommit": "2026-10-12",
    "lastCommit": "2026-12-08",
    "commits": 572,
-   "commits7": 73,
+   "commits7": 70,
    "commits30": 125,
    "commits90": 572,
    "contributors": 1,
@@ -21,9 +21,9 @@
     239,
     24,
     0,
-    8,
-    41,
-    73
+    13,
+    39,
+    70
    ],
    "branch": "main",
    "dirty": 118,
@@ -79,8 +79,8 @@
     10,
     0,
     0,
-    0,
-    2,
+    1,
+    1,
     356
    ],
    "branch": "main",
@@ -100,8 +100,8 @@
    "contributors": 1,
    "weeks": [
     0,
-    64,
-    19,
+    67,
+    16,
     30,
     5,
     7,
@@ -245,8 +245,8 @@
    "contributors": 1,
    "weeks": [
     0,
-    1,
-    16,
+    17,
+    0,
     0,
     0,
     0,
@@ -815,10 +815,10 @@
   "claude-academy": {
    "firstCommit": "2026-12-07",
    "lastCommit": "2026-12-08",
-   "commits": 26,
-   "commits7": 26,
-   "commits30": 26,
-   "commits90": 26,
+   "commits": 27,
+   "commits7": 27,
+   "commits30": 27,
+   "commits90": 27,
    "contributors": 1,
    "weeks": [
     0,
@@ -832,7 +832,7 @@
     0,
     0,
     0,
-    26
+    27
    ],
    "branch": "main",
    "dirty": 1,
