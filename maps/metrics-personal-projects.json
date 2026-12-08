@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T14:14Z",
+ "generated": "2026-12-08T19:10Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 11,
  "nodes": {
@@ -73,8 +73,8 @@
     13,
     0,
     0,
-    4,
-    4,
+    6,
+    2,
     0,
     0,
     4,
@@ -89,11 +89,11 @@
   },
   "trellis": {
    "firstCommit": "2026-05-16",
-   "lastCommit": "2026-12-06",
-   "commits": 161,
-   "commits7": 138,
-   "commits30": 138,
-   "commits90": 139,
+   "lastCommit": "2026-12-08",
+   "commits": 175,
+   "commits7": 152,
+   "commits30": 152,
+   "commits90": 153,
    "contributors": 2,
    "weeks": [
     0,
@@ -107,13 +107,13 @@
     0,
     0,
     0,
-    138
+    152
    ],
    "branch": "main",
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-05"
+   "lastActivity": "2026-12-08"
   },
   "hark-site": {
    "firstCommit": "2026-05-14",
