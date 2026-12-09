@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-09T15:48Z",
+ "generated": "2026-12-09T18:48Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 31,
  "nodes": {
   "anim-kit": {
    "firstCommit": "2026-10-12",
-   "lastCommit": "2026-12-08",
-   "commits": 572,
-   "commits7": 68,
-   "commits30": 125,
-   "commits90": 572,
+   "lastCommit": "2026-12-09",
+   "commits": 575,
+   "commits7": 52,
+   "commits30": 128,
+   "commits90": 575,
    "contributors": 1,
    "weeks": [
     0,
@@ -18,18 +18,18 @@
     56,
     57,
     74,
-    239,
-    24,
+    240,
+    23,
     0,
-    15,
-    39,
-    68
+    18,
+    55,
+    52
    ],
    "branch": "main",
    "dirty": 118,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-07",
+   "lastActivity": "2026-12-09",
    "repo": "anim-kit"
   },
   "blender-mcp": {
@@ -63,11 +63,11 @@
   },
   "trip-world": {
    "firstCommit": "2026-10-04",
-   "lastCommit": "2026-12-08",
-   "commits": 599,
-   "commits7": 356,
-   "commits30": 358,
-   "commits90": 599,
+   "lastCommit": "2026-12-09",
+   "commits": 601,
+   "commits7": 358,
+   "commits30": 360,
+   "commits90": 601,
    "contributors": 1,
    "weeks": [
     0,
@@ -81,13 +81,13 @@
     0,
     2,
     0,
-    356
+    358
    ],
    "branch": "main",
    "dirty": 6,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-12-08",
+   "lastActivity": "2026-12-09",
    "repo": "the-world"
   },
   "the-gallery": {
@@ -100,8 +100,8 @@
    "contributors": 1,
    "weeks": [
     0,
-    71,
-    12,
+    76,
+    7,
     30,
     5,
     7,
@@ -423,8 +423,8 @@
     0,
     0,
     0,
-    69,
-    23,
+    75,
+    17,
     8,
     1,
     3,
@@ -644,10 +644,10 @@
   "twins": {
    "firstCommit": "2026-10-26",
    "lastCommit": "2026-12-09",
-   "commits": 303,
-   "commits7": 35,
-   "commits30": 125,
-   "commits90": 303,
+   "commits": 312,
+   "commits7": 42,
+   "commits30": 134,
+   "commits90": 312,
    "contributors": 1,
    "weeks": [
     0,
@@ -655,16 +655,16 @@
     0,
     0,
     0,
-    69,
-    23,
+    75,
+    17,
     87,
     7,
-    72,
+    74,
     10,
-    35
+    42
    ],
    "branch": "main",
-   "dirty": 3,
+   "dirty": 5,
    "ahead": null,
    "behind": null,
    "lastActivity": "2026-12-09",
@@ -672,11 +672,11 @@
   },
   "voxmax": {
    "firstCommit": "2026-07-01",
-   "lastCommit": "2026-12-08",
-   "commits": 138,
-   "commits7": 23,
-   "commits30": 117,
-   "commits90": 118,
+   "lastCommit": "2026-12-09",
+   "commits": 139,
+   "commits7": 18,
+   "commits30": 118,
+   "commits90": 119,
    "contributors": 1,
    "weeks": [
     0,
@@ -689,21 +689,21 @@
     0,
     0,
     82,
-    12,
-    23
+    18,
+    18
    ],
    "branch": "other",
    "dirty": 0,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-12-08",
+   "lastActivity": "2026-12-09",
    "repo": "voxmax"
   },
   "murmur": {
    "firstCommit": "2026-12-02",
    "lastCommit": "2026-12-08",
    "commits": 42,
-   "commits7": 42,
+   "commits7": 33,
    "commits30": 42,
    "commits90": 42,
    "contributors": 1,
@@ -718,8 +718,8 @@
     0,
     0,
     0,
-    0,
-    42
+    9,
+    33
    ],
    "branch": "main",
    "dirty": 0,
