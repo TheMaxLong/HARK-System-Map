@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T01:10Z",
+ "generated": "2026-12-09T04:10Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 31,
  "nodes": {
@@ -100,8 +100,8 @@
    "contributors": 1,
    "weeks": [
     0,
-    67,
-    16,
+    68,
+    15,
     30,
     5,
     7,
@@ -482,8 +482,8 @@
     0,
     0,
     0,
-    0,
-    4,
+    2,
+    2,
     0,
     0,
     0,
@@ -814,11 +814,11 @@
   },
   "claude-academy": {
    "firstCommit": "2026-12-07",
-   "lastCommit": "2026-12-08",
-   "commits": 27,
-   "commits7": 27,
-   "commits30": 27,
-   "commits90": 27,
+   "lastCommit": "2026-12-09",
+   "commits": 28,
+   "commits7": 28,
+   "commits30": 28,
+   "commits90": 28,
    "contributors": 1,
    "weeks": [
     0,
@@ -832,7 +832,7 @@
     0,
     0,
     0,
-    27
+    28
    ],
    "branch": "main",
    "dirty": 1,
