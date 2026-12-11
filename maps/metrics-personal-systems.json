@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:48Z",
+ "generated": "2026-12-11T01:48Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 31,
  "nodes": {
@@ -16,8 +16,8 @@
     0,
     0,
     56,
-    65,
-    186,
+    66,
+    185,
     136,
     7,
     0,
@@ -74,8 +74,8 @@
     0,
     160,
     0,
-    29,
-    47,
+    37,
+    39,
     5,
     0,
     0,
@@ -563,7 +563,7 @@
    "commits90": 10,
    "contributors": 9,
    "weeks": [
-    6,
+    4,
     0,
     0,
     0,
@@ -656,8 +656,8 @@
     0,
     0,
     79,
-    29,
-    72,
+    33,
+    68,
     7,
     81,
     12,
@@ -729,11 +729,11 @@
   },
   "food-court-deeds": {
    "firstCommit": "2026-11-26",
-   "lastCommit": "2026-12-06",
-   "commits": 55,
-   "commits7": 18,
-   "commits30": 55,
-   "commits90": 55,
+   "lastCommit": "2026-12-10",
+   "commits": 57,
+   "commits7": 20,
+   "commits30": 57,
+   "commits90": 57,
    "contributors": 2,
    "weeks": [
     0,
@@ -747,13 +747,13 @@
     0,
     13,
     24,
-    18
+    20
    ],
    "branch": "main",
-   "dirty": 74,
+   "dirty": 1,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-12-06"
+   "lastActivity": "2026-12-10"
   },
   "coming-soon": {
    "firstCommit": "2026-12-01",
