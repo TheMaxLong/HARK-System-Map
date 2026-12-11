@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:11Z",
+ "generated": "2026-12-11T11:11Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 47,
  "nodes": {
@@ -63,11 +63,11 @@
   },
   "recipe-book": {
    "firstCommit": "2026-05-04",
-   "lastCommit": "2026-12-07",
-   "commits": 221,
-   "commits7": 1,
-   "commits30": 8,
-   "commits90": 49,
+   "lastCommit": "2026-12-11",
+   "commits": 222,
+   "commits7": 2,
+   "commits30": 9,
+   "commits90": 50,
    "contributors": 2,
    "weeks": [
     12,
@@ -81,13 +81,13 @@
     2,
     4,
     1,
-    1
+    2
    ],
    "branch": "main",
    "dirty": 9,
-   "ahead": 0,
+   "ahead": 1,
    "behind": 0,
-   "lastActivity": "2026-12-07",
+   "lastActivity": "2026-12-11",
    "repo": "recipe-book"
   },
   "trellis": {
@@ -200,7 +200,7 @@
     0
    ],
    "branch": "main",
-   "dirty": 4,
+   "dirty": 11,
    "ahead": 0,
    "behind": 3,
    "lastActivity": "2026-10-16",
@@ -231,7 +231,7 @@
    "branch": "main",
    "dirty": 0,
    "ahead": 1,
-   "behind": 2,
+   "behind": 4,
    "lastActivity": "2026-12-06",
    "repo": "Flower-Room-Display"
   },
@@ -354,10 +354,10 @@
   "dead-man": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-11",
-   "commits": 652,
+   "commits": 653,
    "commits7": 62,
    "commits30": 247,
-   "commits90": 384,
+   "commits90": 385,
    "contributors": 3,
    "weeks": [
     0,
@@ -365,7 +365,7 @@
     0,
     5,
     7,
-    25,
+    26,
     53,
     55,
     56,
@@ -377,7 +377,7 @@
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-10",
+   "lastActivity": "2026-12-11",
    "repo": "HARK-System-Map"
   },
   "project-seaman": {
@@ -386,7 +386,7 @@
    "commits": 37,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 14,
+   "commits90": 13,
    "contributors": 1,
    "weeks": [
     1,
@@ -672,11 +672,11 @@
   },
   "broken-pump": {
    "firstCommit": "2026-05-04",
-   "lastCommit": "2026-12-07",
-   "commits": 221,
-   "commits7": 1,
-   "commits30": 8,
-   "commits90": 49,
+   "lastCommit": "2026-12-11",
+   "commits": 222,
+   "commits7": 2,
+   "commits30": 9,
+   "commits90": 50,
    "contributors": 2,
    "weeks": [
     12,
@@ -690,22 +690,22 @@
     2,
     4,
     1,
-    1
+    2
    ],
    "branch": "main",
    "dirty": 9,
-   "ahead": 0,
+   "ahead": 1,
    "behind": 0,
-   "lastActivity": "2026-12-07",
+   "lastActivity": "2026-12-11",
    "repo": "recipe-book"
   },
   "recipe-tripwire": {
    "firstCommit": "2026-05-04",
-   "lastCommit": "2026-12-07",
-   "commits": 221,
-   "commits7": 1,
-   "commits30": 8,
-   "commits90": 49,
+   "lastCommit": "2026-12-11",
+   "commits": 222,
+   "commits7": 2,
+   "commits30": 9,
+   "commits90": 50,
    "contributors": 2,
    "weeks": [
     12,
@@ -719,13 +719,13 @@
     2,
     4,
     1,
-    1
+    2
    ],
    "branch": "main",
    "dirty": 9,
-   "ahead": 0,
+   "ahead": 1,
    "behind": 0,
-   "lastActivity": "2026-12-07",
+   "lastActivity": "2026-12-11",
    "repo": "recipe-book"
   },
   "pm-backfill": {
@@ -759,11 +759,11 @@
   },
   "drench-library": {
    "firstCommit": "2026-05-04",
-   "lastCommit": "2026-12-07",
-   "commits": 221,
-   "commits7": 1,
-   "commits30": 8,
-   "commits90": 49,
+   "lastCommit": "2026-12-11",
+   "commits": 222,
+   "commits7": 2,
+   "commits30": 9,
+   "commits90": 50,
    "contributors": 2,
    "weeks": [
     12,
@@ -777,13 +777,13 @@
     2,
     4,
     1,
-    1
+    2
    ],
    "branch": "main",
    "dirty": 9,
-   "ahead": 0,
+   "ahead": 1,
    "behind": 0,
-   "lastActivity": "2026-12-07",
+   "lastActivity": "2026-12-11",
    "repo": "recipe-book"
   },
   "facility-health-scanner": {
@@ -875,10 +875,10 @@
   "offsite-archive-backup": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-11",
-   "commits": 652,
+   "commits": 653,
    "commits7": 62,
    "commits30": 247,
-   "commits90": 384,
+   "commits90": 385,
    "contributors": 3,
    "weeks": [
     0,
@@ -886,7 +886,7 @@
     0,
     5,
     7,
-    25,
+    26,
     53,
     55,
     56,
@@ -898,7 +898,7 @@
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-10",
+   "lastActivity": "2026-12-11",
    "repo": "HARK-System-Map"
   },
   "hark-box": {
@@ -1077,10 +1077,10 @@
   "failover-watcher": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-11",
-   "commits": 652,
+   "commits": 653,
    "commits7": 62,
    "commits30": 247,
-   "commits90": 384,
+   "commits90": 385,
    "contributors": 3,
    "weeks": [
     0,
@@ -1088,7 +1088,7 @@
     0,
     5,
     7,
-    25,
+    26,
     53,
     55,
     56,
@@ -1100,7 +1100,7 @@
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-10",
+   "lastActivity": "2026-12-11",
    "repo": "HARK-System-Map"
   },
   "sentinel-surface": {
