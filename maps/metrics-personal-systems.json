@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T20:51Z",
+ "generated": "2026-12-11T23:51Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 32,
  "nodes": {
@@ -17,8 +17,8 @@
     0,
     56,
     66,
-    189,
-    132,
+    214,
+    107,
     7,
     0,
     49,
@@ -563,7 +563,7 @@
    "commits90": 10,
    "contributors": 9,
    "weeks": [
-    4,
+    2,
     0,
     0,
     0,
@@ -658,8 +658,8 @@
     79,
     88,
     13,
-    8,
-    80,
+    19,
+    69,
     12,
     35
    ],
@@ -687,8 +687,8 @@
     0,
     0,
     0,
-    28,
-    54,
+    51,
+    31,
     24,
     14
    ],
@@ -730,10 +730,10 @@
   "dante-game": {
    "firstCommit": "2026-12-11",
    "lastCommit": "2026-12-11",
-   "commits": 14,
-   "commits7": 14,
-   "commits30": 14,
-   "commits90": 14,
+   "commits": 129,
+   "commits7": 129,
+   "commits30": 129,
+   "commits90": 129,
    "contributors": 1,
    "weeks": [
     0,
@@ -747,7 +747,7 @@
     0,
     0,
     0,
-    14
+    129
    ],
    "branch": "main",
    "dirty": 0,
@@ -773,8 +773,8 @@
     0,
     0,
     0,
-    17,
-    20,
+    18,
+    19,
     20
    ],
    "branch": "main",
