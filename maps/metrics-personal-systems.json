@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:10Z",
+ "generated": "2026-12-13T23:10Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 32,
  "nodes": {
@@ -7,7 +7,7 @@
    "firstCommit": "2026-10-12",
    "lastCommit": "2026-12-10",
    "commits": 577,
-   "commits7": 31,
+   "commits7": 25,
    "commits30": 127,
    "commits90": 577,
    "contributors": 1,
@@ -22,8 +22,8 @@
     3,
     4,
     45,
-    47,
-    31
+    53,
+    25
    ],
    "branch": "main",
    "dirty": 118,
@@ -65,14 +65,14 @@
    "firstCommit": "2026-10-04",
    "lastCommit": "2026-12-11",
    "commits": 612,
-   "commits7": 133,
+   "commits7": 95,
    "commits30": 371,
    "commits90": 612,
    "contributors": 1,
    "weeks": [
     0,
-    0,
-    160,
+    2,
+    158,
     0,
     50,
     31,
@@ -80,8 +80,8 @@
     0,
     0,
     2,
-    236,
-    133
+    274,
+    95
    ],
    "branch": "main",
    "dirty": 6,
@@ -99,8 +99,8 @@
    "commits90": 133,
    "contributors": 1,
    "weeks": [
-    7,
-    76,
+    19,
+    64,
     30,
     5,
     7,
@@ -252,8 +252,8 @@
     0,
     0,
     0,
-    3,
-    4,
+    7,
+    0,
     0,
     1
    ],
@@ -560,7 +560,7 @@
    "commits": 87,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 10,
+   "commits90": 9,
    "contributors": 9,
    "weeks": [
     0,
@@ -687,8 +687,8 @@
     0,
     0,
     0,
-    65,
-    17,
+    77,
+    5,
     26,
     12
    ],
@@ -759,7 +759,7 @@
    "firstCommit": "2026-11-26",
    "lastCommit": "2026-12-12",
    "commits": 59,
-   "commits7": 18,
+   "commits7": 4,
    "commits30": 59,
    "commits90": 59,
    "contributors": 2,
@@ -774,8 +774,8 @@
     0,
     0,
     26,
-    15,
-    18
+    29,
+    4
    ],
    "branch": "main",
    "dirty": 1,
@@ -842,11 +842,11 @@
   },
   "claude-academy": {
    "firstCommit": "2026-12-07",
-   "lastCommit": "2026-12-09",
-   "commits": 28,
-   "commits7": 28,
-   "commits30": 28,
-   "commits90": 28,
+   "lastCommit": "2026-12-13",
+   "commits": 30,
+   "commits7": 30,
+   "commits30": 30,
+   "commits90": 30,
    "contributors": 1,
    "weeks": [
     0,
@@ -860,13 +860,13 @@
     0,
     0,
     0,
-    28
+    30
    ],
    "branch": "main",
    "dirty": 1,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-12-08",
+   "lastActivity": "2026-12-13",
    "repo": "symposium"
   },
   "dogponimo": {
