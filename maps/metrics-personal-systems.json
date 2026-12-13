@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T02:52Z",
+ "generated": "2026-12-13T05:10Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 32,
  "nodes": {
@@ -41,8 +41,8 @@
    "commits90": 45,
    "contributors": 44,
    "weeks": [
-    12,
-    10,
+    13,
+    9,
     10,
     0,
     0,
@@ -101,8 +101,8 @@
    "weeks": [
     0,
     83,
-    15,
-    20,
+    21,
+    14,
     7,
     0,
     1,
@@ -729,11 +729,11 @@
   },
   "dante-game": {
    "firstCommit": "2026-12-11",
-   "lastCommit": "2026-12-12",
-   "commits": 456,
-   "commits7": 456,
-   "commits30": 456,
-   "commits90": 456,
+   "lastCommit": "2026-12-13",
+   "commits": 478,
+   "commits7": 478,
+   "commits30": 478,
+   "commits90": 478,
    "contributors": 1,
    "weeks": [
     0,
@@ -747,13 +747,13 @@
     0,
     0,
     0,
-    456
+    478
    ],
    "branch": "main",
    "dirty": 0,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-12-11"
+   "lastActivity": "2026-12-12"
   },
   "food-court-deeds": {
    "firstCommit": "2026-11-26",
