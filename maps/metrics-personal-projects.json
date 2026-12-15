@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T05:12Z",
+ "generated": "2026-12-15T08:12Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 11,
  "nodes": {
@@ -73,8 +73,8 @@
     0,
     0,
     4,
-    3,
-    1,
+    4,
+    0,
     0,
     4,
     2,
@@ -196,7 +196,7 @@
    "branch": "main",
    "dirty": 0,
    "ahead": 1,
-   "behind": 6,
+   "behind": 7,
    "lastActivity": "2026-12-06"
   },
   "flux-widget": {
