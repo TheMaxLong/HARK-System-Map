@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:13Z",
+ "generated": "2026-12-16T20:13Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 47,
  "nodes": {
@@ -12,7 +12,7 @@
    "commits90": 9,
    "contributors": 2,
    "weeks": [
-    4,
+    3,
     0,
     1,
     0,
@@ -41,7 +41,7 @@
    "commits90": 48,
    "contributors": 5,
    "weeks": [
-    1,
+    0,
     1,
     13,
     0,
@@ -70,7 +70,7 @@
    "commits90": 42,
    "contributors": 2,
    "weeks": [
-    5,
+    3,
     13,
     0,
     0,
@@ -99,7 +99,7 @@
    "commits90": 153,
    "contributors": 2,
    "weeks": [
-    1,
+    0,
     0,
     0,
     0,
@@ -186,7 +186,7 @@
    "commits90": 4,
    "contributors": 1,
    "weeks": [
-    1,
+    0,
     0,
     0,
     1,
@@ -244,7 +244,7 @@
    "commits90": 1,
    "contributors": 1,
    "weeks": [
-    1,
+    0,
     0,
     0,
     0,
@@ -273,7 +273,7 @@
    "commits90": 1,
    "contributors": 2,
    "weeks": [
-    1,
+    0,
     0,
     0,
     0,
@@ -302,7 +302,7 @@
    "commits90": 2,
    "contributors": 1,
    "weeks": [
-    2,
+    1,
     0,
     0,
     0,
@@ -331,7 +331,7 @@
    "commits90": 2,
    "contributors": 1,
    "weeks": [
-    2,
+    1,
     0,
     0,
     0,
@@ -354,24 +354,24 @@
   "dead-man": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-16",
-   "commits": 693,
-   "commits7": 54,
+   "commits": 694,
+   "commits7": 53,
    "commits30": 245,
-   "commits90": 419,
+   "commits90": 420,
    "contributors": 3,
    "weeks": [
     2,
     0,
     2,
     5,
-    5,
-    66,
+    10,
+    62,
     54,
     58,
     53,
     57,
-    63,
-    54
+    64,
+    53
    ],
    "branch": "main",
    "dirty": 0,
@@ -418,7 +418,7 @@
    "commits90": 1,
    "contributors": 2,
    "weeks": [
-    1,
+    0,
     0,
     0,
     0,
@@ -447,7 +447,7 @@
    "commits90": 2,
    "contributors": 1,
    "weeks": [
-    2,
+    1,
     0,
     0,
     0,
@@ -592,7 +592,7 @@
    "commits90": 4,
    "contributors": 1,
    "weeks": [
-    3,
+    2,
     0,
     0,
     0,
@@ -645,12 +645,12 @@
    "firstCommit": "2026-06-15",
    "lastCommit": "2026-12-14",
    "commits": 62,
-   "commits7": 3,
+   "commits7": 2,
    "commits30": 14,
    "commits90": 37,
    "contributors": 1,
    "weeks": [
-    1,
+    0,
     7,
     1,
     6,
@@ -660,8 +660,8 @@
     3,
     3,
     3,
-    2,
-    3
+    3,
+    2
    ],
    "branch": "main",
    "dirty": 0,
@@ -679,7 +679,7 @@
    "commits90": 42,
    "contributors": 2,
    "weeks": [
-    5,
+    3,
     13,
     0,
     0,
@@ -708,7 +708,7 @@
    "commits90": 42,
    "contributors": 2,
    "weeks": [
-    5,
+    3,
     13,
     0,
     0,
@@ -766,7 +766,7 @@
    "commits90": 42,
    "contributors": 2,
    "weeks": [
-    5,
+    3,
     13,
     0,
     0,
@@ -795,7 +795,7 @@
    "commits90": 3,
    "contributors": 1,
    "weeks": [
-    3,
+    2,
     0,
     0,
     0,
@@ -824,7 +824,7 @@
    "commits90": 1,
    "contributors": 1,
    "weeks": [
-    1,
+    0,
     0,
     0,
     0,
@@ -875,24 +875,24 @@
   "offsite-archive-backup": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-16",
-   "commits": 693,
-   "commits7": 54,
+   "commits": 694,
+   "commits7": 53,
    "commits30": 245,
-   "commits90": 419,
+   "commits90": 420,
    "contributors": 3,
    "weeks": [
     2,
     0,
     2,
     5,
-    5,
-    66,
+    10,
+    62,
     54,
     58,
     53,
     57,
-    63,
-    54
+    64,
+    53
    ],
    "branch": "main",
    "dirty": 0,
@@ -1025,7 +1025,7 @@
    "commits90": 2,
    "contributors": 2,
    "weeks": [
-    1,
+    0,
     0,
     0,
     0,
@@ -1077,24 +1077,24 @@
   "failover-watcher": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-16",
-   "commits": 693,
-   "commits7": 54,
+   "commits": 694,
+   "commits7": 53,
    "commits30": 245,
-   "commits90": 419,
+   "commits90": 420,
    "contributors": 3,
    "weeks": [
     2,
     0,
     2,
     5,
-    5,
-    66,
+    10,
+    62,
     54,
     58,
     53,
     57,
-    63,
-    54
+    64,
+    53
    ],
    "branch": "main",
    "dirty": 0,
@@ -1140,7 +1140,7 @@
    "commits90": 1,
    "contributors": 1,
    "weeks": [
-    1,
+    0,
     0,
     0,
     0,
@@ -1169,7 +1169,7 @@
    "commits90": 1,
    "contributors": 1,
    "weeks": [
-    1,
+    0,
     0,
     0,
     0,
@@ -1310,8 +1310,8 @@
    "commits90": 133,
    "contributors": 1,
    "weeks": [
-    73,
-    10,
+    76,
+    7,
     30,
     5,
     7,
@@ -1333,7 +1333,7 @@
    "firstCommit": "2026-12-01",
    "lastCommit": "2026-12-09",
    "commits": 103,
-   "commits7": 13,
+   "commits7": 0,
    "commits30": 103,
    "commits90": 103,
    "contributors": 1,
@@ -1348,8 +1348,8 @@
     0,
     0,
     3,
-    87,
-    13
+    100,
+    0
    ],
    "branch": "main",
    "dirty": 0,
