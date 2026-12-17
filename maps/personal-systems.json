@@ -1092,7 +1092,7 @@
       "status": "live",
       "desc": "Press H and the webcam follows your head, so every world moves like a view through a window. On the Bardo, an arch of dark glass gathers drifting dust into you as you walk up, in relief.",
       "tech": "three.js · face finding on this Mac only, pinned to a version that reports nothing · pictures never leave the page",
-      "notes": "2026-12-17 (git, the-world fecf706): Live in every world, off until asked for. Started from a short video a friend sent. Tested with a pretend webcam; how strong the lean should be waits on a real one. A headset knows where your head is by itself, so there this steps aside.",
+      "notes": "2026-12-17 (git, the-world fecf706): Live in every world, off until asked for. Started from a short video a friend sent. Works on a real webcam, and the strength of the lean stays as built. A headset knows where your head is by itself, so there this steps aside.",
       "dated": "2026-12-17",
       "x": 0.629,
       "y": 0.3778
