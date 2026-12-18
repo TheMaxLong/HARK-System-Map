@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-18T08:14Z",
+ "generated": "2026-12-18T11:14Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 33,
  "nodes": {
   "anim-kit": {
    "firstCommit": "2026-10-12",
    "lastCommit": "2026-12-18",
-   "commits": 581,
-   "commits7": 4,
-   "commits30": 131,
-   "commits90": 581,
+   "commits": 582,
+   "commits7": 5,
+   "commits30": 132,
+   "commits90": 582,
    "contributors": 1,
    "weeks": [
     0,
@@ -23,13 +23,13 @@
     49,
     41,
     37,
-    4
+    5
    ],
    "branch": "main",
    "dirty": 118,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-17",
+   "lastActivity": "2026-12-18",
    "repo": "anim-kit"
   },
   "blender-mcp": {
@@ -41,7 +41,7 @@
    "commits90": 32,
    "contributors": 44,
    "weeks": [
-    13,
+    11,
     10,
     0,
     0,
@@ -63,11 +63,11 @@
   },
   "trip-world": {
    "firstCommit": "2026-10-04",
-   "lastCommit": "2026-12-17",
-   "commits": 627,
-   "commits7": 22,
-   "commits30": 386,
-   "commits90": 627,
+   "lastCommit": "2026-12-18",
+   "commits": 629,
+   "commits7": 24,
+   "commits30": 388,
+   "commits90": 629,
    "contributors": 1,
    "weeks": [
     0,
@@ -81,13 +81,13 @@
     2,
     147,
     215,
-    22
+    24
    ],
    "branch": "main",
    "dirty": 6,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-12-17",
+   "lastActivity": "2026-12-18",
    "repo": "the-world"
   },
   "the-gallery": {
@@ -645,7 +645,7 @@
    "firstCommit": "2026-10-26",
    "lastCommit": "2026-12-17",
    "commits": 320,
-   "commits7": 7,
+   "commits7": 6,
    "commits30": 134,
    "commits90": 320,
    "contributors": 1,
@@ -660,8 +660,8 @@
     7,
     81,
     12,
-    33,
-    7
+    34,
+    6
    ],
    "branch": "main",
    "dirty": 5,
@@ -717,8 +717,8 @@
     0,
     0,
     0,
-    25,
-    20,
+    26,
+    19,
     0
    ],
    "branch": "main",
@@ -931,7 +931,7 @@
    "firstCommit": "2026-12-11",
    "lastCommit": "2026-12-11",
    "commits": 1,
-   "commits7": 1,
+   "commits7": 0,
    "commits30": 1,
    "commits90": 1,
    "contributors": 1,
@@ -946,8 +946,8 @@
     0,
     0,
     0,
-    0,
-    1
+    1,
+    0
    ],
    "branch": "main",
    "dirty": 0,
