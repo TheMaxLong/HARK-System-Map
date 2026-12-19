@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T11:19Z",
+ "generated": "2026-12-19T17:20Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 11,
  "nodes": {
@@ -41,8 +41,8 @@
    "contributors": 5,
    "weeks": [
     1,
-    1,
-    12,
+    3,
+    10,
     1,
     13,
     1,
