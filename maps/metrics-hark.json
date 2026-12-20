@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T02:20Z",
+ "generated": "2026-12-20T05:20Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 48,
  "nodes": {
@@ -63,11 +63,11 @@
   },
   "recipe-book": {
    "firstCommit": "2026-05-04",
-   "lastCommit": "2026-12-11",
-   "commits": 222,
-   "commits7": 0,
-   "commits30": 7,
-   "commits90": 35,
+   "lastCommit": "2026-12-20",
+   "commits": 223,
+   "commits7": 1,
+   "commits30": 8,
+   "commits90": 36,
    "contributors": 2,
    "weeks": [
     13,
@@ -81,13 +81,13 @@
     4,
     1,
     2,
-    0
+    1
    ],
    "branch": "main",
    "dirty": 9,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-11",
+   "lastActivity": "2026-12-19",
    "repo": "recipe-book"
   },
   "trellis": {
@@ -353,25 +353,25 @@
   },
   "dead-man": {
    "firstCommit": "2026-05-19",
-   "lastCommit": "2026-12-19",
-   "commits": 723,
-   "commits7": 56,
+   "lastCommit": "2026-12-20",
+   "commits": 724,
+   "commits7": 55,
    "commits30": 247,
-   "commits90": 449,
+   "commits90": 450,
    "contributors": 3,
    "weeks": [
     0,
     2,
     4,
     6,
-    39,
+    40,
     54,
     54,
     55,
     56,
-    57,
+    58,
     64,
-    56
+    55
    ],
    "branch": "main",
    "dirty": 0,
@@ -672,11 +672,11 @@
   },
   "broken-pump": {
    "firstCommit": "2026-05-04",
-   "lastCommit": "2026-12-11",
-   "commits": 222,
-   "commits7": 0,
-   "commits30": 7,
-   "commits90": 35,
+   "lastCommit": "2026-12-20",
+   "commits": 223,
+   "commits7": 1,
+   "commits30": 8,
+   "commits90": 36,
    "contributors": 2,
    "weeks": [
     13,
@@ -690,22 +690,22 @@
     4,
     1,
     2,
-    0
+    1
    ],
    "branch": "main",
    "dirty": 9,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-11",
+   "lastActivity": "2026-12-19",
    "repo": "recipe-book"
   },
   "recipe-tripwire": {
    "firstCommit": "2026-05-04",
-   "lastCommit": "2026-12-11",
-   "commits": 222,
-   "commits7": 0,
-   "commits30": 7,
-   "commits90": 35,
+   "lastCommit": "2026-12-20",
+   "commits": 223,
+   "commits7": 1,
+   "commits30": 8,
+   "commits90": 36,
    "contributors": 2,
    "weeks": [
     13,
@@ -719,13 +719,13 @@
     4,
     1,
     2,
-    0
+    1
    ],
    "branch": "main",
    "dirty": 9,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-11",
+   "lastActivity": "2026-12-19",
    "repo": "recipe-book"
   },
   "pm-backfill": {
@@ -759,11 +759,11 @@
   },
   "drench-library": {
    "firstCommit": "2026-05-04",
-   "lastCommit": "2026-12-11",
-   "commits": 222,
-   "commits7": 0,
-   "commits30": 7,
-   "commits90": 35,
+   "lastCommit": "2026-12-20",
+   "commits": 223,
+   "commits7": 1,
+   "commits30": 8,
+   "commits90": 36,
    "contributors": 2,
    "weeks": [
     13,
@@ -777,13 +777,13 @@
     4,
     1,
     2,
-    0
+    1
    ],
    "branch": "main",
    "dirty": 9,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-11",
+   "lastActivity": "2026-12-19",
    "repo": "recipe-book"
   },
   "facility-health-scanner": {
@@ -874,25 +874,25 @@
   },
   "offsite-archive-backup": {
    "firstCommit": "2026-05-19",
-   "lastCommit": "2026-12-19",
-   "commits": 723,
-   "commits7": 56,
+   "lastCommit": "2026-12-20",
+   "commits": 724,
+   "commits7": 55,
    "commits30": 247,
-   "commits90": 449,
+   "commits90": 450,
    "contributors": 3,
    "weeks": [
     0,
     2,
     4,
     6,
-    39,
+    40,
     54,
     54,
     55,
     56,
-    57,
+    58,
     64,
-    56
+    55
    ],
    "branch": "main",
    "dirty": 0,
@@ -1076,25 +1076,25 @@
   },
   "failover-watcher": {
    "firstCommit": "2026-05-19",
-   "lastCommit": "2026-12-19",
-   "commits": 723,
-   "commits7": 56,
+   "lastCommit": "2026-12-20",
+   "commits": 724,
+   "commits7": 55,
    "commits30": 247,
-   "commits90": 449,
+   "commits90": 450,
    "contributors": 3,
    "weeks": [
     0,
     2,
     4,
     6,
-    39,
+    40,
     54,
     54,
     55,
     56,
-    57,
+    58,
     64,
-    56
+    55
    ],
    "branch": "main",
    "dirty": 0,
@@ -1311,8 +1311,8 @@
    "contributors": 1,
    "weeks": [
     83,
-    13,
-    22,
+    21,
+    14,
     7,
     0,
     1,
@@ -1360,11 +1360,11 @@
   },
   "solus-reader": {
    "firstCommit": "2026-12-11",
-   "lastCommit": "2026-12-19",
-   "commits": 30,
-   "commits7": 10,
-   "commits30": 30,
-   "commits90": 30,
+   "lastCommit": "2026-12-20",
+   "commits": 31,
+   "commits7": 11,
+   "commits30": 31,
+   "commits90": 31,
    "contributors": 1,
    "weeks": [
     0,
@@ -1378,7 +1378,7 @@
     0,
     0,
     20,
-    10
+    11
    ],
    "branch": "main",
    "dirty": 0,
