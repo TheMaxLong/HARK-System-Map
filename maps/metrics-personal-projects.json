@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T23:20Z",
+ "generated": "2026-12-21T05:20Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 11,
  "nodes": {
@@ -61,31 +61,31 @@
   },
   "recipe-book": {
    "firstCommit": "2026-05-04",
-   "lastCommit": "2026-12-20",
-   "commits": 223,
-   "commits7": 1,
-   "commits30": 8,
-   "commits90": 36,
+   "lastCommit": "2026-12-21",
+   "commits": 224,
+   "commits7": 2,
+   "commits30": 9,
+   "commits90": 37,
    "contributors": 2,
    "weeks": [
     13,
     0,
     0,
-    2,
     4,
+    2,
     2,
     0,
     4,
     2,
     1,
     2,
-    1
+    2
    ],
    "branch": "main",
    "dirty": 9,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-19"
+   "lastActivity": "2026-12-20"
   },
   "trellis": {
    "firstCommit": "2026-05-16",
