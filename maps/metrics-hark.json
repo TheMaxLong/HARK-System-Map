@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T08:20Z",
+ "generated": "2026-12-21T11:21Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 48,
  "nodes": {
@@ -220,10 +220,10 @@
     0,
     0,
     9,
-    8,
-    1,
-    1,
-    1,
+    9,
+    0,
+    2,
+    0,
     1,
     0,
     0
@@ -354,22 +354,22 @@
   "dead-man": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-21",
-   "commits": 734,
+   "commits": 735,
    "commits7": 58,
    "commits30": 249,
-   "commits90": 460,
+   "commits90": 461,
    "contributors": 3,
    "weeks": [
     0,
     2,
     5,
     5,
-    48,
+    49,
     55,
     54,
     55,
-    55,
-    59,
+    54,
+    60,
     62,
     58
    ],
@@ -377,7 +377,7 @@
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-20",
+   "lastActivity": "2026-12-21",
    "repo": "HARK-System-Map"
   },
   "project-seaman": {
@@ -875,22 +875,22 @@
   "offsite-archive-backup": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-21",
-   "commits": 734,
+   "commits": 735,
    "commits7": 58,
    "commits30": 249,
-   "commits90": 460,
+   "commits90": 461,
    "contributors": 3,
    "weeks": [
     0,
     2,
     5,
     5,
-    48,
+    49,
     55,
     54,
     55,
-    55,
-    59,
+    54,
+    60,
     62,
     58
    ],
@@ -898,7 +898,7 @@
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-20",
+   "lastActivity": "2026-12-21",
    "repo": "HARK-System-Map"
   },
   "hark-box": {
@@ -1077,22 +1077,22 @@
   "failover-watcher": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-21",
-   "commits": 734,
+   "commits": 735,
    "commits7": 58,
    "commits30": 249,
-   "commits90": 460,
+   "commits90": 461,
    "contributors": 3,
    "weeks": [
     0,
     2,
     5,
     5,
-    48,
+    49,
     55,
     54,
     55,
-    55,
-    59,
+    54,
+    60,
     62,
     58
    ],
@@ -1100,7 +1100,7 @@
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-20",
+   "lastActivity": "2026-12-21",
    "repo": "HARK-System-Map"
   },
   "sentinel-surface": {
@@ -1310,7 +1310,7 @@
    "commits90": 133,
    "contributors": 1,
    "weeks": [
-    58,
+    53,
     30,
     5,
     7,
