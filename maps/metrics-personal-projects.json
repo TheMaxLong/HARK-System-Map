@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T15:56Z",
+ "generated": "2026-12-22T18:56Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 11,
  "nodes": {
@@ -9,7 +9,7 @@
    "commits": 179,
    "commits7": 1,
    "commits30": 1,
-   "commits90": 10,
+   "commits90": 9,
    "contributors": 2,
    "weeks": [
     0,
@@ -37,7 +37,7 @@
    "commits": 300,
    "commits7": 2,
    "commits30": 16,
-   "commits90": 46,
+   "commits90": 45,
    "contributors": 5,
    "weeks": [
     1,
@@ -61,31 +61,31 @@
   },
   "recipe-book": {
    "firstCommit": "2026-05-04",
-   "lastCommit": "2026-12-21",
-   "commits": 227,
-   "commits7": 5,
-   "commits30": 12,
-   "commits90": 40,
+   "lastCommit": "2026-12-22",
+   "commits": 228,
+   "commits7": 6,
+   "commits30": 13,
+   "commits90": 41,
    "contributors": 2,
    "weeks": [
     13,
     0,
     0,
-    4,
-    4,
+    6,
+    2,
     0,
     0,
     4,
     3,
     1,
     1,
-    5
+    6
    ],
    "branch": "main",
    "dirty": 1,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-21"
+   "lastActivity": "2026-12-22"
   },
   "trellis": {
    "firstCommit": "2026-05-16",
@@ -93,7 +93,7 @@
    "commits": 175,
    "commits7": 0,
    "commits30": 152,
-   "commits90": 153,
+   "commits90": 152,
    "contributors": 2,
    "weeks": [
     0,
@@ -105,8 +105,8 @@
     0,
     0,
     0,
-    138,
-    14,
+    152,
+    0,
     0
    ],
    "branch": "main",
@@ -149,7 +149,7 @@
    "commits": 84,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 5,
+   "commits90": 4,
    "contributors": 1,
    "weeks": [
     0,
@@ -205,7 +205,7 @@
    "commits": 29,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 1,
+   "commits90": 0,
    "contributors": 1,
    "weeks": [
     0,
@@ -233,7 +233,7 @@
    "commits": 41,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 1,
+   "commits90": 0,
    "contributors": 2,
    "weeks": [
     0,
@@ -261,7 +261,7 @@
    "commits": 26,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 2,
+   "commits90": 1,
    "contributors": 1,
    "weeks": [
     0,
@@ -289,7 +289,7 @@
    "commits": 21,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 2,
+   "commits90": 1,
    "contributors": 1,
    "weeks": [
     0,
