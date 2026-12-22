@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T11:21Z",
+ "generated": "2026-12-22T00:43Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 11,
  "nodes": {
@@ -49,8 +49,8 @@
     0,
     0,
     0,
-    0,
-    14,
+    13,
+    1,
     2
    ],
    "branch": "master",
@@ -62,10 +62,10 @@
   "recipe-book": {
    "firstCommit": "2026-05-04",
    "lastCommit": "2026-12-21",
-   "commits": 225,
-   "commits7": 3,
-   "commits30": 10,
-   "commits90": 38,
+   "commits": 227,
+   "commits7": 5,
+   "commits30": 12,
+   "commits90": 40,
    "contributors": 2,
    "weeks": [
     13,
@@ -77,15 +77,15 @@
     0,
     4,
     2,
-    1,
     2,
-    3
+    1,
+    5
    ],
    "branch": "main",
-   "dirty": 8,
+   "dirty": 1,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-20"
+   "lastActivity": "2026-12-21"
   },
   "trellis": {
    "firstCommit": "2026-05-16",
@@ -146,15 +146,15 @@
   "alexandria": {
    "firstCommit": "2026-05-10",
    "lastCommit": "2026-10-16",
-   "commits": 81,
+   "commits": 84,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 2,
+   "commits90": 5,
    "contributors": 1,
    "weeks": [
     0,
     0,
-    1,
+    4,
     0,
     0,
     0,
@@ -168,7 +168,7 @@
    "branch": "main",
    "dirty": 11,
    "ahead": 0,
-   "behind": 3,
+   "behind": 0,
    "lastActivity": "2026-10-16"
   },
   "flower-room": {
