@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-23T06:56Z",
+ "generated": "2026-12-23T09:56Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 33,
  "nodes": {
   "anim-kit": {
    "firstCommit": "2026-10-12",
-   "lastCommit": "2026-12-22",
-   "commits": 591,
-   "commits7": 14,
-   "commits30": 137,
-   "commits90": 591,
+   "lastCommit": "2026-12-23",
+   "commits": 592,
+   "commits7": 15,
+   "commits30": 138,
+   "commits90": 592,
    "contributors": 1,
    "weeks": [
     0,
@@ -20,16 +20,16 @@
     24,
     0,
     15,
-    38,
-    69,
+    39,
+    68,
     5,
-    14
+    15
    ],
    "branch": "main",
-   "dirty": 119,
+   "dirty": 120,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-21",
+   "lastActivity": "2026-12-23",
    "repo": "anim-kit"
   },
   "blender-mcp": {
@@ -425,8 +425,8 @@
     29,
     9,
     1,
-    2,
     3,
+    2,
     10,
     1,
     0
@@ -646,7 +646,7 @@
    "lastCommit": "2026-12-22",
    "commits": 333,
    "commits7": 18,
-   "commits30": 134,
+   "commits30": 121,
    "commits90": 333,
    "contributors": 1,
    "weeks": [
@@ -657,8 +657,8 @@
     29,
     88,
     7,
-    71,
-    11,
+    72,
+    10,
     34,
     13,
     18
@@ -686,8 +686,8 @@
     0,
     0,
     0,
-    80,
-    14,
+    82,
+    12,
     23,
     3,
     0
