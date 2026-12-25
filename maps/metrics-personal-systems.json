@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-25T00:59Z",
+ "generated": "2026-12-25T03:59Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 33,
  "nodes": {
   "anim-kit": {
    "firstCommit": "2026-10-12",
    "lastCommit": "2026-12-25",
-   "commits": 609,
-   "commits7": 29,
-   "commits30": 144,
-   "commits90": 609,
+   "commits": 615,
+   "commits7": 35,
+   "commits30": 150,
+   "commits90": 615,
    "contributors": 1,
    "weeks": [
     0,
@@ -23,7 +23,7 @@
     41,
     37,
     3,
-    29
+    35
    ],
    "branch": "main",
    "dirty": 120,
@@ -64,16 +64,16 @@
   "trip-world": {
    "firstCommit": "2026-10-04",
    "lastCommit": "2026-12-25",
-   "commits": 647,
-   "commits7": 20,
-   "commits30": 404,
-   "commits90": 647,
+   "commits": 662,
+   "commits7": 35,
+   "commits30": 419,
+   "commits90": 662,
    "contributors": 1,
    "weeks": [
     160,
     0,
-    33,
-    43,
+    38,
+    38,
     5,
     0,
     0,
@@ -81,7 +81,7 @@
     147,
     215,
     22,
-    20
+    35
    ],
    "branch": "main",
    "dirty": 6,
@@ -643,25 +643,25 @@
   },
   "twins": {
    "firstCommit": "2026-10-26",
-   "lastCommit": "2026-12-24",
-   "commits": 336,
-   "commits7": 16,
-   "commits30": 79,
-   "commits90": 336,
+   "lastCommit": "2026-12-25",
+   "commits": 338,
+   "commits7": 18,
+   "commits30": 81,
+   "commits90": 338,
    "contributors": 1,
    "weeks": [
     0,
     0,
     0,
     79,
-    29,
-    72,
+    44,
+    57,
     7,
     81,
     12,
     33,
     7,
-    16
+    18
    ],
    "branch": "main",
    "dirty": 5,
