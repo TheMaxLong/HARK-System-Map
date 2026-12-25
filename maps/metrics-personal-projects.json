@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-25T19:11Z",
+ "generated": "2026-12-25T22:23Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 11,
  "nodes": {
   "cannamax": {
    "firstCommit": "2026-05-10",
-   "lastCommit": "2026-12-20",
-   "commits": 179,
-   "commits7": 1,
-   "commits30": 1,
-   "commits90": 6,
+   "lastCommit": "2026-12-25",
+   "commits": 180,
+   "commits7": 2,
+   "commits30": 2,
+   "commits90": 7,
    "contributors": 2,
    "weeks": [
     0,
@@ -23,13 +23,13 @@
     0,
     0,
     0,
-    1
+    2
    ],
    "branch": "other",
    "dirty": 3,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-19"
+   "lastActivity": "2026-12-25"
   },
   "facility-tracker": {
    "firstCommit": "2026-03-20",
