@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T06:59Z",
+ "generated": "2026-12-25T09:59Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 33,
  "nodes": {
@@ -7,7 +7,7 @@
    "firstCommit": "2026-10-12",
    "lastCommit": "2026-12-25",
    "commits": 617,
-   "commits7": 36,
+   "commits7": 35,
    "commits30": 152,
    "commits90": 617,
    "contributors": 1,
@@ -15,15 +15,15 @@
     0,
     56,
     66,
-    188,
-    133,
+    189,
+    132,
     7,
     0,
     49,
     41,
     37,
-    4,
-    36
+    5,
+    35
    ],
    "branch": "main",
    "dirty": 120,
@@ -64,10 +64,10 @@
   "trip-world": {
    "firstCommit": "2026-10-04",
    "lastCommit": "2026-12-25",
-   "commits": 677,
-   "commits7": 49,
-   "commits30": 434,
-   "commits90": 677,
+   "commits": 692,
+   "commits7": 62,
+   "commits30": 449,
+   "commits90": 692,
    "contributors": 1,
    "weeks": [
     160,
@@ -80,14 +80,14 @@
     2,
     147,
     215,
-    23,
-    49
+    25,
+    62
    ],
    "branch": "main",
    "dirty": 6,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-12-24",
+   "lastActivity": "2026-12-25",
    "repo": "the-world"
   },
   "the-gallery": {
@@ -414,7 +414,7 @@
    "lastCommit": "2026-12-11",
    "commits": 117,
    "commits7": 0,
-   "commits30": 14,
+   "commits30": 13,
    "commits90": 117,
    "contributors": 1,
    "weeks": [
@@ -644,30 +644,30 @@
   "twins": {
    "firstCommit": "2026-10-26",
    "lastCommit": "2026-12-25",
-   "commits": 339,
-   "commits7": 19,
-   "commits30": 82,
-   "commits90": 339,
+   "commits": 341,
+   "commits7": 21,
+   "commits30": 83,
+   "commits90": 341,
    "contributors": 1,
    "weeks": [
     0,
     0,
     0,
     79,
-    49,
-    52,
+    50,
+    51,
     7,
     81,
     12,
     33,
     7,
-    19
+    21
    ],
    "branch": "main",
    "dirty": 5,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-12-24",
+   "lastActivity": "2026-12-25",
    "repo": "twins"
   },
   "voxmax": {
@@ -675,7 +675,7 @@
    "lastCommit": "2026-12-24",
    "commits": 144,
    "commits7": 3,
-   "commits30": 43,
+   "commits30": 41,
    "commits90": 123,
    "contributors": 1,
    "weeks": [
@@ -945,8 +945,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0
    ],
    "branch": "main",
