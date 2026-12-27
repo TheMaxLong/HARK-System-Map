@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T07:49Z",
+ "generated": "2026-12-27T10:52Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 33,
  "nodes": {
@@ -78,8 +78,8 @@
     0,
     0,
     2,
-    183,
-    186,
+    191,
+    178,
     20,
     109
    ],
@@ -96,11 +96,11 @@
    "commits": 133,
    "commits7": 0,
    "commits30": 3,
-   "commits90": 110,
+   "commits90": 104,
    "contributors": 1,
    "weeks": [
-    28,
-    7,
+    30,
+    5,
     7,
     0,
     1,
@@ -476,7 +476,7 @@
    "commits90": 12,
    "contributors": 1,
    "weeks": [
-    4,
+    2,
     0,
     0,
     0,
@@ -644,10 +644,10 @@
   "twins": {
    "firstCommit": "2026-10-26",
    "lastCommit": "2026-12-27",
-   "commits": 381,
-   "commits7": 61,
-   "commits30": 113,
-   "commits90": 381,
+   "commits": 383,
+   "commits7": 63,
+   "commits30": 115,
+   "commits90": 383,
    "contributors": 1,
    "weeks": [
     0,
@@ -661,13 +661,13 @@
     16,
     31,
     5,
-    61
+    63
    ],
    "branch": "main",
    "dirty": 5,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-12-26",
+   "lastActivity": "2026-12-27",
    "repo": "twins"
   },
   "voxmax": {
@@ -716,8 +716,8 @@
     0,
     0,
     0,
-    38,
-    7,
+    40,
+    5,
     0,
     0
    ],
