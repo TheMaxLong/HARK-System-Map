@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-27T01:49Z",
+ "generated": "2026-12-27T07:49Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 33,
  "nodes": {
   "anim-kit": {
    "firstCommit": "2026-10-12",
-   "lastCommit": "2026-12-26",
-   "commits": 626,
-   "commits7": 43,
-   "commits30": 127,
-   "commits90": 626,
+   "lastCommit": "2026-12-27",
+   "commits": 637,
+   "commits7": 54,
+   "commits30": 138,
+   "commits90": 637,
    "contributors": 1,
    "weeks": [
     0,
-    102,
-    51,
+    104,
+    49,
     269,
     25,
     3,
     4,
     45,
-    45,
-    33,
+    47,
+    31,
     6,
-    43
+    54
    ],
    "branch": "main",
    "dirty": 122,
@@ -64,10 +64,10 @@
   "trip-world": {
    "firstCommit": "2026-10-04",
    "lastCommit": "2026-12-27",
-   "commits": 735,
-   "commits7": 103,
-   "commits30": 492,
-   "commits90": 735,
+   "commits": 741,
+   "commits7": 109,
+   "commits30": 498,
+   "commits90": 741,
    "contributors": 1,
    "weeks": [
     160,
@@ -81,7 +81,7 @@
     183,
     186,
     20,
-    103
+    109
    ],
    "branch": "main",
    "dirty": 6,
@@ -96,11 +96,11 @@
    "commits": 133,
    "commits7": 0,
    "commits30": 3,
-   "commits90": 114,
+   "commits90": 110,
    "contributors": 1,
    "weeks": [
-    13,
-    22,
+    28,
+    7,
     7,
     0,
     1,
@@ -426,8 +426,8 @@
     1,
     1,
     5,
-    9,
-    2,
+    10,
+    1,
     0,
     0
    ],
@@ -644,10 +644,10 @@
   "twins": {
    "firstCommit": "2026-10-26",
    "lastCommit": "2026-12-27",
-   "commits": 380,
-   "commits7": 60,
-   "commits30": 112,
-   "commits90": 380,
+   "commits": 381,
+   "commits7": 61,
+   "commits30": 113,
+   "commits90": 381,
    "contributors": 1,
    "weeks": [
     0,
@@ -661,7 +661,7 @@
     16,
     31,
     5,
-    60
+    61
    ],
    "branch": "main",
    "dirty": 5,
@@ -745,8 +745,8 @@
     0,
     0,
     0,
-    473,
-    6,
+    478,
+    1,
     53
    ],
    "branch": "main",
@@ -760,7 +760,7 @@
    "lastCommit": "2026-12-27",
    "commits": 175,
    "commits7": 114,
-   "commits30": 162,
+   "commits30": 161,
    "commits90": 175,
    "contributors": 2,
    "weeks": [
@@ -771,8 +771,8 @@
     0,
     0,
     0,
-    23,
-    14,
+    25,
+    12,
     22,
     2,
     114
@@ -829,8 +829,8 @@
     0,
     0,
     0,
-    212,
-    28,
+    213,
+    27,
     0,
     7
    ],
