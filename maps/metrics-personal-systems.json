@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T22:49Z",
+ "generated": "2026-12-27T01:49Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 33,
  "nodes": {
@@ -63,11 +63,11 @@
   },
   "trip-world": {
    "firstCommit": "2026-10-04",
-   "lastCommit": "2026-12-26",
-   "commits": 731,
-   "commits7": 99,
-   "commits30": 488,
-   "commits90": 731,
+   "lastCommit": "2026-12-27",
+   "commits": 735,
+   "commits7": 103,
+   "commits30": 492,
+   "commits90": 735,
    "contributors": 1,
    "weeks": [
     160,
@@ -81,7 +81,7 @@
     183,
     186,
     20,
-    99
+    103
    ],
    "branch": "main",
    "dirty": 6,
@@ -643,11 +643,11 @@
   },
   "twins": {
    "firstCommit": "2026-10-26",
-   "lastCommit": "2026-12-26",
-   "commits": 379,
-   "commits7": 59,
-   "commits30": 111,
-   "commits90": 379,
+   "lastCommit": "2026-12-27",
+   "commits": 380,
+   "commits7": 60,
+   "commits30": 112,
+   "commits90": 380,
    "contributors": 1,
    "weeks": [
     0,
@@ -661,7 +661,7 @@
     16,
     31,
     5,
-    59
+    60
    ],
    "branch": "main",
    "dirty": 5,
@@ -745,8 +745,8 @@
     0,
     0,
     0,
-    472,
-    7,
+    473,
+    6,
     53
    ],
    "branch": "main",
@@ -757,11 +757,11 @@
   },
   "food-court-deeds": {
    "firstCommit": "2026-11-26",
-   "lastCommit": "2026-12-26",
-   "commits": 111,
-   "commits7": 50,
-   "commits30": 98,
-   "commits90": 111,
+   "lastCommit": "2026-12-27",
+   "commits": 175,
+   "commits7": 114,
+   "commits30": 162,
+   "commits90": 175,
    "contributors": 2,
    "weeks": [
     0,
@@ -771,17 +771,17 @@
     0,
     0,
     0,
-    22,
-    15,
+    23,
+    14,
     22,
     2,
-    50
+    114
    ],
    "branch": "main",
    "dirty": 1,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-12-25"
+   "lastActivity": "2026-12-26"
   },
   "coming-soon": {
    "firstCommit": "2026-12-01",
@@ -829,8 +829,8 @@
     0,
     0,
     0,
-    186,
-    54,
+    212,
+    28,
     0,
     7
    ],
