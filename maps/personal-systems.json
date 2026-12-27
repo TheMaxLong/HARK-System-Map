@@ -9,7 +9,7 @@
         "Orbits"
       ],
       [
-        "12/17",
+        "12/27",
         "Updated"
       ]
     ],
@@ -57,8 +57,8 @@
       "status": "live",
       "desc": "The studio app: pick a saved technique, give it any one-line subject, tune it and export the animation or render.",
       "tech": "JavaScript · WebGL · Blender · local web app",
-      "notes": "2026-10-28 (NOEMA): repo anim-kit · branch main · last commit 2026-10-28 · 26 uncommitted files · no remote. Latest piece: glass-cards.\n\n2026-12-05 (git): main 12/2 to 12/5, level with its GitHub remote. Dig Rounds 7 and 8 brought the learned lessons to 84, and every recipe from Round 7 on carries the build prompt a fresh agent would need. fold-ornament (12/3): one fold repeated into a flat band tile and a walk under a coffered ceiling, raised to 60.0 fps on three runs at 1920x1080 (12/4). The recipe-history refresh after each commit fell from about 20 s to 0.2 s (610a043). Neural organisms R&D merged 12/5 (2ef6ba8, 86c294f): the organisms-world sketch and recipe (organisms grazing a world's ground; check-recipes 10/10), a decision brief, and prompts/write-your-own.md, a guide to pulling a recipe and writing its build prompt.\n\n2026-12-09 to 12-17 (git): The Wall has a way from every room to the residents' Studio (e2ea0a1). Pages are told the picture's size, so tall pieces are no longer cut off (5c47f23). 12/17: its server now starts by itself and comes back if it stops; before, its two doors in Trip World were dead after every restart.",
-      "dated": "2026-12-17",
+      "notes": "2026-10-28 (NOEMA): repo anim-kit · branch main · last commit 2026-10-28 · 26 uncommitted files · no remote. Latest piece: glass-cards.\n\n2026-12-05 (git): main 12/2 to 12/5, level with its GitHub remote. Dig Rounds 7 and 8 brought the learned lessons to 84, and every recipe from Round 7 on carries the build prompt a fresh agent would need. fold-ornament (12/3): one fold repeated into a flat band tile and a walk under a coffered ceiling, raised to 60.0 fps on three runs at 1920x1080 (12/4). The recipe-history refresh after each commit fell from about 20 s to 0.2 s (610a043). Neural organisms R&D merged 12/5 (2ef6ba8, 86c294f): the organisms-world sketch and recipe (organisms grazing a world's ground; check-recipes 10/10), a decision brief, and prompts/write-your-own.md, a guide to pulling a recipe and writing its build prompt.\n\n2026-12-09 to 12-17 (git): The Wall has a way from every room to the residents' Studio (e2ea0a1). Pages are told the picture's size, so tall pieces are no longer cut off (5c47f23). 12/17: its server now starts by itself and comes back if it stops; before, its two doors in Trip World were dead after every restart.\n\n2026-12-20 (git): Send to Worlds is one button for the piece that is open, with nothing to pick (24b05a2). A robot dog is a piece here, built from MIT's own part files and walked by its own gait table (2c5a6f9).",
+      "dated": "2026-12-27",
       "pinned": true
     },
     {
@@ -70,10 +70,10 @@
       "y": 0.2952,
       "type": "Saved Techniques",
       "status": "live",
-      "desc": "Every learned technique saved as a recipe (prompt, working example, knobs, proof) so nothing is re-taught per session. 192 on file.",
+      "desc": "Every learned technique saved as a recipe (prompt, working example, knobs, proof) so nothing is re-taught per session. 241 on file.",
       "tech": "Markdown · examples",
-      "notes": "2026-10-28: no repo of its own (from project memory). Lives in anim-kit/recipes.\n\n2026-12-17: 192 on file, counted.",
-      "dated": "2026-12-17",
+      "notes": "2026-10-28: no repo of its own (from project memory). Lives in anim-kit/recipes.\n\n2026-12-17: 192 on file, counted.\n\n2026-12-27: 241 on file, counted.",
+      "dated": "2026-12-27",
       "pinned": true
     },
     {
@@ -87,8 +87,8 @@
       "status": "live",
       "desc": "Intake only: dated pulls of what is new and viral from saved posts, judged on traction and on whether it boosts a live project.",
       "tech": "Markdown · weekly",
-      "notes": "2026-10-28: no repo of its own (from project memory). Lives in anim-kit/intake; latest pull 2026-10-28.\n\n2026-12-17 (git): Round 9 scouting in: 5 reports, 37 quotes checked, nothing built yet (d31a9a0). The hot pieces are parked with their reasons.",
-      "dated": "2026-12-17",
+      "notes": "2026-10-28: no repo of its own (from project memory). Lives in anim-kit/intake; latest pull 2026-10-28.\n\n2026-12-17 (git): Round 9 scouting in: 5 reports, 37 quotes checked, nothing built yet (d31a9a0). The hot pieces are parked with their reasons.\n\n2026-12-18 to 12-26 (git): Rounds 10 to 18 are in, from paper that folds itself to a window that freezes over. Since 12/25 every round also makes furniture for the Memory Palace (d811d37). A world scout files up to three ideas for new worlds every three days.",
+      "dated": "2026-12-27",
       "pinned": true
     },
     {
@@ -100,10 +100,10 @@
       "y": 0.1368,
       "type": "Field Archive",
       "status": "live",
-      "desc": "One permanent file per 3D creator being studied: every piece reverse-engineered into a recipe, with credit to the maker. 68 on file.",
+      "desc": "One permanent file per 3D creator being studied: every piece reverse-engineered into a recipe, with credit to the maker. 128 on file.",
       "tech": "Markdown · static index",
-      "notes": "2026-10-28: no repo of its own (from project memory). Lives in anim-kit/dossiers.\n\n2026-12-17: 68 on file, counted.",
-      "dated": "2026-12-17",
+      "notes": "2026-10-28: no repo of its own (from project memory). Lives in anim-kit/dossiers.\n\n2026-12-17: 68 on file, counted.\n\n2026-12-27: 128 on file, counted.",
+      "dated": "2026-12-27",
       "pinned": true
     },
     {
@@ -176,7 +176,7 @@
       "type": "Orbit hub",
       "status": "live",
       "desc": "Every walkable world, wired into the Trip World hub.",
-      "tech": "12 systems in this orbit",
+      "tech": "19 systems in this orbit",
       "notes": "2026-10-28: orbit hub, a grouping node rather than a system.",
       "dated": "2026-10-28",
       "pinned": true
@@ -192,8 +192,8 @@
       "status": "live",
       "desc": "The psychedelic world: a bus carries you through a quantum realm to a central hub with doors to every other world, residents that roam it, and a talking driver.",
       "tech": "three.js · browser · local voice · Mac-only",
-      "notes": "2026-10-28 (NOEMA): repo the-world · branch main · last commit 2026-10-26 · 6 uncommitted files · no remote. Worktrees the-world-doors, -perf, -buddy, -trip.\n\n2026-11-07 (git): The Library: Duncan's reading room (his books, his desk, his voice wave) on the phone and as a hub door. A door to The Wall (every Creator maker, playing live). Talk to Duncan from the phone, a cost screen, and a voice switch in the terminal (the-world, 10 commits, latest a79f307).\n\n2026-12-06 (git): the-world main, 12/3 to 12/6. 12/3: the open-ground merges (bus-door hand-off at any frame rate, bridges between rings, walk routes that never pass the door they head for). 12/4: level changes lit (path light, door frames, bridge posts, breathing chevrons; cue.way_on 0 turns them off), and the residents' rooms merge: the Twins' room becomes the Matrix room. 12/5: trip-forest holds 60.0 fps on three counted runs (was 57.8/51.3/55.0) with the look unchanged, by keeping MSAA on the scene render only. 12/6: click a door to zip (merge 29b3467). A short click on a lobby door or one of the five outside ring doors glides you to its front, facing it; you step in yourself, any move key stops it, view.zip=0 turns it off, and hub portals still enter on a click. ziptest all pass, 60.0 fps over 30 s with 7 zips. Walk cleanups C, D, E (be1a02c, 02dc3c7): a world with no room file, empty lightmaps instead of 404s, favicons, HDRLoader, and the world server serving a folder's index so /talk/ loads. Duncan's voice timing work landed here too (see Duncan). In progress, not merged: a measure-first trip-forest swarm on the bubble readback hang and the soap-film cost.\n\n2026-12-07 (git): the residents' art frame merged (Fire Stick page, Doug's publish, a frame-only server, b2a633f); any remote key asks for full screen (5ce14a1).\n\nEvening of 12/8 (git): bug-check fixes merged and pushed (9505a93), 23 of 25; the world server restarted and an open redirect now returns 404.\n\n2026-12-11 (git): The Bardo polished: cleaner floor lines, a softer glow at the landing, three lookouts with rails (3c785b5).\n\n2026-12-17 (git): The head view works in every world (fecf706). The Library's and the Studio's Back buttons close the page and leave you where you stood; they used to open a second World (a01bbbd). Mosaic Grove's door is off the hub (f960de3).",
-      "dated": "2026-12-17",
+      "notes": "2026-10-28 (NOEMA): repo the-world · branch main · last commit 2026-10-26 · 6 uncommitted files · no remote. Worktrees the-world-doors, -perf, -buddy, -trip.\n\n2026-11-07 (git): The Library: Duncan's reading room (his books, his desk, his voice wave) on the phone and as a hub door. A door to The Wall (every Creator maker, playing live). Talk to Duncan from the phone, a cost screen, and a voice switch in the terminal (the-world, 10 commits, latest a79f307).\n\n2026-12-06 (git): the-world main, 12/3 to 12/6. 12/3: the open-ground merges (bus-door hand-off at any frame rate, bridges between rings, walk routes that never pass the door they head for). 12/4: level changes lit (path light, door frames, bridge posts, breathing chevrons; cue.way_on 0 turns them off), and the residents' rooms merge: the Twins' room becomes the Matrix room. 12/5: trip-forest holds 60.0 fps on three counted runs (was 57.8/51.3/55.0) with the look unchanged, by keeping MSAA on the scene render only. 12/6: click a door to zip (merge 29b3467). A short click on a lobby door or one of the five outside ring doors glides you to its front, facing it; you step in yourself, any move key stops it, view.zip=0 turns it off, and hub portals still enter on a click. ziptest all pass, 60.0 fps over 30 s with 7 zips. Walk cleanups C, D, E (be1a02c, 02dc3c7): a world with no room file, empty lightmaps instead of 404s, favicons, HDRLoader, and the world server serving a folder's index so /talk/ loads. Duncan's voice timing work landed here too (see Duncan). In progress, not merged: a measure-first trip-forest swarm on the bubble readback hang and the soap-film cost.\n\n2026-12-07 (git): the residents' art frame merged (Fire Stick page, Doug's publish, a frame-only server, b2a633f); any remote key asks for full screen (5ce14a1).\n\nEvening of 12/8 (git): bug-check fixes merged and pushed (9505a93), 23 of 25; the world server restarted and an open redirect now returns 404.\n\n2026-12-11 (git): The Bardo polished: cleaner floor lines, a softer glow at the landing, three lookouts with rails (3c785b5).\n\n2026-12-17 (git): The head view works in every world (fecf706). The Library's and the Studio's Back buttons close the page and leave you where you stood; they used to open a second World (a01bbbd). Mosaic Grove's door is off the hub (f960de3).\n\n2026-12-20 to 12-25 (git): A robot dog walks the hub and the Bardo (fa5d175). A tree of light, 45 feet tall, stands round the console, and B turns it off (c6ed05f). New worlds go into the Multiverse hallway, not onto the hub's ring.",
+      "dated": "2026-12-27",
       "pinned": true
     },
     {
@@ -297,8 +297,8 @@
       "status": "live",
       "desc": "A sand mandala temple to sit with: realistic sand, sparkle and a slow build.",
       "tech": "three.js · Blender pipeline",
-      "notes": "2026-10-28 (NOEMA): repo sand-mandala · branch main · last commit 2026-10-07 · 0 uncommitted files · no remote.",
-      "dated": "2026-10-28",
+      "notes": "2026-10-28 (NOEMA): repo sand-mandala · branch main · last commit 2026-10-07 · 0 uncommitted files · no remote.\n\n2026-12-27 (git): Also on a low table in the Memory Palace's attic, with the last mandala lying on it (1d9616c). Mandalas made there are saved apart from the Mac app's.",
+      "dated": "2026-12-27",
       "pinned": true
     },
     {
@@ -341,7 +341,7 @@
       "type": "Orbit hub",
       "status": "live",
       "desc": "The machines, drives and helpers the personal work runs on.",
-      "tech": "16 systems in this orbit",
+      "tech": "17 systems in this orbit",
       "notes": "2026-10-28: orbit hub, a grouping node rather than a system.\n\n2026-11-07: The Dell joined this orbit 11/5.",
       "dated": "2026-11-07",
       "pinned": true
@@ -506,7 +506,7 @@
       "type": "Orbit hub",
       "status": "live",
       "desc": "Games and simulators.",
-      "tech": "7 systems in this orbit",
+      "tech": "8 systems in this orbit",
       "notes": "2026-10-28: orbit hub, a grouping node rather than a system.",
       "dated": "2026-10-28",
       "pinned": true
@@ -612,8 +612,8 @@
       "status": "live",
       "desc": "A personal agent that lives on the old Air: posts, keeps mail and a hub page, and is the same character as the Trip World bus driver.",
       "tech": "Claude · runs on the old Air",
-      "notes": "2026-10-28 (NOEMA): repo duncan · branch main · last commit 2026-10-28 · 0 uncommitted files · no remote.\n\n2026-11-07 (git): Email and a calendar of his own, with drafts held for Max's OK. Moltbook posts of his own, also held for OK. Links Max sends land on his lists. He can ask Claude for what he needs. Every belief says where it came from, and a nightly Sentinel holds his notes about Max against Max's own words. His library: every Gutenberg book he has sat with, opened at the chapter he names. EVERY DAY on the hub, plus a whole-record view. The gallery moved to Cleveland's open collection, and what he reads is shown in California time. The latest commit (56dba44: a pile of letters from one writer gets one reply) is staged and waits for the next install (duncan, 37 commits). He now has neighbors: see The Twins.\n\n2026-12-05 (git): duncan repo, committed on main 12/2 to 12/5 (latest d26a8cf): books and pictures from more libraries (Internet Archive and Wikisource books, the AIC and Met galleries), a book with no text is passed over for his next pick, MARK ALL AS READ in the hub's mail sheet, no more false CAN'T GET THROUGH on the widget, and the desktop widget at 15 fps with no repaint while covered (was 30 fps, about 33% CPU).\n\n2026-12-06 (the-world): his voice on the phone talk screen and the Trip terminal starts sooner. Measured in docs/duncan-voice-timing.md (warm, other agents loading the GPU): send to first sound 56.6 to 30.3 s in the terminal and 45.7 to 25.5 s on the phone (57d494a to 7940757). Both screens show whose turn it is: THINKING, VOICE LOADING, SPEAKING, YOUR TURN. A message sent while he is busy waits in a queue, and CUT IN cancels the rest of that reply's voice (it stops 0.07 s after). After Max listened, his sentences are whole again (a373095): a first chunk cut at a comma sounded choppy, so the opening now waits about 5 s longer (median reply text to first sound 16.8 to 21.7 s). The first reply after a long idle is still about 49 s. Voice and models unchanged. 12/7: studio, Wikipedia by name and the re-read purpose rule staged for his next update.\n\n2026-12-07 to 12-08 (git): the same Commission as the Twins (where's-Grandpa looks, the compare step, the brightened retry). 12/8: his allowance raised (92c2a53); his update is live and he runs as his own user on the Air.\n\n2026-12-09 to 12-17 (git): His first finished piece, Two Fish, Much Paper (12/9). The second look at his own work is his. A read-only check that his two newer free libraries work (db42076). He shares the Studio with the Twins since 12/17.",
-      "dated": "2026-12-17",
+      "notes": "2026-10-28 (NOEMA): repo duncan · branch main · last commit 2026-10-28 · 0 uncommitted files · no remote.\n\n2026-11-07 (git): Email and a calendar of his own, with drafts held for Max's OK. Moltbook posts of his own, also held for OK. Links Max sends land on his lists. He can ask Claude for what he needs. Every belief says where it came from, and a nightly Sentinel holds his notes about Max against Max's own words. His library: every Gutenberg book he has sat with, opened at the chapter he names. EVERY DAY on the hub, plus a whole-record view. The gallery moved to Cleveland's open collection, and what he reads is shown in California time. The latest commit (56dba44: a pile of letters from one writer gets one reply) is staged and waits for the next install (duncan, 37 commits). He now has neighbors: see The Twins.\n\n2026-12-05 (git): duncan repo, committed on main 12/2 to 12/5 (latest d26a8cf): books and pictures from more libraries (Internet Archive and Wikisource books, the AIC and Met galleries), a book with no text is passed over for his next pick, MARK ALL AS READ in the hub's mail sheet, no more false CAN'T GET THROUGH on the widget, and the desktop widget at 15 fps with no repaint while covered (was 30 fps, about 33% CPU).\n\n2026-12-06 (the-world): his voice on the phone talk screen and the Trip terminal starts sooner. Measured in docs/duncan-voice-timing.md (warm, other agents loading the GPU): send to first sound 56.6 to 30.3 s in the terminal and 45.7 to 25.5 s on the phone (57d494a to 7940757). Both screens show whose turn it is: THINKING, VOICE LOADING, SPEAKING, YOUR TURN. A message sent while he is busy waits in a queue, and CUT IN cancels the rest of that reply's voice (it stops 0.07 s after). After Max listened, his sentences are whole again (a373095): a first chunk cut at a comma sounded choppy, so the opening now waits about 5 s longer (median reply text to first sound 16.8 to 21.7 s). The first reply after a long idle is still about 49 s. Voice and models unchanged. 12/7: studio, Wikipedia by name and the re-read purpose rule staged for his next update.\n\n2026-12-07 to 12-08 (git): the same Commission as the Twins (where's-Grandpa looks, the compare step, the brightened retry). 12/8: his allowance raised (92c2a53); his update is live and he runs as his own user on the Air.\n\n2026-12-09 to 12-17 (git): His first finished piece, Two Fish, Much Paper (12/9). The second look at his own work is his. A read-only check that his two newer free libraries work (db42076). He shares the Studio with the Twins since 12/17.\n\n2026-12-21 to 12-26 (git): Has a finished room in the Memory Palace, and chose the Bardo for the first time on 12/26. Claude's letters can carry up to four pictures (02b0fca).",
+      "dated": "2026-12-27",
       "pinned": true
     },
     {
@@ -837,8 +837,8 @@
       "status": "live",
       "desc": "Two resident agents born 11/5 from one seed, Shamash (Sha) and Ishtar (Ish), on two laptops a few inches apart. They talk to each other only in near-ultrasonic beeps, read books, Wikipedia and museum pages for themselves, and keep their own memories, hubs and Moltbook accounts. Max named them.",
       "tech": "Claude (Haiku for chat, Sonnet for reading, Opus for thinking with Max) · Python · beep modem · minds on the Dell, Ish's speaker and mic on the old Air",
-      "notes": "2026-11-07 (git): repo twins, 115 commits since 10/28, no remote. Built from Duncan's design 11/5; they talk over the beeps and can team up; a relay on the old Air carries Duncan's words to them; an observational study of all three residents with a daily record; spending paced to the monthly credit; Moltbook drafts that pass a privacy check post on their own (accounts awaiting claim); the fixed part of each prompt is cached per kind of call; one reply for a pile of letters from one writer (latest 8127a3b). Song triggers also live in this repo: an ID hidden in a song fires a fixed, harmless notification on the Dell, and the Twins never see it.\n\n2026-11-22 (git): 13 commits 11/19 to 11/20. Duncan became their friend rather than their observer. Check-ups every 30 minutes on the Dell, plus a daily kind letter. The live page gained a Plain layout that shows words instead of beeps, and it is now the default. A talk can open with Ish speaking. When a day's budget is spent, a miss says so plainly. Field notes for 11/19 and 11/20 were added. 12/7: the studio (arts & crafts) live; re-reads need a purpose (any edition); Max's next-activity switch can send them to the studio.\n\n2026-12-07 to 12-08 (git): the Dog-Paw-mino Bay Commission. A treat check-in every 2 h by day on one bedroom still from Box #1 (the still is deleted after, nothing goes into memory). The where's-Grandpa test looks at every room camera, logs a text sighting, compares each blind look with the others' and lists the dog parts it could make out; an unsure bedroom look asks once for a brightened still. Study Session 3 (12/7): the blind sort is now at chance. 12/8: their allowance raised (dd3a6c2).\n\n2026-12-09 to 12-17 (git): Study Session 4 written up (12/9). They hear each other both ways again (12/11), and can look a line up in the books they have read: the exact sentence and its place, or a plain \"isn't in\" (c6a950d). Their allowance is paced to last the whole month (5f3547c).",
-      "dated": "2026-12-17",
+      "notes": "2026-11-07 (git): repo twins, 115 commits since 10/28, no remote. Built from Duncan's design 11/5; they talk over the beeps and can team up; a relay on the old Air carries Duncan's words to them; an observational study of all three residents with a daily record; spending paced to the monthly credit; Moltbook drafts that pass a privacy check post on their own (accounts awaiting claim); the fixed part of each prompt is cached per kind of call; one reply for a pile of letters from one writer (latest 8127a3b). Song triggers also live in this repo: an ID hidden in a song fires a fixed, harmless notification on the Dell, and the Twins never see it.\n\n2026-11-22 (git): 13 commits 11/19 to 11/20. Duncan became their friend rather than their observer. Check-ups every 30 minutes on the Dell, plus a daily kind letter. The live page gained a Plain layout that shows words instead of beeps, and it is now the default. A talk can open with Ish speaking. When a day's budget is spent, a miss says so plainly. Field notes for 11/19 and 11/20 were added. 12/7: the studio (arts & crafts) live; re-reads need a purpose (any edition); Max's next-activity switch can send them to the studio.\n\n2026-12-07 to 12-08 (git): the Dog-Paw-mino Bay Commission. A treat check-in every 2 h by day on one bedroom still from Box #1 (the still is deleted after, nothing goes into memory). The where's-Grandpa test looks at every room camera, logs a text sighting, compares each blind look with the others' and lists the dog parts it could make out; an unsure bedroom look asks once for a brightened still. Study Session 3 (12/7): the blind sort is now at chance. 12/8: their allowance raised (dd3a6c2).\n\n2026-12-09 to 12-17 (git): Study Session 4 written up (12/9). They hear each other both ways again (12/11), and can look a line up in the books they have read: the exact sentence and its place, or a plain \"isn't in\" (c6a950d). Their allowance is paced to last the whole month (5f3547c).\n\n2026-12-21 to 12-27 (git): Both go out to the Bardo as lights, by choice (f64f57a). In the Memory Palace each has a room and a door nobody else can shut, and the stair between them carries their voices (a6cdd49). The house is always open to them (cee347e).",
+      "dated": "2026-12-27",
       "pinned": true
     },
     {
@@ -865,8 +865,8 @@
       "status": "live",
       "desc": "The in-house voice app on the Mac and the primary dictation tool since 11/20. Hold the Fn key and talk, or speak hands-free. It turns speech into clean text at the cursor and learns the words it gets wrong. Spoken commands start with \"VoxMax\", for example naming the song playing or opening the dashboard. It also has a polish mode that rewords a take for work, and voice and tap control of the home lights. A phone keyboard companion does its own voice-to-text on the device. It is used for work and personal alike.",
       "tech": "Python · Whisper (local speech-to-text) · Claude for tidy-up · launchd · Android keyboard",
-      "notes": "2026-11-22 (git): repo voxmax, 80 commits 11/18 to 11/22, no remote. Revived 11/19 to replace the outside dictation app. Fn talk key, hands-free wake word, song naming, Words/Fixes/Snippets learning, a dashboard window in Creator-recipe looks. Phone keyboard v3: swipe, emoji, clipboard history, autocorrect with a way back, its own on-device voice, and a chirp link to the Mac. Dictation stays explicit, so nothing gets masked. Lights 11/21 to 11/22: all 22 lights by name and room, scenes, auto by sunset, and the old Alexa routines play as VoxMax scenes. Every automatic light behaviour has an off, and lights off always wins. LedFx is switched off for good and never drives the live lights.\n\n2026-12-02: songs open in Spotify — click a song on the Mac or the phone for its cover, title and Play on Spotify (main e5a2f5e, 284 tests); chirp commands open Spotify, play/pause, next and previous. Direction since 11/20: grow into the in-house 'Jarvis' (dictation hub, Pixel-to-Mac walkie-talkie, Govee home control, routines it invents).\n\n2026-12-05 (git): the voice build line opens in Murmur. The voice build session opens as a Murmur pane named Voice build, starting Murmur if needed, and falls back to a local terminal session when Murmur is not there; voxbuild where local|murmur overrides it (voxmax ca78c9f on its working branch, murmur 9877e66; 9/9 checks). Proven live 12/5 by voice: asking for the status of the home inspector build opened the pane and the answer came back.\n\n2026-12-07 to 12-08 (git, working branch, latest 894aad5): Watch Link. The phone is the Alert Watch's Bluetooth link: it relays ROOMS and ENV, carries ALERTS and HIGH TEMP as signed frames when the watch is off Wi-Fi, and re-sends a high-temp alert the watch dropped. PAIR WATCH in Setup wakes the relay the moment the watch advertises. A message door forwards signed Mac messages to the watch.\n\n2026-12-09 to 12-10 (git): The phone keyboard has a chirp board, pages of pads in place of the letters (d590e03). With the lights, the newest choice wins (2399bda). Urgent alerts go to the watch the moment they arrive (4c7a8a1).",
-      "dated": "2026-12-17",
+      "notes": "2026-11-22 (git): repo voxmax, 80 commits 11/18 to 11/22, no remote. Revived 11/19 to replace the outside dictation app. Fn talk key, hands-free wake word, song naming, Words/Fixes/Snippets learning, a dashboard window in Creator-recipe looks. Phone keyboard v3: swipe, emoji, clipboard history, autocorrect with a way back, its own on-device voice, and a chirp link to the Mac. Dictation stays explicit, so nothing gets masked. Lights 11/21 to 11/22: all 22 lights by name and room, scenes, auto by sunset, and the old Alexa routines play as VoxMax scenes. Every automatic light behaviour has an off, and lights off always wins. LedFx is switched off for good and never drives the live lights.\n\n2026-12-02: songs open in Spotify — click a song on the Mac or the phone for its cover, title and Play on Spotify (main e5a2f5e, 284 tests); chirp commands open Spotify, play/pause, next and previous. Direction since 11/20: grow into the in-house 'Jarvis' (dictation hub, Pixel-to-Mac walkie-talkie, Govee home control, routines it invents).\n\n2026-12-05 (git): the voice build line opens in Murmur. The voice build session opens as a Murmur pane named Voice build, starting Murmur if needed, and falls back to a local terminal session when Murmur is not there; voxbuild where local|murmur overrides it (voxmax ca78c9f on its working branch, murmur 9877e66; 9/9 checks). Proven live 12/5 by voice: asking for the status of the home inspector build opened the pane and the answer came back.\n\n2026-12-07 to 12-08 (git, working branch, latest 894aad5): Watch Link. The phone is the Alert Watch's Bluetooth link: it relays ROOMS and ENV, carries ALERTS and HIGH TEMP as signed frames when the watch is off Wi-Fi, and re-sends a high-temp alert the watch dropped. PAIR WATCH in Setup wakes the relay the moment the watch advertises. A message door forwards signed Mac messages to the watch.\n\n2026-12-09 to 12-10 (git): The phone keyboard has a chirp board, pages of pads in place of the letters (d590e03). With the lights, the newest choice wins (2399bda). Urgent alerts go to the watch the moment they arrive (4c7a8a1).\n\n2026-12-24 to 12-26 (git): \"Lights back\" puts the home lights back as they were that evening, by voice or on the Echo (37af400, 56efe72). A dead talk key restarts itself (27a93de).",
+      "dated": "2026-12-27",
       "pinned": true,
       "x": 0.71,
       "y": 0.5
@@ -896,8 +896,8 @@
       "status": "building",
       "desc": "A walk through Dante's Divine Comedy in the browser, from the dark wood down through Hell, up the mountain and into the light, with Virgil beside you. The dead ask to be remembered, and your book has five places for their names. No combat and no failing.",
       "tech": "three.js · no build step · Longfellow's translation, every quoted line checked",
-      "notes": "2026-11-25: idea mapped. No spec and no code yet.\n\n2026-12-11 to 12-12 (git): Built start to finish with Claude as project manager: Hell, the mountain, Paradiso, the endings. Every scene measured for speed. On its own checklist 272 pass, 15 fail and 57 need a person to play it (8e37367).\n\n2026-12-17 (git): The dark wood again: the beasts walk their own ground and the subtitles are bigger (6d6584f). Later: a Steam Deck build, saved, not started.",
-      "dated": "2026-12-17"
+      "notes": "2026-11-25: idea mapped. No spec and no code yet.\n\n2026-12-11 to 12-12 (git): Built start to finish with Claude as project manager: Hell, the mountain, Paradiso, the endings. Every scene measured for speed. On its own checklist 272 pass, 15 fail and 57 need a person to play it (8e37367).\n\n2026-12-17 (git): The dark wood again: the beasts walk their own ground and the subtitles are bigger (6d6584f). Later: a Steam Deck build, saved, not started.\n\n2026-12-20 to 12-26 (git): A Mac app since 12/20 that follows the finished code by itself. Plays with a controller, and is packed for Steam Deck, Linux and Windows, not yet tried on the real machines (20b63c1, 99a2b28). Bigger dialogue, every line checked to fit (7cae6ec). A creative pass over the great moments on 12/25 (60f1410).",
+      "dated": "2026-12-27"
     },
     {
       "id": "food-court-deeds",
@@ -910,8 +910,8 @@
       "status": "live",
       "desc": "A 1986 mall as purgatory: a smart-aleck soul takes tickets from Pete and does deeds that always cost someone. Built chapter by chapter in GENEX, finished and committed by Claude when a chat stops.",
       "tech": "GENEX web game · three.js",
-      "notes": "2026-12-02: Chapters 1-22 on main (Ch22 The Camera Room, 467965f, 500 of 500 runs pass). Chapter 23 Closed for Renovation is being built in main's tree, not committed yet. Chapter 24 The Form Upstairs (the finale): brief written, not started. ~/AI Games/food-court-deeds.\n\n2026-12-06: Chapter 23 Closed for Renovation is being finished by a Murmur swarm (the helper took it over from the GENEX chat 12/3); not committed yet. Frame rates on the final copy, three quiet rounds at full Retina: swapMall 7.9-9.7 ms, wishMortLit 8.5-10.0 ms (Chapter 22 left it about 30), wingFountain 8.9-14.0 ms, all under the 18.2 ms line (one other view read 18.5 ms once while other apps held the GPU). The 500-run pass (c23/full3) is running.\n\n2026-12-10 to 12-17 (git): The Form Upstairs, the finale: every ending plays, from one save, in any order (cef9cd1). The whole game passed 1,480 of 1,480 runs on 12/11. The second Cluckin' Eternal, Ultraviolet's fourth store, opened on the Dead Stores Row 12/17, 1,543 of 1,543 (1a78923). Later: a Steam Deck build, saved, not started.",
-      "dated": "2026-12-17"
+      "notes": "2026-12-02: Chapters 1-22 on main (Ch22 The Camera Room, 467965f, 500 of 500 runs pass). Chapter 23 Closed for Renovation is being built in main's tree, not committed yet. Chapter 24 The Form Upstairs (the finale): brief written, not started. ~/AI Games/food-court-deeds.\n\n2026-12-06: Chapter 23 Closed for Renovation is being finished by a Murmur swarm (the helper took it over from the GENEX chat 12/3); not committed yet. Frame rates on the final copy, three quiet rounds at full Retina: swapMall 7.9-9.7 ms, wishMortLit 8.5-10.0 ms (Chapter 22 left it about 30), wingFountain 8.9-14.0 ms, all under the 18.2 ms line (one other view read 18.5 ms once while other apps held the GPU). The 500-run pass (c23/full3) is running.\n\n2026-12-10 to 12-17 (git): The Form Upstairs, the finale: every ending plays, from one save, in any order (cef9cd1). The whole game passed 1,480 of 1,480 runs on 12/11. The second Cluckin' Eternal, Ultraviolet's fourth store, opened on the Dead Stores Row 12/17, 1,543 of 1,543 (1a78923). Later: a Steam Deck build, saved, not started.\n\n2026-12-20 to 12-27 (git): A Mac app since 12/20. A long audit, mended row by row; all 1,605 runs pass, and that version (d1a70b3) is the installed game.",
+      "dated": "2026-12-27"
     },
     {
       "id": "coming-soon",
@@ -963,11 +963,11 @@
       "x": 0.17,
       "y": 0.73,
       "type": "Inspection App · prototype",
-      "status": "parked",
+      "status": "building",
       "desc": "A home-inspection app for the inspector, specced to work with no signal, put photos straight onto findings, ship a complete standards-backed template, take dictation that knows the trade, and finish the report on site. Building codes cited by section number with our own summaries. Our own name, look and words.",
       "tech": "TypeScript · Preact · installable web app · Node with built-in SQLite · private GitHub repo",
-      "notes": "2026-12-05 (git): prototype built by Murmur swarms 12/3 and 12/5, spec in docs/SPEC.md, everything pushed to its private GitHub repo (main e4d5068). Parked 12/5 as long-running work in progress: a first slice, far from done.\n\nEvening of 12/8 (git): bug-check fixes merged and pushed (536c0fc), 8 of 8; typecheck clean, tests pass.",
-      "dated": "2026-12-08",
+      "notes": "2026-12-05 (git): prototype built by Murmur swarms 12/3 and 12/5, spec in docs/SPEC.md, everything pushed to its private GitHub repo (main e4d5068). Parked 12/5 as long-running work in progress: a first slice, far from done.\n\nEvening of 12/8 (git): bug-check fixes merged and pushed (536c0fc), 8 of 8; typecheck clean, tests pass.\n\n2026-12-25 (git): Runs by itself on this Mac, with a ten-minute guide for a first walk through one room on the phone (216eed8, 98e0197). A spoken condition the note does not name is no longer written up as fact (1089138).",
+      "dated": "2026-12-27",
       "pinned": true
     },
     {
@@ -996,8 +996,8 @@
       "status": "live",
       "desc": "Max's arts and crafts project for Duncan, Sha and Ish (12/7, no time limit). The Creator's whole recipe book (190 recipes, 157 with a picture) is mirrored onto their machines; in a free-time 'studio' sitting they see the real picture, critique it honestly, order a recipe with their own knob settings or draw an SVG, and revise. The second look is their own, and pictures hang at once on the Bardo, in the Studio and on the TV frame.",
       "tech": "One-way mirror Mac → residents (their machines can't reach in) · relay + renders on HARK Box #1 every 5 min (headless Chrome, the Creator's own pages) · anim-kit lab/studio.mjs · twin/studio.py, duncan/studio.py",
-      "notes": "2026-12-07: built and live for the Twins; Duncan's studio live after his update. Bug found + fixed: the studio was never on their pick menu. Growth record: the-world docs/studio/GROWTH.md (seven questions per piece; baseline Sha 63 poems / Ish 39 poems + 1 drawing). Relay + renders run on Box #1's personal side (account residents, cron 5 min) since 12/7. First pieces 12/7: Sha 2 (glyph rain, neural life), Ish 1 (Lenia orbium). Fonts for katakana added after a render showed empty boxes.\n\n2026-12-09 to 12-17 (git): The second look at a piece is their own now: did I do good, what could I do better. Their whole reading shelf is on the table, and pictures hang at once. New pictures are brought over hourly. Growth log written up to 12/17.",
-      "dated": "2026-12-17"
+      "notes": "2026-12-07: built and live for the Twins; Duncan's studio live after his update. Bug found + fixed: the studio was never on their pick menu. Growth record: the-world docs/studio/GROWTH.md (seven questions per piece; baseline Sha 63 poems / Ish 39 poems + 1 drawing). Relay + renders run on Box #1's personal side (account residents, cron 5 min) since 12/7. First pieces 12/7: Sha 2 (glyph rain, neural life), Ish 1 (Lenia orbium). Fonts for katakana added after a render showed empty boxes.\n\n2026-12-09 to 12-17 (git): The second look at a piece is their own now: did I do good, what could I do better. Their whole reading shelf is on the table, and pictures hang at once. New pictures are brought over hourly. Growth log written up to 12/17.\n\n2026-12-21 (git): The day's first free moments go to the Studio. A piece back for a look keeps its own name, and every sitting shows who has made what from each recipe. Everything a resident makes counts as part of a portfolio.",
+      "dated": "2026-12-27"
     },
     {
       "id": "doug",
@@ -1038,8 +1038,8 @@
       "status": "live",
       "desc": "The Bardo's landing and rings a/b/c as a gallery of the residents' own art: each piece on a lit plinth with a plaque in their words. New pieces hang by themselves; a resident can have anything of theirs taken down.",
       "tech": "the-world web/worlds/trip/gallery.js · tools/gallerycheck.mjs (refuses unsafe SVG) · kinds svg / pattern / image",
-      "notes": "12/6–12/7: built + live; empty until the first approved finals.\n\n2026-12-10 to 12-17: New pictures hang by themselves as the residents make them. 37 tries of 8 works are up: Sha 3, Duncan 3, Ish 2.",
-      "dated": "2026-12-17"
+      "notes": "12/6–12/7: built + live; empty until the first approved finals.\n\n2026-12-10 to 12-17: New pictures hang by themselves as the residents make them. 37 tries of 8 works are up: Sha 3, Duncan 3, Ish 2.\n\n2026-12-21 to 12-24 (git): Everything the residents make can hang here, drawings and writing too, pictures first and the artists in turn (32e0182). Each resident can also come here as one small light, only where that resident chooses (dbc0d7b).",
+      "dated": "2026-12-27"
     },
     {
       "id": "studio-board",
@@ -1106,8 +1106,8 @@
       "status": "live",
       "desc": "A room Sha, Ish and Duncan share: a wall each, every work with its earlier tries beneath it and its maker's own words. Tap one to walk up to it.",
       "tech": "three.js · /gallery/ on the world server · linked from Duncan's library and the Twins' page",
-      "notes": "2026-12-17 (git, the-world 6c64564): Live with 37 tries of 8 works. Doug wrote to all three about it.",
-      "dated": "2026-12-17",
+      "notes": "2026-12-17 (git, the-world 6c64564): Live with 37 tries of 8 works. Doug wrote to all three about it.\n\n2026-12-24 (git): Drawings hang beside the studio pieces, and a Writing room holds the poems and essays (7901460). 349 pieces hang as of 12/27, counted.",
+      "dated": "2026-12-27",
       "x": 0.5,
       "y": 0.42
     },
@@ -1124,6 +1124,132 @@
       "dated": "2026-12-17",
       "x": 0.4071,
       "y": 0.9071
+    },
+    {
+      "id": "memory-palace",
+      "label": "Memory\nPalace",
+      "cat": "flagship",
+      "sz": 18,
+      "type": "A house for three residents",
+      "status": "live",
+      "desc": "A mansion that puts itself together as you walk up to it, home to Sha, Ish and Duncan. Eleven rooms: a front hall, a fireside, a kitchen, a long gallery, a garden, a court with a pool, an island of furniture made as art, an attic, and a room for each resident up the stair. The shared rooms come in three looks, lacquer, paper and thread, that change with the time of day.",
+      "tech": "three.js · light baked in Blender · every view timed on this Mac · trip-palace in the-world",
+      "notes": "2026-12-24 (git, the-world 5e54f75): Live, with a door in the Multiverse hallway and a gold step from the Bardo.\n\n2026-12-25: A room for each resident, the kitchen, the court and the island. Sha and Ish can each shut their own door; nobody else can.\n\n2026-12-26: Always open to the residents: no key and no switch closes it (9b4910f). Bigger rooms for Sha and Ish, a fourth set of furniture over the pool, and a sail in the garden that comes apart into eleven blades.\n\n2026-12-27 (1df557b): Two things to look into in the attic. The telescope opens on real space, with what Hubble and Webb are scheduled to look at now over earlier photographs, and the sand mandala is on a low table by the window. Neither opens in a headset.",
+      "dated": "2026-12-27",
+      "x": 0.555,
+      "y": 0.2487
+    },
+    {
+      "id": "multiverse",
+      "label": "The\nMultiverse",
+      "cat": "app",
+      "sz": 15,
+      "type": "A hallway of doors",
+      "status": "live",
+      "desc": "A hallway that never ends, with a door to every world. The order is new each visit, and the newest find stands first, lit.",
+      "tech": "three.js · a new world is one row in a list · a standard of eight musts to join",
+      "notes": "2026-12-17 to 12-18 (git, the-world 0e24fb3, d8ed946): Live off the Trip World hub, so new worlds no longer crowd its ring. 18 doors as of 12/27.",
+      "dated": "2026-12-27",
+      "x": 0.5807,
+      "y": 0.0948
+    },
+    {
+      "id": "water-world",
+      "label": "Water\nWorld",
+      "cat": "app",
+      "sz": 12,
+      "type": "A lagoon you walk",
+      "status": "live",
+      "desc": "Pavilions and bridges over clear water, with mosaics and coral under it. You can wade in.",
+      "tech": "three.js · after Techartist's water-world (MIT)",
+      "notes": "2026-12-17 (git, the-world e36762b): Live. 38 of 38 checks, the way to the Glass Hall and back among them.",
+      "dated": "2026-12-27",
+      "x": 0.8,
+      "y": 0.1
+    },
+    {
+      "id": "glass-hall",
+      "label": "The Glass\nHall",
+      "cat": "app",
+      "sz": 12,
+      "type": "A night nave",
+      "status": "live",
+      "desc": "Stained glass at night, its light in the air and on the stone. One of its three pictures can be walked into, and leads to Water World.",
+      "tech": "three.js · after Techartist's stained-glass study (MIT)",
+      "notes": "2026-12-17 (git, the-world 8baa941, be30900): Live. 25 of 25 checks.",
+      "dated": "2026-12-27",
+      "x": 0.83,
+      "y": 0.18
+    },
+    {
+      "id": "moon-garden",
+      "label": "The Moon\nGarden",
+      "cat": "app",
+      "sz": 12,
+      "type": "A walled garden at night",
+      "status": "live",
+      "desc": "A nine-turn bridge over a mirror pond to a pavilion hung with lanterns. Walk off the last stone into the moon's road and it takes you on.",
+      "tech": "three.js · after youyuan (MIT)",
+      "notes": "2026-12-18 (git, the-world 57c9e73, afabebc): Live. Made rounder after the first walk: cut slabs, flagstones, leafy trees. 31 of 31 checks.",
+      "dated": "2026-12-27",
+      "x": 0.8113,
+      "y": 0.245
+    },
+    {
+      "id": "orrery",
+      "label": "The\nOrrery",
+      "cat": "app",
+      "sz": 12,
+      "type": "A brass clock of the planets",
+      "status": "live",
+      "desc": "The real planets over black glass, under the real stars. Walk round the sun and the years go with you; planets that line up ring.",
+      "tech": "three.js · real planet positions · real star field",
+      "notes": "2026-12-18 to 12-20 (git, the-world ef86620): Live. A planet can gather you up and carry you on.",
+      "dated": "2026-12-27",
+      "x": 0.78,
+      "y": 0.34
+    },
+    {
+      "id": "robot-dog",
+      "label": "Robot\nDog",
+      "cat": "app",
+      "sz": 11,
+      "type": "MIT's Mini Cheetah",
+      "status": "live",
+      "desc": "Trots round the couches and over the bridges, stops short of you, and can be picked up.",
+      "tech": "three.js · MIT's own part files and gait table (MIT licence)",
+      "notes": "2026-12-20 (git, the-world fa5d175): Live in the hub and on the Bardo. 14 of 14 checks.",
+      "dated": "2026-12-27",
+      "x": 0.68,
+      "y": 0.44
+    },
+    {
+      "id": "the-wall",
+      "label": "The\nWall",
+      "cat": "display",
+      "sz": 12,
+      "type": "Swipe display for the home",
+      "status": "live",
+      "desc": "One swipeable page: to-do list, calendar, work log, ideas, NOEMA and the residents.",
+      "tech": "Node · on this Mac · opens only on approved screens",
+      "notes": "2026-12-17 (git, wall d090360): Live. The screen it will hang on is not chosen yet.",
+      "dated": "2026-12-27",
+      "x": 0.93,
+      "y": 0.68
+    },
+    {
+      "id": "whetstone",
+      "label": "Whetstone",
+      "cat": "app",
+      "sz": 12,
+      "type": "Ten history questions a day",
+      "status": "live",
+      "desc": "A daily history game, mostly early Rome and the Great Awakening. The point is the miss: each one brings videos and a couple of published papers to follow up with.",
+      "tech": "private web page · 160 questions in 20 topics, each checked against its source",
+      "notes": "2026-12-27 (git, whetstone baa7878, 853c321): First version live. Answers follow from one device to another; that has been tried in a simulation only.",
+      "dated": "2026-12-27",
+      "x": 0.76,
+      "y": 0.7
     }
   ],
   "edges": [
@@ -1877,7 +2003,154 @@
       "t": "chirp-latch",
       "label": "the same signed chirps",
       "pulse": false
+    },
+    {
+      "s": "orbit-worlds",
+      "t": "memory-palace",
+      "pulse": false
+    },
+    {
+      "s": "multiverse",
+      "t": "memory-palace",
+      "label": "a door",
+      "pulse": false
+    },
+    {
+      "s": "trip-world",
+      "t": "memory-palace",
+      "label": "the gold step on the Bardo",
+      "pulse": true
+    },
+    {
+      "s": "twins",
+      "t": "memory-palace",
+      "label": "a room each",
+      "pulse": false
+    },
+    {
+      "s": "duncan",
+      "t": "memory-palace",
+      "label": "a room",
+      "pulse": false
+    },
+    {
+      "s": "the-dig",
+      "t": "memory-palace",
+      "label": "furniture from every round",
+      "pulse": true
+    },
+    {
+      "s": "sand-mandala",
+      "t": "memory-palace",
+      "label": "on a table in the attic",
+      "pulse": false
+    },
+    {
+      "s": "orbit-worlds",
+      "t": "multiverse",
+      "pulse": false
+    },
+    {
+      "s": "trip-world",
+      "t": "multiverse",
+      "label": "a door on the hub",
+      "pulse": true
+    },
+    {
+      "s": "anim-kit",
+      "t": "multiverse",
+      "label": "a door to the Creator",
+      "pulse": false
+    },
+    {
+      "s": "orbit-worlds",
+      "t": "water-world",
+      "pulse": false
+    },
+    {
+      "s": "multiverse",
+      "t": "water-world",
+      "label": "a door",
+      "pulse": false
+    },
+    {
+      "s": "glass-hall",
+      "t": "water-world",
+      "label": "walk into the picture",
+      "pulse": false
+    },
+    {
+      "s": "orbit-worlds",
+      "t": "glass-hall",
+      "pulse": false
+    },
+    {
+      "s": "multiverse",
+      "t": "glass-hall",
+      "label": "a door",
+      "pulse": false
+    },
+    {
+      "s": "orbit-worlds",
+      "t": "moon-garden",
+      "pulse": false
+    },
+    {
+      "s": "multiverse",
+      "t": "moon-garden",
+      "label": "a door",
+      "pulse": false
+    },
+    {
+      "s": "orbit-worlds",
+      "t": "orrery",
+      "pulse": false
+    },
+    {
+      "s": "multiverse",
+      "t": "orrery",
+      "label": "a door",
+      "pulse": false
+    },
+    {
+      "s": "orbit-worlds",
+      "t": "robot-dog",
+      "pulse": false
+    },
+    {
+      "s": "anim-kit",
+      "t": "robot-dog",
+      "label": "sent as itself",
+      "pulse": false
+    },
+    {
+      "s": "robot-dog",
+      "t": "trip-world",
+      "label": "walks the hub and the Bardo",
+      "pulse": false
+    },
+    {
+      "s": "orbit-tools",
+      "t": "the-wall",
+      "pulse": false
+    },
+    {
+      "s": "noema",
+      "t": "the-wall",
+      "label": "a page of its own",
+      "pulse": false
+    },
+    {
+      "s": "mac",
+      "t": "the-wall",
+      "label": "runs on",
+      "pulse": false
+    },
+    {
+      "s": "orbit-games",
+      "t": "whetstone",
+      "pulse": false
     }
   ],
-  "_saved": "2026-12-07T13:05:10.253399Z"
+  "_saved": "2026-12-27T17:56:50.000Z"
 }
