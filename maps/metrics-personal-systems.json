@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:52Z",
+ "generated": "2026-12-27T13:54Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 33,
  "nodes": {
@@ -14,8 +14,8 @@
    "weeks": [
     0,
     104,
-    49,
-    269,
+    54,
+    264,
     25,
     3,
     4,
@@ -78,8 +78,8 @@
     0,
     0,
     2,
-    191,
-    178,
+    206,
+    163,
     20,
     109
    ],
@@ -96,7 +96,7 @@
    "commits": 133,
    "commits7": 0,
    "commits30": 3,
-   "commits90": 104,
+   "commits90": 99,
    "contributors": 1,
    "weeks": [
     30,
@@ -171,7 +171,7 @@
     0
    ],
    "branch": "main",
-   "dirty": 0,
+   "dirty": 1,
    "ahead": null,
    "behind": null,
    "lastActivity": "2026-10-07",
@@ -644,10 +644,10 @@
   "twins": {
    "firstCommit": "2026-10-26",
    "lastCommit": "2026-12-27",
-   "commits": 383,
-   "commits7": 63,
-   "commits30": 115,
-   "commits90": 383,
+   "commits": 384,
+   "commits7": 64,
+   "commits30": 116,
+   "commits90": 384,
    "contributors": 1,
    "weeks": [
     0,
@@ -661,7 +661,7 @@
     16,
     31,
     5,
-    63
+    64
    ],
    "branch": "main",
    "dirty": 5,
@@ -758,10 +758,10 @@
   "food-court-deeds": {
    "firstCommit": "2026-11-26",
    "lastCommit": "2026-12-27",
-   "commits": 175,
-   "commits7": 114,
-   "commits30": 161,
-   "commits90": 175,
+   "commits": 183,
+   "commits7": 122,
+   "commits30": 168,
+   "commits90": 183,
    "contributors": 2,
    "weeks": [
     0,
@@ -775,13 +775,13 @@
     12,
     22,
     2,
-    114
+    122
    ],
    "branch": "main",
    "dirty": 1,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-12-26"
+   "lastActivity": "2026-12-27"
   },
   "coming-soon": {
    "firstCommit": "2026-12-01",
