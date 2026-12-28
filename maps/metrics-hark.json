@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T10:55Z",
+ "generated": "2026-12-28T13:55Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 48,
  "nodes": {
@@ -354,22 +354,22 @@
   "dead-man": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-28",
-   "commits": 788,
+   "commits": 789,
    "commits7": 53,
    "commits30": 247,
-   "commits90": 512,
+   "commits90": 513,
    "contributors": 3,
    "weeks": [
     2,
     5,
     5,
-    49,
+    50,
     54,
     54,
     56,
     54,
-    59,
     62,
+    59,
     59,
     53
    ],
@@ -377,7 +377,7 @@
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-27",
+   "lastActivity": "2026-12-28",
    "repo": "HARK-System-Map"
   },
   "project-seaman": {
@@ -875,22 +875,22 @@
   "offsite-archive-backup": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-28",
-   "commits": 788,
+   "commits": 789,
    "commits7": 53,
    "commits30": 247,
-   "commits90": 512,
+   "commits90": 513,
    "contributors": 3,
    "weeks": [
     2,
     5,
     5,
-    49,
+    50,
     54,
     54,
     56,
     54,
-    59,
     62,
+    59,
     59,
     53
    ],
@@ -898,7 +898,7 @@
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-27",
+   "lastActivity": "2026-12-28",
    "repo": "HARK-System-Map"
   },
   "hark-box": {
@@ -1077,22 +1077,22 @@
   "failover-watcher": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-28",
-   "commits": 788,
+   "commits": 789,
    "commits7": 53,
    "commits30": 247,
-   "commits90": 512,
+   "commits90": 513,
    "contributors": 3,
    "weeks": [
     2,
     5,
     5,
-    49,
+    50,
     54,
     54,
     56,
     54,
-    59,
     62,
+    59,
     59,
     53
    ],
@@ -1100,7 +1100,7 @@
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-27",
+   "lastActivity": "2026-12-28",
    "repo": "HARK-System-Map"
   },
   "sentinel-surface": {
@@ -1307,7 +1307,7 @@
    "commits": 133,
    "commits7": 0,
    "commits30": 3,
-   "commits90": 82,
+   "commits90": 80,
    "contributors": 1,
    "weeks": [
     30,
