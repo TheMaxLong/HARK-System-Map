@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T08:03Z",
+ "generated": "2026-12-29T11:03Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 34,
  "nodes": {
@@ -64,15 +64,15 @@
   "trip-world": {
    "firstCommit": "2026-10-04",
    "lastCommit": "2026-12-29",
-   "commits": 775,
-   "commits7": 138,
-   "commits30": 532,
-   "commits90": 775,
+   "commits": 779,
+   "commits7": 142,
+   "commits30": 536,
+   "commits90": 779,
    "contributors": 1,
    "weeks": [
+    23,
+    26,
     45,
-    19,
-    52,
     10,
     0,
     0,
@@ -81,22 +81,22 @@
     325,
     45,
     24,
-    138
+    142
    ],
    "branch": "main",
    "dirty": 6,
    "ahead": null,
    "behind": null,
-   "lastActivity": "2026-12-28",
+   "lastActivity": "2026-12-29",
    "repo": "the-world"
   },
   "the-gallery": {
    "firstCommit": "2026-09-27",
    "lastCommit": "2026-12-29",
-   "commits": 141,
-   "commits7": 8,
-   "commits30": 11,
-   "commits90": 73,
+   "commits": 153,
+   "commits7": 20,
+   "commits30": 23,
+   "commits90": 85,
    "contributors": 1,
    "weeks": [
     30,
@@ -110,13 +110,13 @@
     0,
     0,
     0,
-    8
+    20
    ],
    "branch": "main",
    "dirty": 738,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-28",
+   "lastActivity": "2026-12-29",
    "repo": "the-gallery"
   },
   "mosaic-grove": {
@@ -193,8 +193,8 @@
     0,
     0,
     0,
-    0,
-    10,
+    6,
+    4,
     0,
     0,
     0
@@ -420,8 +420,8 @@
    "weeks": [
     0,
     0,
-    59,
-    32,
+    60,
+    31,
     9,
     1,
     2,
@@ -652,8 +652,8 @@
    "weeks": [
     0,
     0,
-    59,
-    32,
+    60,
+    31,
     87,
     8,
     71,
@@ -686,9 +686,9 @@
     0,
     0,
     80,
-    10,
-    22,
-    8,
+    14,
+    23,
+    3,
     0,
     4
    ],
@@ -799,8 +799,8 @@
     0,
     0,
     0,
-    0,
-    6,
+    5,
+    1,
     0,
     0,
     0

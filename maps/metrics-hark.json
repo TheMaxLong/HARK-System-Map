@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T08:02Z",
+ "generated": "2026-12-29T11:03Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 48,
  "nodes": {
@@ -77,8 +77,8 @@
     0,
     0,
     4,
-    2,
-    2,
+    3,
+    1,
     1,
     5,
     2
@@ -354,16 +354,16 @@
   "dead-man": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-29",
-   "commits": 794,
+   "commits": 795,
    "commits7": 54,
    "commits30": 246,
-   "commits90": 518,
+   "commits90": 519,
    "contributors": 3,
    "weeks": [
     2,
     5,
     5,
-    55,
+    56,
     55,
     54,
     56,
@@ -377,7 +377,7 @@
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-28",
+   "lastActivity": "2026-12-29",
    "repo": "HARK-System-Map"
   },
   "project-seaman": {
@@ -628,8 +628,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     1,
     0
@@ -657,8 +657,8 @@
     2,
     0,
     5,
-    2,
     3,
+    2,
     4,
     2,
     3
@@ -686,8 +686,8 @@
     0,
     0,
     4,
-    2,
-    2,
+    3,
+    1,
     1,
     5,
     2
@@ -715,8 +715,8 @@
     0,
     0,
     4,
-    2,
-    2,
+    3,
+    1,
     1,
     5,
     2
@@ -773,8 +773,8 @@
     0,
     0,
     4,
-    2,
-    2,
+    3,
+    1,
     1,
     5,
     2
@@ -875,16 +875,16 @@
   "offsite-archive-backup": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-29",
-   "commits": 794,
+   "commits": 795,
    "commits7": 54,
    "commits30": 246,
-   "commits90": 518,
+   "commits90": 519,
    "contributors": 3,
    "weeks": [
     2,
     5,
     5,
-    55,
+    56,
     55,
     54,
     56,
@@ -898,7 +898,7 @@
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-28",
+   "lastActivity": "2026-12-29",
    "repo": "HARK-System-Map"
   },
   "hark-box": {
@@ -1077,16 +1077,16 @@
   "failover-watcher": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-29",
-   "commits": 794,
+   "commits": 795,
    "commits7": 54,
    "commits30": 246,
-   "commits90": 518,
+   "commits90": 519,
    "contributors": 3,
    "weeks": [
     2,
     5,
     5,
-    55,
+    56,
     55,
     54,
     56,
@@ -1100,7 +1100,7 @@
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-28",
+   "lastActivity": "2026-12-29",
    "repo": "HARK-System-Map"
   },
   "sentinel-surface": {
@@ -1304,10 +1304,10 @@
   "the-gallery": {
    "firstCommit": "2026-09-27",
    "lastCommit": "2026-12-29",
-   "commits": 141,
-   "commits7": 8,
-   "commits30": 11,
-   "commits90": 73,
+   "commits": 153,
+   "commits7": 20,
+   "commits30": 23,
+   "commits90": 85,
    "contributors": 1,
    "weeks": [
     30,
@@ -1321,13 +1321,13 @@
     0,
     0,
     0,
-    8
+    20
    ],
    "branch": "main",
    "dirty": 738,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-12-28"
+   "lastActivity": "2026-12-29"
   },
   "alert-watch": {
    "firstCommit": "2026-12-01",
@@ -1346,8 +1346,8 @@
     0,
     0,
     0,
-    49,
-    54,
+    57,
+    46,
     0,
     0
    ],
@@ -1376,8 +1376,8 @@
     0,
     0,
     0,
-    21,
-    10,
+    22,
+    9,
     3
    ],
    "branch": "main",
