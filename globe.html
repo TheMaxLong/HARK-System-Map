@@ -147,7 +147,7 @@ const clamp01 = x => Math.max(0, Math.min(1, x)), ease = x => x * x * (3 - 2 * x
 // ---------------------------------------------------------------- data: the same file the graph app reads (raw main),
 // with the file next to this page as the fallback (a local checkout, or GitHub being unreachable)
 async function getJSON(path) {
-  const raw = `https://raw.githubusercontent.com/${REPO}/main/${path}?t=${Date.now()}`, tries = LOCAL ? [path, raw] : [raw, path];   // local mode: this checkout first
+  const raw = `https://raw.githubusercontent.com/${REPO}/main/${path}?t=${Date.now()}`, tries = LOCAL || /\.ts\.net$/.test(location.hostname)||location.port==='4811' ? [path, raw] : [raw, path];   // local mode: this checkout first
   for (const u of tries) { try { const c = new AbortController(), to = setTimeout(() => c.abort(), 6000); const r = await fetch(u, { signal: c.signal, cache: 'no-store' }); clearTimeout(to); if (r.ok) return await r.json(); } catch (e) {} }
   return null;
 }

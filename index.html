@@ -1035,13 +1035,17 @@ function save(){
 // ── GITHUB SYNC ──────────────────────────────────────────────────────────────
 const GH_REPO = 'TheMaxLong/HARK-System-Map';
 const GH_FILE = 'map-state.json';
-const GH_RAW  = `https://raw.githubusercontent.com/${GH_REPO}/main/${GH_FILE}`;
-const GH_API  = `https://api.github.com/repos/${GH_REPO}/contents/${GH_FILE}`;
+// The private copy (map-private.py on Max's Mac): the Mac reads and saves with its own GitHub sign-in, so no key is needed here.
+const HOME = /\.ts\.net$/.test(location.hostname)||location.port==='4811';
+const GH_FILES = HOME ? location.origin+'/gh/contents' : `https://api.github.com/repos/${GH_REPO}/contents`;
+const GH_RAWS = HOME ? location.origin : `https://raw.githubusercontent.com/${GH_REPO}/main`;
+const GH_RAW  = `${GH_RAWS}/${GH_FILE}`;
+const GH_API  = `${GH_FILES}/${GH_FILE}`;
 let _ghSha = null;
 let _syncTimer = null;
 let _syncing = false;
 
-function getToken(){ return localStorage.getItem('hark-gh-token')||null; }
+function getToken(){ return HOME ? 'this-mac' : localStorage.getItem('hark-gh-token')||null; }
 
 function promptToken(){
   const t = prompt(
@@ -1085,7 +1089,7 @@ async function ghLoadSha(token){
 
 async function ghGetFileSha(token,path){
   try{
-    const url=`https://api.github.com/repos/${GH_REPO}/contents/${path}`;
+    const url=`${GH_FILES}/${path}`;
     const r=await fetch(url,{headers:{Authorization:`token ${token}`}});
     if(r.ok){const d=await r.json();return d.sha;}
   }catch{}
@@ -1094,7 +1098,7 @@ async function ghGetFileSha(token,path){
 
 async function ghPutFile(token,path,content,message=''){
   try{
-    const url=`https://api.github.com/repos/${GH_REPO}/contents/${path}`;
+    const url=`${GH_FILES}/${path}`;
     const sha=await ghGetFileSha(token,path);
     const body={
       message:message||`Update ${path}`,
@@ -1114,7 +1118,7 @@ async function ghPutFile(token,path,content,message=''){
 
 async function ghDeleteFile(token,path){
   try{
-    const url=`https://api.github.com/repos/${GH_REPO}/contents/${path}`;
+    const url=`${GH_FILES}/${path}`;
     const sha=await ghGetFileSha(token,path);
     if(!sha)return;
     const r=await fetch(url,{
@@ -1164,6 +1168,7 @@ async function doExport(){
 }
 
 function setupSync(){
+  if(HOME){ flashSaved('No key needed here'); return; }
   let token=getToken();
   if(token){
     const clear=confirm('Token is already set.\n\nOK = clear it and enter a new one\nCancel = keep existing');
@@ -1644,7 +1649,7 @@ async function ghReadFileJSON(path){
     try{
       const ctrl=new AbortController();
       const tid=setTimeout(()=>ctrl.abort(),5000);
-      const url=`https://api.github.com/repos/${GH_REPO}/contents/${path}?ref=main`;
+      const url=`${GH_FILES}/${path}?ref=main`;
       const r=await fetch(url,{headers:{Authorization:`token ${token}`,Accept:'application/vnd.github.raw'},signal:ctrl.signal});
       clearTimeout(tid);
       if(r.ok) return await r.json();
@@ -1653,7 +1658,7 @@ async function ghReadFileJSON(path){
   try{
     const ctrl=new AbortController();
     const tid=setTimeout(()=>ctrl.abort(),5000);
-    const rawUrl=`https://raw.githubusercontent.com/${GH_REPO}/main/${path}?t=${Date.now()}`;
+    const rawUrl=`${GH_RAWS}/${path}?t=${Date.now()}`;
     const r=await fetch(rawUrl,{signal:ctrl.signal});
     clearTimeout(tid);
     if(r.ok) return await r.json();
@@ -1875,7 +1880,7 @@ async function saveMapRename(){
     const mapPath=`${MAPS_DIR}/${oldSlug}.json`;
     const newMapPath=`${MAPS_DIR}/${newSlug}.json`;
 
-    const mapUrl=`https://raw.githubusercontent.com/${GH_REPO}/main/${mapPath}`;
+    const mapUrl=`${GH_RAWS}/${mapPath}`;
     const mapR=await fetch(mapUrl);
     if(!mapR.ok)throw new Error('Failed to fetch map for rename');
     const mapJson=await mapR.text();
@@ -1948,7 +1953,7 @@ async function downloadAllMaps(){
 
     for(const entry of _mapManifest.maps){
       const mapPath=`${MAPS_DIR}/${entry.slug}.json`;
-      const mapUrl=`https://raw.githubusercontent.com/${GH_REPO}/main/${mapPath}`;
+      const mapUrl=`${GH_RAWS}/${mapPath}`;
       const r=await fetch(mapUrl+'?t='+Date.now());
       if(r.ok){
         const data=await r.json();
