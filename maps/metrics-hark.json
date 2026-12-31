@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:06Z",
+ "generated": "2026-12-31T20:06Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 48,
  "nodes": {
@@ -106,8 +106,8 @@
     0,
     0,
     0,
-    7,
-    145,
+    26,
+    126,
     0,
     0,
     1
@@ -354,15 +354,15 @@
   "dead-man": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-31",
-   "commits": 818,
+   "commits": 819,
    "commits7": 59,
    "commits30": 251,
-   "commits90": 542,
+   "commits90": 543,
    "contributors": 3,
    "weeks": [
     5,
     7,
-    20,
+    21,
     54,
     54,
     56,
@@ -647,7 +647,7 @@
    "commits": 69,
    "commits7": 4,
    "commits30": 13,
-   "commits90": 39,
+   "commits90": 36,
    "contributors": 1,
    "weeks": [
     1,
@@ -875,15 +875,15 @@
   "offsite-archive-backup": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-31",
-   "commits": 818,
+   "commits": 819,
    "commits7": 59,
    "commits30": 251,
-   "commits90": 542,
+   "commits90": 543,
    "contributors": 3,
    "weeks": [
     5,
     7,
-    20,
+    21,
     54,
     54,
     56,
@@ -910,8 +910,8 @@
    "commits90": 1,
    "contributors": 2,
    "weeks": [
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -939,8 +939,8 @@
    "commits90": 1,
    "contributors": 2,
    "weeks": [
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -968,8 +968,8 @@
    "commits90": 1,
    "contributors": 2,
    "weeks": [
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1021,7 +1021,7 @@
    "lastCommit": "2026-12-01",
    "commits": 24,
    "commits7": 0,
-   "commits30": 1,
+   "commits30": 0,
    "commits90": 1,
    "contributors": 2,
    "weeks": [
@@ -1077,15 +1077,15 @@
   "failover-watcher": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2026-12-31",
-   "commits": 818,
+   "commits": 819,
    "commits7": 59,
    "commits30": 251,
-   "commits90": 542,
+   "commits90": 543,
    "contributors": 3,
    "weeks": [
     5,
     7,
-    20,
+    21,
     54,
     54,
     56,
@@ -1251,7 +1251,7 @@
    "commits": 57,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 27,
+   "commits90": 21,
    "contributors": 1,
    "weeks": [
     0,
