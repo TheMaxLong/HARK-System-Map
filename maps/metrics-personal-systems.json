@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T02:05Z",
+ "generated": "2026-12-31T05:05Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 34,
  "nodes": {
@@ -13,13 +13,13 @@
    "contributors": 1,
    "weeks": [
     56,
-    62,
-    136,
-    182,
-    14,
+    64,
+    137,
+    183,
+    10,
     0,
-    19,
-    68,
+    22,
+    65,
     38,
     2,
     15,
@@ -64,10 +64,10 @@
   "trip-world": {
    "firstCommit": "2026-10-04",
    "lastCommit": "2026-12-31",
-   "commits": 861,
-   "commits7": 224,
-   "commits30": 618,
-   "commits90": 861,
+   "commits": 866,
+   "commits7": 229,
+   "commits30": 623,
+   "commits90": 866,
    "contributors": 1,
    "weeks": [
     6,
@@ -81,7 +81,7 @@
     358,
     12,
     24,
-    224
+    229
    ],
    "branch": "main",
    "dirty": 6,
@@ -100,8 +100,8 @@
    "contributors": 1,
    "weeks": [
     30,
-    9,
-    3,
+    10,
+    2,
     1,
     1,
     1,
@@ -760,7 +760,7 @@
    "lastCommit": "2026-12-27",
    "commits": 185,
    "commits7": 124,
-   "commits30": 154,
+   "commits30": 153,
    "commits90": 185,
    "contributors": 2,
    "weeks": [
