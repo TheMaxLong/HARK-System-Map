@@ -1,15 +1,15 @@
 {
- "generated": "2027-01-01T11:06Z",
+ "generated": "2027-01-01T14:06Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 34,
  "nodes": {
   "anim-kit": {
    "firstCommit": "2026-10-12",
    "lastCommit": "2027-01-01",
-   "commits": 659,
-   "commits7": 42,
-   "commits30": 155,
-   "commits90": 659,
+   "commits": 671,
+   "commits7": 53,
+   "commits30": 167,
+   "commits90": 671,
    "contributors": 1,
    "weeks": [
     56,
@@ -22,12 +22,12 @@
     41,
     37,
     5,
-    35,
-    42
+    36,
+    53
    ],
    "branch": "main",
-   "dirty": 125,
-   "ahead": 1,
+   "dirty": 128,
+   "ahead": 0,
    "behind": 0,
    "lastActivity": "2027-01-01",
    "repo": "anim-kit"
@@ -64,10 +64,10 @@
   "trip-world": {
    "firstCommit": "2026-10-04",
    "lastCommit": "2027-01-01",
-   "commits": 924,
-   "commits7": 232,
-   "commits30": 681,
-   "commits90": 924,
+   "commits": 940,
+   "commits7": 238,
+   "commits30": 697,
+   "commits90": 940,
    "contributors": 1,
    "weeks": [
     0,
@@ -80,8 +80,8 @@
     147,
     215,
     25,
-    62,
-    232
+    72,
+    238
    ],
    "branch": "main",
    "dirty": 6,
@@ -324,11 +324,11 @@
   },
   "lego-builder": {
    "firstCommit": "2026-09-27",
-   "lastCommit": "2026-09-27",
-   "commits": 16,
-   "commits7": 0,
-   "commits30": 0,
-   "commits90": 0,
+   "lastCommit": "2027-01-01",
+   "commits": 17,
+   "commits7": 1,
+   "commits30": 1,
+   "commits90": 1,
    "contributors": 1,
    "weeks": [
     0,
@@ -342,13 +342,13 @@
     0,
     0,
     0,
-    0
+    1
    ],
    "branch": "main",
-   "dirty": 3,
+   "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2026-09-27",
+   "lastActivity": "2027-01-01",
    "repo": "lego-builder"
   },
   "economy-watchdog": {
@@ -473,7 +473,7 @@
    "commits": 37,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 12,
+   "commits90": 10,
    "contributors": 1,
    "weeks": [
     0,
@@ -645,7 +645,7 @@
    "firstCommit": "2026-10-26",
    "lastCommit": "2027-01-01",
    "commits": 418,
-   "commits7": 77,
+   "commits7": 74,
    "commits30": 150,
    "commits90": 418,
    "contributors": 1,
@@ -653,15 +653,15 @@
     0,
     0,
     79,
-    50,
-    51,
+    52,
+    49,
     7,
     81,
     12,
-    34,
-    6,
-    21,
-    77
+    35,
+    5,
+    24,
+    74
    ],
    "branch": "main",
    "dirty": 5,
@@ -715,8 +715,8 @@
     0,
     0,
     0,
-    26,
-    19,
+    28,
+    17,
     0,
     0,
     1
@@ -760,7 +760,7 @@
    "lastCommit": "2026-12-27",
    "commits": 185,
    "commits7": 124,
-   "commits30": 151,
+   "commits30": 149,
    "commits90": 185,
    "contributors": 2,
    "weeks": [
@@ -770,8 +770,8 @@
     0,
     0,
     0,
-    14,
-    23,
+    15,
+    22,
     20,
     4,
     0,
