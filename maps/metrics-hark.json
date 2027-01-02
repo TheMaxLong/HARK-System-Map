@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T08:07Z",
+ "generated": "2027-01-02T11:07Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 48,
  "nodes": {
@@ -12,7 +12,7 @@
    "commits90": 7,
    "contributors": 2,
    "weeks": [
-    1,
+    0,
     0,
     4,
     0,
@@ -218,8 +218,8 @@
     0,
     0,
     8,
-    5,
-    5,
+    6,
+    4,
     0,
     2,
     0,
@@ -354,15 +354,15 @@
   "dead-man": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2027-01-02",
-   "commits": 831,
+   "commits": 832,
    "commits7": 59,
    "commits30": 249,
-   "commits90": 555,
+   "commits90": 556,
    "contributors": 3,
    "weeks": [
     3,
     7,
-    33,
+    34,
     53,
     55,
     56,
@@ -377,7 +377,7 @@
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2027-01-01",
+   "lastActivity": "2027-01-02",
    "repo": "HARK-System-Map"
   },
   "project-seaman": {
@@ -386,7 +386,7 @@
    "commits": 37,
    "commits7": 0,
    "commits30": 0,
-   "commits90": 8,
+   "commits90": 6,
    "contributors": 1,
    "weeks": [
     0,
@@ -740,8 +740,8 @@
     0,
     0,
     0,
-    1,
-    6,
+    4,
+    3,
     0,
     0,
     0,
@@ -875,15 +875,15 @@
   "offsite-archive-backup": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2027-01-02",
-   "commits": 831,
+   "commits": 832,
    "commits7": 59,
    "commits30": 249,
-   "commits90": 555,
+   "commits90": 556,
    "contributors": 3,
    "weeks": [
     3,
     7,
-    33,
+    34,
     53,
     55,
     56,
@@ -898,7 +898,7 @@
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2027-01-01",
+   "lastActivity": "2027-01-02",
    "repo": "HARK-System-Map"
   },
   "hark-box": {
@@ -1077,15 +1077,15 @@
   "failover-watcher": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2027-01-02",
-   "commits": 831,
+   "commits": 832,
    "commits7": 59,
    "commits30": 249,
-   "commits90": 555,
+   "commits90": 556,
    "contributors": 3,
    "weeks": [
     3,
     7,
-    33,
+    34,
     53,
     55,
     56,
@@ -1100,7 +1100,7 @@
    "dirty": 0,
    "ahead": 0,
    "behind": 0,
-   "lastActivity": "2027-01-01",
+   "lastActivity": "2027-01-02",
    "repo": "HARK-System-Map"
   },
   "sentinel-surface": {
@@ -1114,8 +1114,8 @@
    "weeks": [
     0,
     0,
-    0,
-    4,
+    1,
+    3,
     0,
     0,
     0,
