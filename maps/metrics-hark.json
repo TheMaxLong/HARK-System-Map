@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T23:07Z",
+ "generated": "2027-01-02T02:07Z",
  "source": "NOEMA project index + git log on the maintainer's Mac — aggregates only (dates, counts, a 12-week sparkline)",
  "matched": 48,
  "nodes": {
@@ -354,15 +354,15 @@
   "dead-man": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2027-01-01",
-   "commits": 828,
+   "commits": 829,
    "commits7": 59,
    "commits30": 251,
-   "commits90": 552,
+   "commits90": 553,
    "contributors": 3,
    "weeks": [
     3,
     7,
-    30,
+    31,
     53,
     55,
     56,
@@ -875,15 +875,15 @@
   "offsite-archive-backup": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2027-01-01",
-   "commits": 828,
+   "commits": 829,
    "commits7": 59,
    "commits30": 251,
-   "commits90": 552,
+   "commits90": 553,
    "contributors": 3,
    "weeks": [
     3,
     7,
-    30,
+    31,
     53,
     55,
     56,
@@ -1077,15 +1077,15 @@
   "failover-watcher": {
    "firstCommit": "2026-05-19",
    "lastCommit": "2027-01-01",
-   "commits": 828,
+   "commits": 829,
    "commits7": 59,
    "commits30": 251,
-   "commits90": 552,
+   "commits90": 553,
    "contributors": 3,
    "weeks": [
     3,
     7,
-    30,
+    31,
     53,
     55,
     56,
